@@ -1,5 +1,24 @@
 [
   {
+    "id": "The Verge AI_3db353835fffaff2",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+    "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge AI",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-05T14:49:32-05:00",
+    "importance_score": 8.3,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:29.305790"
+  },
+  {
     "id": "TechCrunch AI_26f3872e979d5821",
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
@@ -15,32 +34,51 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:46.956947"
+    "created_at": "2026-12-05T23:36:28.328707"
   },
   {
-    "id": "OpenAI News_f234870e204781d4",
-    "title": "Expanding AI access for California’s public servants",
-    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 04 Dec 2026 16:00:00 GMT",
-    "importance_score": 7.8999999999999995,
+    "id": "TechCrunch AI_960eeb9a72f40bdd",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sat, 05 Dec 2026 20:22:40 +0000",
+    "importance_score": 8.1,
     "category": "tech",
     "keywords": [
-      "GPT",
-      "ChatGPT",
+      "OpenAI",
+      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.198668"
+    "created_at": "2026-12-05T23:36:28.328516"
+  },
+  {
+    "id": "OpenAI News_ebd62bbea5318fd3",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "content": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "importance_score": 7.8999999999999995,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:35.540343"
   },
   {
     "id": "OpenAI News_33630236e064cffa",
     "title": "Joint statement on transition to post-quantum cryptography",
-    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-    "content": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "content": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "source": "OpenAI News",
     "author": "",
@@ -53,7 +91,26 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.198971"
+    "created_at": "2026-12-05T23:36:35.540657"
+  },
+  {
+    "id": "OpenAI News_f234870e204781d4",
+    "title": "Expanding AI access for California’s public servants",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "importance_score": 7.3999999999999995,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "ChatGPT",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:35.540399"
   },
   {
     "id": "TechCrunch AI_03c3f1466a042c62",
@@ -64,41 +121,6 @@
     "source": "TechCrunch AI",
     "author": "Tim Fernholz",
     "published_date": "Fri, 04 Dec 2026 21:02:42 +0000",
-    "importance_score": 7.6000000000000005,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:46.956993"
-  },
-  {
-    "id": "The Verge AI_5605daf50c336e65",
-    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-    "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games.",
-    "content": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games.",
-    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-    "source": "The Verge AI",
-    "author": "Jay Peters",
-    "published_date": "2026-12-03T13:00:00-05:00",
-    "importance_score": 7.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.983153"
-  },
-  {
-    "id": "The Verge AI_c22ea43bc0a8038a",
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-    "content": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "source": "The Verge AI",
-    "author": "Justine Calma",
-    "published_date": "2026-12-03T15:22:46-05:00",
     "importance_score": 7.1000000000000005,
     "category": "tech",
     "keywords": [
@@ -106,7 +128,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.983100"
+    "created_at": "2026-12-05T23:36:28.328745"
+  },
+  {
+    "id": "TechCrunch AI_8f6cf61b8dba2e92",
+    "title": "Jensen Huang does not recall",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "content": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sat, 05 Dec 2026 16:45:11 +0000",
+    "importance_score": 6.9,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:28.328627"
   },
   {
     "id": "TechCrunch AI_7429871f5c21203f",
@@ -124,25 +164,24 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-05T14:53:46.956882"
+    "created_at": "2026-12-05T23:36:28.328664"
   },
   {
-    "id": "The Verge AI_96a7cb6eade61cec",
-    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.",
-    "content": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.",
-    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "id": "The Verge AI_5605daf50c336e65",
+    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+    "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games.",
+    "content": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games.",
+    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
     "source": "The Verge AI",
-    "author": "Gaby Del Valle",
-    "published_date": "2026-12-04T13:45:03-05:00",
+    "author": "Jay Peters",
+    "published_date": "2026-12-03T13:00:00-05:00",
     "importance_score": 6.9,
     "category": "tech",
     "keywords": [
-      "NVIDIA",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.982852"
+    "created_at": "2026-12-05T23:36:29.306136"
   },
   {
     "id": "Google AI Blog_ccf1d2b605613ff2",
@@ -159,7 +198,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.058038"
+    "created_at": "2026-12-05T23:36:32.442323"
   },
   {
     "id": "MIT Technology Review_465287db0022b2a7",
@@ -177,7 +216,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929433"
+    "created_at": "2026-12-05T23:36:33.278367"
   },
   {
     "id": "OpenAI News_40b02187db767023",
@@ -197,7 +236,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.198926"
+    "created_at": "2026-12-05T23:36:35.540619"
   },
   {
     "id": "OpenAI News_c87dcbc353e28ca1",
@@ -215,7 +254,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.198805"
+    "created_at": "2026-12-05T23:36:35.540504"
   },
   {
     "id": "OpenAI News_a0d467e53b3f4825",
@@ -233,25 +272,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.198883"
+    "created_at": "2026-12-05T23:36:35.540580"
   },
   {
-    "id": "OpenAI News_5ccf412d9ce53d55",
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-    "content": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-    "url": "https://openai.com/business/customer-stories/godaddy",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Wed, 02 Dec 2026 00:00:00 GMT",
-    "importance_score": 6.7,
+    "id": "The Verge AI_c22ea43bc0a8038a",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
+    "content": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "source": "The Verge AI",
+    "author": "Justine Calma",
+    "published_date": "2026-12-03T15:22:46-05:00",
+    "importance_score": 6.6000000000000005,
     "category": "tech",
     "keywords": [
       "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.199005"
+    "created_at": "2026-12-05T23:36:29.306094"
   },
   {
     "id": "Wired AI_7841c856998c1a8f",
@@ -269,7 +308,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:48.894925"
+    "created_at": "2026-12-05T23:36:30.308929"
+  },
+  {
+    "id": "TechCrunch AI_a8c681d63b4842af",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sat, 05 Dec 2026 18:51:03 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:28.328581"
   },
   {
     "id": "TechCrunch AI_088529911cc6d6be",
@@ -287,35 +343,34 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:46.957091"
+    "created_at": "2026-12-05T23:36:28.328850"
   },
   {
-    "id": "TechCrunch AI_8d9289d0ecf5ac02",
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "content": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Thu, 03 Dec 2026 19:59:55 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:46.957220"
-  },
-  {
-    "id": "The Verge AI_1c426d43b77d0569",
-    "title": "Silicon Valley, is this your king?",
-    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could.",
-    "content": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "id": "The Verge AI_eac7ed50ad284f06",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+    "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
     "source": "The Verge AI",
-    "author": "Elizabeth Lopatto",
-    "published_date": "2026-12-03T18:15:00-05:00",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-05T17:46:47-05:00",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:29.305731"
+  },
+  {
+    "id": "The Verge AI_96a7cb6eade61cec",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.",
+    "content": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "source": "The Verge AI",
+    "author": "Gaby Del Valle",
+    "published_date": "2026-12-04T13:45:03-05:00",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
@@ -323,76 +378,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.983011"
-  },
-  {
-    "id": "Wired AI_5c717326505591c7",
-    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-    "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-    "content": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-    "source": "Wired AI",
-    "author": "Lily Hay Newman",
-    "published_date": "Sat, 05 Dec 2026 13:00:00 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:48.894677"
-  },
-  {
-    "id": "Wired AI_017266943b3786a1",
-    "title": "Jensen Huang’s Story Keeps Changing",
-    "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-    "content": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-    "source": "Wired AI",
-    "author": "Lauren Goode, Louise Matsakis",
-    "published_date": "Thu, 03 Dec 2026 22:13:08 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:48.894826"
-  },
-  {
-    "id": "TechCrunch AI_01d12cf5b2cb6d53",
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "content": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "source": "TechCrunch AI",
-    "author": "Jagmeet Singh",
-    "published_date": "Thu, 03 Dec 2026 22:22:38 +0000",
-    "importance_score": 6.2,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:46.957162"
-  },
-  {
-    "id": "Google AI Blog_0372017d47137676",
-    "title": "The latest AI news we announced in November 2026",
-    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-    "content": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "source": "Google AI Blog",
-    "author": "News from Google Team",
-    "published_date": "Thu, 03 Dec 2026 17:00:00 +0000",
-    "importance_score": 6.2,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.057781"
+    "created_at": "2026-12-05T23:36:29.305887"
   },
   {
     "id": "Wired AI_3506a0355d5d30fa",
@@ -409,7 +395,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:48.894875"
+    "created_at": "2026-12-05T23:36:30.308886"
   },
   {
     "id": "Google AI Blog_0f44128a55ca4659",
@@ -426,7 +412,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.057844"
+    "created_at": "2026-12-05T23:36:32.442133"
   },
   {
     "id": "DeepMind Blog_b05345f784a53aa9",
@@ -443,24 +429,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:53.074851"
-  },
-  {
-    "id": "The Verge AI_e60d89043cb35ce6",
-    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-    "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and...",
-    "content": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and...",
-    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-    "source": "The Verge AI",
-    "author": "Jess Weatherbed",
-    "published_date": "2026-12-03T11:24:27-05:00",
-    "importance_score": 6.0,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.983258"
+    "created_at": "2026-12-05T23:36:34.361158"
   },
   {
     "id": "Wired AI_ee45f1173f3c9a66",
@@ -477,7 +446,77 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:48.894733"
+    "created_at": "2026-12-05T23:36:30.308769"
+  },
+  {
+    "id": "The Verge AI_1c9bf469b60c29c9",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+    "content": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "source": "The Verge AI",
+    "author": "Nilay Patel",
+    "published_date": "2026-12-05T10:00:00-05:00",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:29.305840"
+  },
+  {
+    "id": "The Verge AI_1c426d43b77d0569",
+    "title": "Silicon Valley, is this your king?",
+    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could.",
+    "content": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "source": "The Verge AI",
+    "author": "Elizabeth Lopatto",
+    "published_date": "2026-12-03T18:15:00-05:00",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:29.306017"
+  },
+  {
+    "id": "Wired AI_5c717326505591c7",
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+    "content": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "source": "Wired AI",
+    "author": "Lily Hay Newman",
+    "published_date": "Sat, 05 Dec 2026 13:00:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:30.308721"
+  },
+  {
+    "id": "Wired AI_017266943b3786a1",
+    "title": "Jensen Huang’s Story Keeps Changing",
+    "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+    "content": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+    "source": "Wired AI",
+    "author": "Lauren Goode, Louise Matsakis",
+    "published_date": "Thu, 03 Dec 2026 22:13:08 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:30.308845"
   },
   {
     "id": "MIT Technology Review_654a605d4fab21bf",
@@ -495,24 +534,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929693"
+    "created_at": "2026-12-05T23:36:33.278645"
   },
   {
-    "id": "Hugging Face Blog_eea5fb8f87eb8815",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "summary": "",
-    "content": "",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "source": "Hugging Face Blog",
-    "author": "",
-    "published_date": "Fri, 04 Dec 2026 15:30:06 GMT",
-    "importance_score": 5.800000000000001,
+    "id": "Google AI Blog_0372017d47137676",
+    "title": "The latest AI news we announced in November 2026",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "content": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "source": "Google AI Blog",
+    "author": "News from Google Team",
+    "published_date": "Thu, 03 Dec 2026 17:00:00 +0000",
+    "importance_score": 5.7,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:57.059919"
+    "created_at": "2026-12-05T23:36:32.442074"
   },
   {
     "id": "Google AI Blog_28c9a41d2c171442",
@@ -529,7 +568,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.057876"
+    "created_at": "2026-12-05T23:36:32.442166"
   },
   {
     "id": "Google AI Blog_175710b77595a4f5",
@@ -546,7 +585,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.057912"
+    "created_at": "2026-12-05T23:36:32.442202"
   },
   {
     "id": "Google AI Blog_3899b52401ffa439",
@@ -563,7 +602,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.057958"
+    "created_at": "2026-12-05T23:36:32.442245"
   },
   {
     "id": "Google AI Blog_909b5cc816ae5e5c",
@@ -580,25 +619,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.058007"
-  },
-  {
-    "id": "The Verge AI_a620f5638cdf46aa",
-    "title": "LinkedIn still has a ton of AI posts",
-    "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.",
-    "content": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-    "source": "The Verge AI",
-    "author": "Stevie Bonifield",
-    "published_date": "2026-12-03T12:30:05-05:00",
-    "importance_score": 5.6000000000000005,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.983219"
+    "created_at": "2026-12-05T23:36:32.442291"
   },
   {
     "id": "OpenAI News_34606e23820e7594",
@@ -615,7 +636,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.198719"
+    "created_at": "2026-12-05T23:36:35.540434"
   },
   {
     "id": "TechCrunch AI_4ef04fe3b3c68b56",
@@ -632,24 +653,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:46.957036"
-  },
-  {
-    "id": "TechCrunch AI_094a26be589f6a47",
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "content": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Fri, 04 Dec 2026 00:14:12 +0000",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:46.957127"
+    "created_at": "2026-12-05T23:36:28.328785"
   },
   {
     "id": "The Verge AI_67535e8865b7331a",
@@ -666,7 +670,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.982918"
+    "created_at": "2026-12-05T23:36:29.305935"
   },
   {
     "id": "The Verge AI_b7afbfe80ac3454b",
@@ -683,41 +687,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.982972"
-  },
-  {
-    "id": "The Verge AI_68bc6bf4b72a4208",
-    "title": "Rumors of the encryption AI apocalypse keep coming",
-    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
-    "content": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-    "source": "The Verge AI",
-    "author": "Yael Grauer",
-    "published_date": "2026-12-03T17:59:14-05:00",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.983061"
-  },
-  {
-    "id": "The Verge AI_b291d4cf6b07a920",
-    "title": "My AI shopping agent failed me on Black Friday",
-    "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf.",
-    "content": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf.",
-    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "source": "The Verge AI",
-    "author": "Mia Sato",
-    "published_date": "2026-12-03T12:42:52-05:00",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:47.983186"
+    "created_at": "2026-12-05T23:36:29.305980"
   },
   {
     "id": "Wired AI_eb70de5d351050ac",
@@ -734,7 +704,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-05T14:53:48.894780"
+    "created_at": "2026-12-05T23:36:30.308809"
   },
   {
     "id": "Ars Technica_0dbcc75b9a0e3b21",
@@ -751,7 +721,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:49.964740"
+    "created_at": "2026-12-05T23:36:31.260494"
   },
   {
     "id": "Ars Technica_1a0b5e1e307aefab",
@@ -768,7 +738,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:49.964809"
+    "created_at": "2026-12-05T23:36:31.260574"
   },
   {
     "id": "MIT Technology Review_8123bef1b89bd276",
@@ -785,7 +755,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929346"
+    "created_at": "2026-12-05T23:36:33.278305"
   },
   {
     "id": "MIT Technology Review_b3930817cce0687d",
@@ -802,7 +772,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929493"
+    "created_at": "2026-12-05T23:36:33.278421"
+  },
+  {
+    "id": "Hugging Face Blog_eea5fb8f87eb8815",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "",
+    "content": "",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "Hugging Face Blog",
+    "author": "",
+    "published_date": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "importance_score": 5.300000000000001,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:38.401671"
   },
   {
     "id": "OpenAI News_a4b9fdcd41aa35e9",
@@ -819,7 +806,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.198758"
+    "created_at": "2026-12-05T23:36:35.540467"
   },
   {
     "id": "OpenAI News_c8f035b8b77008a9",
@@ -836,7 +823,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:54.198850"
+    "created_at": "2026-12-05T23:36:35.540550"
+  },
+  {
+    "id": "The Verge AI_68bc6bf4b72a4208",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
+    "content": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "source": "The Verge AI",
+    "author": "Yael Grauer",
+    "published_date": "2026-12-03T17:59:14-05:00",
+    "importance_score": 4.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-05T23:36:29.306059"
   },
   {
     "id": "Wired AI_b63e40eeca27332f",
@@ -853,7 +857,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:48.894964"
+    "created_at": "2026-12-05T23:36:30.308963"
   },
   {
     "id": "Wired AI_cb05162d7b6647d7",
@@ -870,7 +874,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:48.895005"
+    "created_at": "2026-12-05T23:36:30.308998"
   },
   {
     "id": "Wired AI_645c191d7d47d378",
@@ -887,7 +891,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-05T14:53:48.895046"
+    "created_at": "2026-12-05T23:36:30.309032"
   },
   {
     "id": "MIT Technology Review_2c9f22263bbe4e70",
@@ -904,7 +908,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929535"
+    "created_at": "2026-12-05T23:36:33.278479"
   },
   {
     "id": "MIT Technology Review_a1f0edac1513f92b",
@@ -921,7 +925,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929576"
+    "created_at": "2026-12-05T23:36:33.278521"
   },
   {
     "id": "MIT Technology Review_48d71d60f4226ecd",
@@ -938,7 +942,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929631"
+    "created_at": "2026-12-05T23:36:33.278587"
   },
   {
     "id": "MIT Technology Review_fcaf0c1746854bb3",
@@ -955,7 +959,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929746"
+    "created_at": "2026-12-05T23:36:33.278693"
   },
   {
     "id": "Ars Technica_c7f81779ec1b50a6",
@@ -972,7 +976,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:49.964779"
+    "created_at": "2026-12-05T23:36:31.260543"
   },
   {
     "id": "Ars Technica_2dddf2933ee46594",
@@ -989,7 +993,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:49.964878"
+    "created_at": "2026-12-05T23:36:31.260644"
   },
   {
     "id": "Ars Technica_b6d8c86e086a4ae8",
@@ -1006,7 +1010,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:49.964908"
+    "created_at": "2026-12-05T23:36:31.260675"
   },
   {
     "id": "Hugging Face Blog_95a0f6f6d6499c08",
@@ -1023,7 +1027,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:57.059986"
+    "created_at": "2026-12-05T23:36:38.401737"
   },
   {
     "id": "MIT Technology Review_85c7686591463a41",
@@ -1038,7 +1042,7 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:51.929796"
+    "created_at": "2026-12-05T23:36:33.278738"
   },
   {
     "id": "Ars Technica_ca0a9d6027ba973e",
@@ -1055,7 +1059,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:53:49.964840"
+    "created_at": "2026-12-05T23:36:31.260606"
   },
   {
     "id": "Lobsters AI_ac44f9413e5de22c",
@@ -1073,6 +1077,6 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T14:54:06.040722"
+    "created_at": "2026-12-05T23:36:47.676206"
   }
 ]
