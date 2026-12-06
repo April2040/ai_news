@@ -1,61 +1,5 @@
 [
   {
-    "id": "The Verge AI_3db353835fffaff2",
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-    "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-05T14:49:32-05:00",
-    "importance_score": 8.3,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.305790"
-  },
-  {
-    "id": "TechCrunch AI_26f3872e979d5821",
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "content": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "source": "TechCrunch AI",
-    "author": "Julie Bort",
-    "published_date": "Sat, 05 Dec 2026 00:14:47 +0000",
-    "importance_score": 8.100000000000001,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:28.328707"
-  },
-  {
-    "id": "TechCrunch AI_960eeb9a72f40bdd",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "source": "TechCrunch AI",
-    "author": "Anthony Ha",
-    "published_date": "Sat, 05 Dec 2026 20:22:40 +0000",
-    "importance_score": 8.1,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:28.328516"
-  },
-  {
     "id": "OpenAI News_ebd62bbea5318fd3",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
@@ -72,7 +16,26 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540343"
+    "created_at": "2026-12-06T04:51:25.421679"
+  },
+  {
+    "id": "The Verge AI_3db353835fffaff2",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+    "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge AI",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-05T14:49:32-05:00",
+    "importance_score": 7.8,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T04:51:18.971574"
   },
   {
     "id": "OpenAI News_33630236e064cffa",
@@ -91,7 +54,44 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540657"
+    "created_at": "2026-12-06T04:51:25.422254"
+  },
+  {
+    "id": "TechCrunch AI_26f3872e979d5821",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "content": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "source": "TechCrunch AI",
+    "author": "Julie Bort",
+    "published_date": "Sat, 05 Dec 2026 00:14:47 +0000",
+    "importance_score": 7.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T04:51:17.954833"
+  },
+  {
+    "id": "TechCrunch AI_960eeb9a72f40bdd",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sat, 05 Dec 2026 20:22:40 +0000",
+    "importance_score": 7.6,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T04:51:17.954499"
   },
   {
     "id": "OpenAI News_f234870e204781d4",
@@ -110,7 +110,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540399"
+    "created_at": "2026-12-06T04:51:25.421768"
   },
   {
     "id": "TechCrunch AI_03c3f1466a042c62",
@@ -128,7 +128,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:28.328745"
+    "created_at": "2026-12-06T04:51:17.954906"
   },
   {
     "id": "TechCrunch AI_8f6cf61b8dba2e92",
@@ -146,25 +146,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:28.328627"
-  },
-  {
-    "id": "TechCrunch AI_7429871f5c21203f",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "content": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "source": "TechCrunch AI",
-    "author": "Julie Bort",
-    "published_date": "Sat, 05 Dec 2026 01:29:08 +0000",
-    "importance_score": 6.9,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-05T23:36:28.328664"
+    "created_at": "2026-12-06T04:51:17.954681"
   },
   {
     "id": "The Verge AI_5605daf50c336e65",
@@ -181,7 +163,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.306136"
+    "created_at": "2026-12-06T04:51:18.972219"
   },
   {
     "id": "Google AI Blog_ccf1d2b605613ff2",
@@ -198,7 +180,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:32.442323"
+    "created_at": "2026-12-06T04:51:22.094826"
   },
   {
     "id": "MIT Technology Review_465287db0022b2a7",
@@ -216,7 +198,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278367"
+    "created_at": "2026-12-06T04:51:22.963432"
   },
   {
     "id": "OpenAI News_40b02187db767023",
@@ -236,7 +218,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540619"
+    "created_at": "2026-12-06T04:51:25.422181"
   },
   {
     "id": "OpenAI News_c87dcbc353e28ca1",
@@ -254,7 +236,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540504"
+    "created_at": "2026-12-06T04:51:25.421969"
   },
   {
     "id": "OpenAI News_a0d467e53b3f4825",
@@ -272,7 +254,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540580"
+    "created_at": "2026-12-06T04:51:25.422108"
   },
   {
     "id": "The Verge AI_c22ea43bc0a8038a",
@@ -290,7 +272,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.306094"
+    "created_at": "2026-12-06T04:51:18.972138"
   },
   {
     "id": "Wired AI_7841c856998c1a8f",
@@ -308,59 +290,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:30.308929"
+    "created_at": "2026-12-06T04:51:20.024033"
   },
   {
-    "id": "TechCrunch AI_a8c681d63b4842af",
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "id": "TechCrunch AI_7429871f5c21203f",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "content": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "source": "TechCrunch AI",
-    "author": "Anthony Ha",
-    "published_date": "Sat, 05 Dec 2026 18:51:03 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:28.328581"
-  },
-  {
-    "id": "TechCrunch AI_088529911cc6d6be",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "content": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "source": "TechCrunch AI",
-    "author": "Rebecca Bellan",
-    "published_date": "Fri, 04 Dec 2026 00:35:52 +0000",
+    "author": "Julie Bort",
+    "published_date": "Sat, 05 Dec 2026 01:29:08 +0000",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
       "NVIDIA",
       "AI"
     ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:28.328850"
-  },
-  {
-    "id": "The Verge AI_eac7ed50ad284f06",
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-    "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-05T17:46:47-05:00",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.305731"
+    "sentiment": "negative",
+    "created_at": "2026-12-06T04:51:17.954751"
   },
   {
     "id": "The Verge AI_96a7cb6eade61cec",
@@ -378,7 +326,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.305887"
+    "created_at": "2026-12-06T04:51:18.971751"
   },
   {
     "id": "Wired AI_3506a0355d5d30fa",
@@ -395,7 +343,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:30.308886"
+    "created_at": "2026-12-06T04:51:20.023949"
   },
   {
     "id": "Google AI Blog_0f44128a55ca4659",
@@ -412,7 +360,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:32.442133"
+    "created_at": "2026-12-06T04:51:22.094474"
   },
   {
     "id": "DeepMind Blog_b05345f784a53aa9",
@@ -429,7 +377,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:34.361158"
+    "created_at": "2026-12-06T04:51:23.980112"
   },
   {
     "id": "Wired AI_ee45f1173f3c9a66",
@@ -446,7 +394,59 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:30.308769"
+    "created_at": "2026-12-06T04:51:20.023723"
+  },
+  {
+    "id": "TechCrunch AI_a8c681d63b4842af",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sat, 05 Dec 2026 18:51:03 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T04:51:17.954596"
+  },
+  {
+    "id": "TechCrunch AI_088529911cc6d6be",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "content": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "source": "TechCrunch AI",
+    "author": "Rebecca Bellan",
+    "published_date": "Fri, 04 Dec 2026 00:35:52 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T04:51:17.955089"
+  },
+  {
+    "id": "The Verge AI_eac7ed50ad284f06",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+    "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "source": "The Verge AI",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-05T17:46:47-05:00",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T04:51:18.971474"
   },
   {
     "id": "The Verge AI_1c9bf469b60c29c9",
@@ -463,7 +463,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.305840"
+    "created_at": "2026-12-06T04:51:18.971664"
   },
   {
     "id": "The Verge AI_1c426d43b77d0569",
@@ -481,7 +481,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.306017"
+    "created_at": "2026-12-06T04:51:18.971990"
   },
   {
     "id": "Wired AI_5c717326505591c7",
@@ -498,7 +498,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:30.308721"
+    "created_at": "2026-12-06T04:51:20.023638"
   },
   {
     "id": "Wired AI_017266943b3786a1",
@@ -516,7 +516,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:30.308845"
+    "created_at": "2026-12-06T04:51:20.023871"
   },
   {
     "id": "MIT Technology Review_654a605d4fab21bf",
@@ -534,7 +534,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278645"
+    "created_at": "2026-12-06T04:51:22.963879"
   },
   {
     "id": "Google AI Blog_0372017d47137676",
@@ -551,7 +551,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:32.442074"
+    "created_at": "2026-12-06T04:51:22.094370"
   },
   {
     "id": "Google AI Blog_28c9a41d2c171442",
@@ -568,7 +568,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:32.442166"
+    "created_at": "2026-12-06T04:51:22.094537"
   },
   {
     "id": "Google AI Blog_175710b77595a4f5",
@@ -585,7 +585,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:32.442202"
+    "created_at": "2026-12-06T04:51:22.094606"
   },
   {
     "id": "Google AI Blog_3899b52401ffa439",
@@ -602,7 +602,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:32.442245"
+    "created_at": "2026-12-06T04:51:22.094685"
   },
   {
     "id": "Google AI Blog_909b5cc816ae5e5c",
@@ -619,24 +619,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:32.442291"
-  },
-  {
-    "id": "OpenAI News_34606e23820e7594",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-    "content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 04 Dec 2026 00:00:00 GMT",
-    "importance_score": 5.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540434"
+    "created_at": "2026-12-06T04:51:22.094766"
   },
   {
     "id": "TechCrunch AI_4ef04fe3b3c68b56",
@@ -653,7 +636,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:28.328785"
+    "created_at": "2026-12-06T04:51:17.954983"
   },
   {
     "id": "The Verge AI_67535e8865b7331a",
@@ -670,7 +653,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.305935"
+    "created_at": "2026-12-06T04:51:18.971837"
   },
   {
     "id": "The Verge AI_b7afbfe80ac3454b",
@@ -687,7 +670,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.305980"
+    "created_at": "2026-12-06T04:51:18.971922"
   },
   {
     "id": "Wired AI_eb70de5d351050ac",
@@ -704,7 +687,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-05T23:36:30.308809"
+    "created_at": "2026-12-06T04:51:20.023800"
   },
   {
     "id": "Ars Technica_0dbcc75b9a0e3b21",
@@ -721,7 +704,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:31.260494"
+    "created_at": "2026-12-06T04:51:20.992474"
   },
   {
     "id": "Ars Technica_1a0b5e1e307aefab",
@@ -738,7 +721,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:31.260574"
+    "created_at": "2026-12-06T04:51:20.992604"
   },
   {
     "id": "MIT Technology Review_8123bef1b89bd276",
@@ -755,7 +738,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278305"
+    "created_at": "2026-12-06T04:51:22.963306"
   },
   {
     "id": "MIT Technology Review_b3930817cce0687d",
@@ -772,7 +755,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278421"
+    "created_at": "2026-12-06T04:51:22.963532"
   },
   {
     "id": "Hugging Face Blog_eea5fb8f87eb8815",
@@ -789,7 +772,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:38.401671"
+    "created_at": "2026-12-06T04:51:28.145437"
+  },
+  {
+    "id": "OpenAI News_34606e23820e7594",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "importance_score": 5.0,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T04:51:25.421835"
   },
   {
     "id": "OpenAI News_a4b9fdcd41aa35e9",
@@ -806,7 +806,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540467"
+    "created_at": "2026-12-06T04:51:25.421898"
   },
   {
     "id": "OpenAI News_c8f035b8b77008a9",
@@ -823,7 +823,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:35.540550"
+    "created_at": "2026-12-06T04:51:25.422048"
   },
   {
     "id": "The Verge AI_68bc6bf4b72a4208",
@@ -840,7 +840,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:29.306059"
+    "created_at": "2026-12-06T04:51:18.972070"
   },
   {
     "id": "Wired AI_b63e40eeca27332f",
@@ -857,7 +857,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:30.308963"
+    "created_at": "2026-12-06T04:51:20.024098"
   },
   {
     "id": "Wired AI_cb05162d7b6647d7",
@@ -874,7 +874,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:30.308998"
+    "created_at": "2026-12-06T04:51:20.024167"
   },
   {
     "id": "Wired AI_645c191d7d47d378",
@@ -891,7 +891,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-05T23:36:30.309032"
+    "created_at": "2026-12-06T04:51:20.024234"
   },
   {
     "id": "MIT Technology Review_2c9f22263bbe4e70",
@@ -908,7 +908,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278479"
+    "created_at": "2026-12-06T04:51:22.963606"
   },
   {
     "id": "MIT Technology Review_a1f0edac1513f92b",
@@ -925,7 +925,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278521"
+    "created_at": "2026-12-06T04:51:22.963681"
   },
   {
     "id": "MIT Technology Review_48d71d60f4226ecd",
@@ -942,7 +942,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278587"
+    "created_at": "2026-12-06T04:51:22.963775"
   },
   {
     "id": "MIT Technology Review_fcaf0c1746854bb3",
@@ -959,7 +959,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278693"
+    "created_at": "2026-12-06T04:51:22.963972"
   },
   {
     "id": "Ars Technica_c7f81779ec1b50a6",
@@ -976,7 +976,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:31.260543"
+    "created_at": "2026-12-06T04:51:20.992543"
   },
   {
     "id": "Ars Technica_2dddf2933ee46594",
@@ -993,7 +993,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:31.260644"
+    "created_at": "2026-12-06T04:51:20.992732"
   },
   {
     "id": "Ars Technica_b6d8c86e086a4ae8",
@@ -1010,7 +1010,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:31.260675"
+    "created_at": "2026-12-06T04:51:20.992789"
   },
   {
     "id": "Hugging Face Blog_95a0f6f6d6499c08",
@@ -1027,7 +1027,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:38.401737"
+    "created_at": "2026-12-06T04:51:28.145546"
   },
   {
     "id": "MIT Technology Review_85c7686591463a41",
@@ -1042,7 +1042,7 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:33.278738"
+    "created_at": "2026-12-06T04:51:22.964061"
   },
   {
     "id": "Ars Technica_ca0a9d6027ba973e",
@@ -1059,7 +1059,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:31.260606"
+    "created_at": "2026-12-06T04:51:20.992662"
   },
   {
     "id": "Lobsters AI_ac44f9413e5de22c",
@@ -1077,6 +1077,6 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-05T23:36:47.676206"
+    "created_at": "2026-12-06T04:51:37.237788"
   }
 ]
