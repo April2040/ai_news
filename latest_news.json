@@ -1,22 +1,20 @@
 [
   {
-    "id": "The Verge AI_3db353835fffaff2",
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-    "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-05T14:49:32-05:00",
-    "importance_score": 7.8,
+    "id": "TechCrunch AI_ead052122bbfc361",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "content": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "source": "TechCrunch AI",
+    "author": "Jagmeet Singh",
+    "published_date": "Sun, 06 Dec 2026 21:42:49 +0000",
+    "importance_score": 7.7,
     "category": "tech",
     "keywords": [
-      "OpenAI",
-      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217401"
+    "created_at": "2026-12-06T23:44:12.663244"
   },
   {
     "id": "OpenAI News_33630236e064cffa",
@@ -35,7 +33,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467604"
+    "created_at": "2026-12-06T23:44:20.151519"
   },
   {
     "id": "TechCrunch AI_26f3872e979d5821",
@@ -53,26 +51,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:40.204325"
-  },
-  {
-    "id": "TechCrunch AI_960eeb9a72f40bdd",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "source": "TechCrunch AI",
-    "author": "Anthony Ha",
-    "published_date": "Sat, 05 Dec 2026 20:22:40 +0000",
-    "importance_score": 7.6,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:40.204076"
+    "created_at": "2026-12-06T23:44:12.663784"
   },
   {
     "id": "OpenAI News_ebd62bbea5318fd3",
@@ -91,79 +70,62 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467189"
+    "created_at": "2026-12-06T23:44:20.150913"
   },
   {
-    "id": "OpenAI News_f234870e204781d4",
-    "title": "Expanding AI access for California’s public servants",
-    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 04 Dec 2026 16:00:00 GMT",
-    "importance_score": 7.3999999999999995,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "ChatGPT",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467264"
-  },
-  {
-    "id": "TechCrunch AI_03c3f1466a042c62",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "content": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Fri, 04 Dec 2026 21:02:42 +0000",
-    "importance_score": 7.1000000000000005,
+    "id": "The Verge AI_3db353835fffaff2",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+    "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge AI",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-05T14:49:32-05:00",
+    "importance_score": 7.3,
     "category": "tech",
     "keywords": [
       "OpenAI",
+      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:40.204376"
+    "created_at": "2026-12-06T23:44:13.666223"
   },
   {
-    "id": "TechCrunch AI_8f6cf61b8dba2e92",
-    "title": "Jensen Huang does not recall",
-    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-    "content": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "id": "The Verge AI_b4b0f4050b588d8e",
+    "title": "Apple could build an App Store for AI agents",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+    "content": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "source": "The Verge AI",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-06T14:11:59-05:00",
+    "importance_score": 7.2,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:13.665964"
+  },
+  {
+    "id": "TechCrunch AI_960eeb9a72f40bdd",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "source": "TechCrunch AI",
     "author": "Anthony Ha",
-    "published_date": "Sat, 05 Dec 2026 16:45:11 +0000",
-    "importance_score": 6.9,
+    "published_date": "Sat, 05 Dec 2026 20:22:40 +0000",
+    "importance_score": 7.1,
     "category": "tech",
     "keywords": [
-      "NVIDIA",
+      "OpenAI",
+      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:40.204216"
-  },
-  {
-    "id": "The Verge AI_5605daf50c336e65",
-    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-    "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games.",
-    "content": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games.",
-    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-    "source": "The Verge AI",
-    "author": "Jay Peters",
-    "published_date": "2026-12-03T13:00:00-05:00",
-    "importance_score": 6.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217890"
+    "created_at": "2026-12-06T23:44:12.663483"
   },
   {
     "id": "Google AI Blog_ccf1d2b605613ff2",
@@ -180,7 +142,26 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:44.366878"
+    "created_at": "2026-12-06T23:44:16.826113"
+  },
+  {
+    "id": "OpenAI News_f234870e204781d4",
+    "title": "Expanding AI access for California’s public servants",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "importance_score": 6.8999999999999995,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "ChatGPT",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:20.151008"
   },
   {
     "id": "OpenAI News_40b02187db767023",
@@ -200,7 +181,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467553"
+    "created_at": "2026-12-06T23:44:20.151446"
   },
   {
     "id": "OpenAI News_c87dcbc353e28ca1",
@@ -218,7 +199,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467410"
+    "created_at": "2026-12-06T23:44:20.151219"
   },
   {
     "id": "OpenAI News_a0d467e53b3f4825",
@@ -236,25 +217,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467500"
-  },
-  {
-    "id": "The Verge AI_c22ea43bc0a8038a",
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-    "content": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "source": "The Verge AI",
-    "author": "Justine Calma",
-    "published_date": "2026-12-03T15:22:46-05:00",
-    "importance_score": 6.6000000000000005,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217828"
+    "created_at": "2026-12-06T23:44:20.151371"
   },
   {
     "id": "Wired AI_7841c856998c1a8f",
@@ -272,7 +235,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:42.176703"
+    "created_at": "2026-12-06T23:44:14.682968"
+  },
+  {
+    "id": "TechCrunch AI_8f6cf61b8dba2e92",
+    "title": "Jensen Huang does not recall",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "content": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sat, 05 Dec 2026 16:45:11 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:12.663634"
   },
   {
     "id": "TechCrunch AI_7429871f5c21203f",
@@ -290,42 +271,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-06T14:52:40.204267"
-  },
-  {
-    "id": "The Verge AI_96a7cb6eade61cec",
-    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.",
-    "content": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.",
-    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-    "source": "The Verge AI",
-    "author": "Gaby Del Valle",
-    "published_date": "2026-12-04T13:45:03-05:00",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217536"
-  },
-  {
-    "id": "Wired AI_df4c05a32004c16e",
-    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-    "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-    "content": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-    "source": "Wired AI",
-    "author": "Reece Rogers",
-    "published_date": "Sun, 06 Dec 2026 12:00:00 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:42.176368"
+    "created_at": "2026-12-06T23:44:12.663704"
   },
   {
     "id": "MIT Technology Review_465287db0022b2a7",
@@ -343,7 +289,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.307546"
+    "created_at": "2026-12-06T23:44:17.698789"
   },
   {
     "id": "Wired AI_3506a0355d5d30fa",
@@ -360,7 +306,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:42.176646"
+    "created_at": "2026-12-06T23:44:14.682886"
   },
   {
     "id": "Google AI Blog_0f44128a55ca4659",
@@ -377,7 +323,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:44.366612"
+    "created_at": "2026-12-06T23:44:16.825764"
   },
   {
     "id": "DeepMind Blog_b05345f784a53aa9",
@@ -394,34 +340,51 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:46.313138"
+    "created_at": "2026-12-06T23:44:18.772383"
   },
   {
-    "id": "TechCrunch AI_a8c681d63b4842af",
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "id": "TechCrunch AI_60516cd675487d76",
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "content": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "source": "TechCrunch AI",
     "author": "Anthony Ha",
-    "published_date": "Sat, 05 Dec 2026 18:51:03 +0000",
+    "published_date": "Sun, 06 Dec 2026 16:32:36 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:40.204156"
+    "created_at": "2026-12-06T23:44:12.663390"
   },
   {
-    "id": "TechCrunch AI_088529911cc6d6be",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "content": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "source": "TechCrunch AI",
-    "author": "Rebecca Bellan",
-    "published_date": "Fri, 04 Dec 2026 00:35:52 +0000",
+    "id": "The Verge AI_98baa0ef61a8c309",
+    "title": "YouTube is demonetizing AI music",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+    "content": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "source": "The Verge AI",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-06T11:21:15-05:00",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:13.666050"
+  },
+  {
+    "id": "The Verge AI_96a7cb6eade61cec",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.",
+    "content": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "source": "The Verge AI",
+    "author": "Gaby Del Valle",
+    "published_date": "2026-12-04T13:45:03-05:00",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
@@ -429,41 +392,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:40.204511"
-  },
-  {
-    "id": "The Verge AI_eac7ed50ad284f06",
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-    "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-05T17:46:47-05:00",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217321"
-  },
-  {
-    "id": "The Verge AI_1c9bf469b60c29c9",
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
-    "content": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
-    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "source": "The Verge AI",
-    "author": "Nilay Patel",
-    "published_date": "2026-12-05T10:00:00-05:00",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217470"
+    "created_at": "2026-12-06T23:44:13.666423"
   },
   {
     "id": "The Verge AI_1c426d43b77d0569",
@@ -481,7 +410,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217711"
+    "created_at": "2026-12-06T23:44:13.666657"
+  },
+  {
+    "id": "Wired AI_df4c05a32004c16e",
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "content": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "source": "Wired AI",
+    "author": "Reece Rogers",
+    "published_date": "Sun, 06 Dec 2026 12:00:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:14.682501"
   },
   {
     "id": "Wired AI_017266943b3786a1",
@@ -499,7 +445,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:42.176592"
+    "created_at": "2026-12-06T23:44:14.682809"
   },
   {
     "id": "MIT Technology Review_654a605d4fab21bf",
@@ -517,7 +463,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.307906"
+    "created_at": "2026-12-06T23:44:17.699238"
   },
   {
     "id": "Google AI Blog_0372017d47137676",
@@ -534,7 +480,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:44.366536"
+    "created_at": "2026-12-06T23:44:16.825665"
   },
   {
     "id": "Google AI Blog_28c9a41d2c171442",
@@ -551,7 +497,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:44.366656"
+    "created_at": "2026-12-06T23:44:16.825827"
   },
   {
     "id": "Google AI Blog_175710b77595a4f5",
@@ -568,7 +514,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:44.366704"
+    "created_at": "2026-12-06T23:44:16.825893"
   },
   {
     "id": "Google AI Blog_3899b52401ffa439",
@@ -585,7 +531,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:44.366761"
+    "created_at": "2026-12-06T23:44:16.825972"
   },
   {
     "id": "Google AI Blog_909b5cc816ae5e5c",
@@ -602,7 +548,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:44.366834"
+    "created_at": "2026-12-06T23:44:16.826053"
   },
   {
     "id": "Wired AI_ee45f1173f3c9a66",
@@ -619,7 +565,58 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:42.176491"
+    "created_at": "2026-12-06T23:44:14.682667"
+  },
+  {
+    "id": "TechCrunch AI_a8c681d63b4842af",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sat, 05 Dec 2026 18:51:03 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:12.663559"
+  },
+  {
+    "id": "The Verge AI_eac7ed50ad284f06",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+    "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "source": "The Verge AI",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-05T17:46:47-05:00",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:13.666132"
+  },
+  {
+    "id": "The Verge AI_1c9bf469b60c29c9",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+    "content": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "source": "The Verge AI",
+    "author": "Nilay Patel",
+    "published_date": "2026-12-05T10:00:00-05:00",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:13.666330"
   },
   {
     "id": "Wired AI_5c717326505591c7",
@@ -636,7 +633,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:42.176437"
+    "created_at": "2026-12-06T23:44:14.682592"
   },
   {
     "id": "Ars Technica_0dbcc75b9a0e3b21",
@@ -653,7 +650,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:43.221872"
+    "created_at": "2026-12-06T23:44:15.701524"
   },
   {
     "id": "Ars Technica_1a0b5e1e307aefab",
@@ -670,24 +667,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:43.221967"
-  },
-  {
-    "id": "Hugging Face Blog_eea5fb8f87eb8815",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "summary": "",
-    "content": "",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "source": "Hugging Face Blog",
-    "author": "",
-    "published_date": "Fri, 04 Dec 2026 15:30:06 GMT",
-    "importance_score": 5.300000000000001,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:50.372408"
+    "created_at": "2026-12-06T23:44:15.701655"
   },
   {
     "id": "OpenAI News_34606e23820e7594",
@@ -704,7 +684,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467314"
+    "created_at": "2026-12-06T23:44:20.151076"
   },
   {
     "id": "OpenAI News_a4b9fdcd41aa35e9",
@@ -721,7 +701,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467359"
+    "created_at": "2026-12-06T23:44:20.151144"
   },
   {
     "id": "OpenAI News_c8f035b8b77008a9",
@@ -738,24 +718,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:47.467461"
-  },
-  {
-    "id": "TechCrunch AI_4ef04fe3b3c68b56",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "content": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "source": "TechCrunch AI",
-    "author": "Aditya Mehta",
-    "published_date": "Fri, 04 Dec 2026 13:00:00 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:40.204430"
+    "created_at": "2026-12-06T23:44:20.151291"
   },
   {
     "id": "The Verge AI_67535e8865b7331a",
@@ -772,7 +735,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217600"
+    "created_at": "2026-12-06T23:44:13.666510"
   },
   {
     "id": "The Verge AI_b7afbfe80ac3454b",
@@ -789,7 +752,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217662"
+    "created_at": "2026-12-06T23:44:13.666592"
   },
   {
     "id": "The Verge AI_68bc6bf4b72a4208",
@@ -806,7 +769,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:41.217768"
+    "created_at": "2026-12-06T23:44:13.666737"
   },
   {
     "id": "Wired AI_eb70de5d351050ac",
@@ -823,7 +786,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-06T14:52:42.176544"
+    "created_at": "2026-12-06T23:44:14.682740"
   },
   {
     "id": "Wired AI_b63e40eeca27332f",
@@ -840,7 +803,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:42.176748"
+    "created_at": "2026-12-06T23:44:14.683034"
   },
   {
     "id": "Wired AI_cb05162d7b6647d7",
@@ -857,7 +820,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:42.176795"
+    "created_at": "2026-12-06T23:44:14.683101"
   },
   {
     "id": "MIT Technology Review_8123bef1b89bd276",
@@ -874,7 +837,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.307463"
+    "created_at": "2026-12-06T23:44:17.698671"
   },
   {
     "id": "MIT Technology Review_b3930817cce0687d",
@@ -891,7 +854,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.307617"
+    "created_at": "2026-12-06T23:44:17.698887"
   },
   {
     "id": "MIT Technology Review_2c9f22263bbe4e70",
@@ -908,7 +871,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.307669"
+    "created_at": "2026-12-06T23:44:17.698961"
   },
   {
     "id": "MIT Technology Review_a1f0edac1513f92b",
@@ -925,7 +888,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.307723"
+    "created_at": "2026-12-06T23:44:17.699038"
   },
   {
     "id": "MIT Technology Review_48d71d60f4226ecd",
@@ -942,7 +905,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.307792"
+    "created_at": "2026-12-06T23:44:17.699135"
   },
   {
     "id": "MIT Technology Review_fcaf0c1746854bb3",
@@ -959,7 +922,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.307975"
+    "created_at": "2026-12-06T23:44:17.699348"
   },
   {
     "id": "Ars Technica_c7f81779ec1b50a6",
@@ -976,7 +939,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:43.221924"
+    "created_at": "2026-12-06T23:44:15.701593"
   },
   {
     "id": "Ars Technica_2dddf2933ee46594",
@@ -993,7 +956,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:43.222058"
+    "created_at": "2026-12-06T23:44:15.701784"
   },
   {
     "id": "Ars Technica_b6d8c86e086a4ae8",
@@ -1010,7 +973,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:43.222096"
+    "created_at": "2026-12-06T23:44:15.701842"
+  },
+  {
+    "id": "Hugging Face Blog_eea5fb8f87eb8815",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "",
+    "content": "",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "Hugging Face Blog",
+    "author": "",
+    "published_date": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "importance_score": 4.800000000000001,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-06T23:44:22.874150"
   },
   {
     "id": "Hugging Face Blog_95a0f6f6d6499c08",
@@ -1027,7 +1007,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:50.372498"
+    "created_at": "2026-12-06T23:44:22.874267"
   },
   {
     "id": "MIT Technology Review_85c7686591463a41",
@@ -1042,7 +1022,7 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:45.308037"
+    "created_at": "2026-12-06T23:44:17.699440"
   },
   {
     "id": "Ars Technica_ca0a9d6027ba973e",
@@ -1059,7 +1039,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:43.222009"
+    "created_at": "2026-12-06T23:44:15.701714"
   },
   {
     "id": "Lobsters AI_ac44f9413e5de22c",
@@ -1077,6 +1057,6 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-06T14:52:59.479372"
+    "created_at": "2026-12-06T23:44:31.917236"
   }
 ]
