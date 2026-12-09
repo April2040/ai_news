@@ -1,60 +1,5 @@
 [
   {
-    "id": "TechCrunch AI_694e09040ff7550e",
-    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-    "content": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-    "source": "TechCrunch AI",
-    "author": "Amanda Silberling",
-    "published_date": "Tue, 08 Dec 2026 15:01:22 +0000",
-    "importance_score": 8.7,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.078305"
-  },
-  {
-    "id": "The Verge AI_885c9393243375c4",
-    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share...",
-    "content": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "source": "The Verge AI",
-    "author": "Emma Roth",
-    "published_date": "2026-12-07T13:26:12-05:00",
-    "importance_score": 8.6,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675682"
-  },
-  {
-    "id": "Wired AI_7f154dd59b732c5a",
-    "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-    "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-    "content": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-    "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-    "source": "Wired AI",
-    "author": "Julian Chokkattu",
-    "published_date": "Tue, 08 Dec 2026 17:00:00 +0000",
-    "importance_score": 8.6,
-    "category": "tech",
-    "keywords": [
-      "DeepMind",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:26.622125"
-  },
-  {
     "id": "Wired AI_004b4b69ff702547",
     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
     "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
@@ -70,60 +15,63 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:26.622238"
+    "created_at": "2026-12-09T03:01:37.332253"
   },
   {
-    "id": "The Verge AI_61f7006798a017b7",
-    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-    "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop...",
-    "content": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop...",
-    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "id": "The Verge AI_9695e3152e6f8465",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
+    "content": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
     "source": "The Verge AI",
-    "author": "Jay Peters",
-    "published_date": "2026-12-08T12:00:00-05:00",
-    "importance_score": 8.4,
+    "author": "Emma Roth",
+    "published_date": "2026-12-08T16:31:00-05:00",
+    "importance_score": 8.100000000000001,
     "category": "tech",
     "keywords": [
+      "Anthropic",
+      "Claude",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675343"
+    "created_at": "2026-12-09T03:01:36.300652"
   },
   {
-    "id": "TechCrunch AI_bc1703a7811e574a",
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-    "content": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-    "source": "TechCrunch AI",
-    "author": "Aisha Malik",
-    "published_date": "Tue, 08 Dec 2026 14:00:00 +0000",
-    "importance_score": 8.3,
+    "id": "The Verge AI_885c9393243375c4",
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share...",
+    "content": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "source": "The Verge AI",
+    "author": "Emma Roth",
+    "published_date": "2026-12-07T13:26:12-05:00",
+    "importance_score": 8.100000000000001,
     "category": "tech",
     "keywords": [
-      "GPT",
-      "ChatGPT",
+      "OpenAI",
+      "NVIDIA",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.078404"
+    "created_at": "2026-12-09T03:01:36.301170"
   },
   {
-    "id": "Google AI Blog_8cda178cf530158a",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "content": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "source": "Google AI Blog",
-    "author": "",
+    "id": "Wired AI_7f154dd59b732c5a",
+    "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+    "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+    "content": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+    "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+    "source": "Wired AI",
+    "author": "Julian Chokkattu",
     "published_date": "Tue, 08 Dec 2026 17:00:00 +0000",
-    "importance_score": 8.2,
+    "importance_score": 8.100000000000001,
     "category": "tech",
     "keywords": [
+      "DeepMind",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:28.882206"
+    "created_at": "2026-12-09T03:01:37.332193"
   },
   {
     "id": "OpenAI News_d128c8c5319a62a9",
@@ -143,7 +91,112 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175394"
+    "created_at": "2026-12-09T03:01:42.651107"
+  },
+  {
+    "id": "The Verge AI_61f7006798a017b7",
+    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop...",
+    "content": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop...",
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "source": "The Verge AI",
+    "author": "Jay Peters",
+    "published_date": "2026-12-08T12:00:00-05:00",
+    "importance_score": 7.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:36.300948"
+  },
+  {
+    "id": "TechCrunch AI_ae4153c0e231709c",
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "content": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source": "TechCrunch AI",
+    "author": "Julie Bort",
+    "published_date": "Tue, 08 Dec 2026 23:06:51 +0000",
+    "importance_score": 7.8,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:35.354186"
+  },
+  {
+    "id": "Google AI Blog_8cda178cf530158a",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "content": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "source": "Google AI Blog",
+    "author": "",
+    "published_date": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "importance_score": 7.7,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:39.535650"
+  },
+  {
+    "id": "OpenAI News_afdbc0ead01c2874",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Tue, 08 Dec 2026 18:00:00 GMT",
+    "importance_score": 7.7,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:42.650992"
+  },
+  {
+    "id": "TechCrunch AI_a4c7f15035c287fd",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "content": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "source": "TechCrunch AI",
+    "author": "Russell Brandom",
+    "published_date": "Tue, 08 Dec 2026 20:32:13 +0000",
+    "importance_score": 7.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:35.354268"
+  },
+  {
+    "id": "TechCrunch AI_6b82edcb89ed6542",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "content": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source": "TechCrunch AI",
+    "author": "Lucas Ropek",
+    "published_date": "Tue, 08 Dec 2026 19:45:07 +0000",
+    "importance_score": 7.4,
+    "category": "tech",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:35.354331"
   },
   {
     "id": "Google AI Blog_36227d22c0917a9d",
@@ -154,13 +207,13 @@
     "source": "Google AI Blog",
     "author": "Frank Guan",
     "published_date": "Mon, 07 Dec 2026 18:00:00 +0000",
-    "importance_score": 7.7,
+    "importance_score": 7.2,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:28.882283"
+    "created_at": "2026-12-09T03:01:39.535721"
   },
   {
     "id": "MIT Technology Review_93dbc1d9d9de4562",
@@ -171,47 +224,13 @@
     "source": "MIT Technology Review",
     "author": "Thomas Macaulay",
     "published_date": "Tue, 08 Dec 2026 13:10:00 +0000",
-    "importance_score": 7.6000000000000005,
+    "importance_score": 7.1000000000000005,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-08T17:26:29.712883"
-  },
-  {
-    "id": "TechCrunch AI_3c1999d9eee7561d",
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "content": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-    "source": "TechCrunch AI",
-    "author": "Sarah Perez",
-    "published_date": "Tue, 08 Dec 2026 16:00:00 +0000",
-    "importance_score": 7.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.078133"
-  },
-  {
-    "id": "TechCrunch AI_42fb95e80d5c2742",
-    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-    "content": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-    "source": "TechCrunch AI",
-    "author": "Ivan Mehta",
-    "published_date": "Tue, 08 Dec 2026 16:00:00 +0000",
-    "importance_score": 7.2,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.078042"
+    "created_at": "2026-12-09T03:01:40.351749"
   },
   {
     "id": "MIT Technology Review_96e2f893258efba5",
@@ -229,7 +248,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:29.713173"
+    "created_at": "2026-12-09T03:01:40.351961"
   },
   {
     "id": "MIT Technology Review_e2040e0c6d5f3fca",
@@ -247,7 +266,42 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:29.713284"
+    "created_at": "2026-12-09T03:01:40.352024"
+  },
+  {
+    "id": "TechCrunch AI_54ccf518e5938254",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "content": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "source": "TechCrunch AI",
+    "author": "Ivan Mehta",
+    "published_date": "Tue, 08 Dec 2026 18:00:00 +0000",
+    "importance_score": 6.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:35.354420"
+  },
+  {
+    "id": "The Verge AI_0bc82e994e27e1af",
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
+    "content": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "source": "The Verge AI",
+    "author": "Emma Roth",
+    "published_date": "2026-12-08T14:40:46-05:00",
+    "importance_score": 6.9,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:36.300730"
   },
   {
     "id": "OpenAI News_ebd62bbea5318fd3",
@@ -266,7 +320,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175488"
+    "created_at": "2026-12-09T03:01:42.651158"
   },
   {
     "id": "OpenAI News_f234870e204781d4",
@@ -285,46 +339,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175569"
-  },
-  {
-    "id": "OpenAI News_40b02187db767023",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "content": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Wed, 02 Dec 2026 01:05:00 GMT",
-    "importance_score": 6.8999999999999995,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "ChatGPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175975"
-  },
-  {
-    "id": "The Verge AI_3db353835fffaff2",
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-    "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-05T14:49:32-05:00",
-    "importance_score": 6.8,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.676031"
+    "created_at": "2026-12-09T03:01:42.651208"
   },
   {
     "id": "arXiv AI_37994592061c6195",
@@ -341,7 +356,24 @@
       "Claude"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:38.130026"
+    "created_at": "2026-12-09T03:01:48.732481"
+  },
+  {
+    "id": "TechCrunch AI_64502ef995e71cc3",
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "content": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "source": "TechCrunch AI",
+    "author": "Ivan Mehta",
+    "published_date": "Tue, 08 Dec 2026 16:00:00 +0000",
+    "importance_score": 6.7,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:35.354487"
   },
   {
     "id": "OpenAI News_c87dcbc353e28ca1",
@@ -359,7 +391,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175767"
+    "created_at": "2026-12-09T03:01:42.651331"
   },
   {
     "id": "OpenAI News_a0d467e53b3f4825",
@@ -377,25 +409,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175901"
-  },
-  {
-    "id": "Lobsters AI_41c44743f5131a45",
-    "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
-    "summary": "Abstract: To discover what deep learning is missing, let’s see how far we can go with deep learning missing. We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI, a test of fluid reasoning.",
-    "content": "Abstract: To discover what deep learning is missing, let’s see how far we can go with deep learning missing. We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI, a test of fluid reasoning.",
-    "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-    "source": "Lobsters AI",
-    "author": "ncase.me via Rexxar",
-    "published_date": "Mon, 07 Dec 2026 18:11:48 -0600",
-    "importance_score": 6.7,
-    "category": "tech",
-    "keywords": [
-      "deep learning",
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-08T17:26:44.130038"
+    "created_at": "2026-12-09T03:01:42.651412"
   },
   {
     "id": "Wired AI_7841c856998c1a8f",
@@ -413,7 +427,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:26.622759"
+    "created_at": "2026-12-09T03:01:37.332596"
+  },
+  {
+    "id": "The Verge AI_ee6c54436f3dc0ac",
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.",
+    "content": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "source": "The Verge AI",
+    "author": "Lauren Feiner",
+    "published_date": "2026-12-08T13:21:20-05:00",
+    "importance_score": 6.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:36.300802"
   },
   {
     "id": "arXiv AI_cd799765a0c3fb5d",
@@ -430,92 +461,24 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-08T17:26:38.129623"
+    "created_at": "2026-12-09T03:01:48.732188"
   },
   {
-    "id": "TechCrunch AI_69de7ce657dcdb39",
-    "title": "Roblox brings its AI game creation tool Build to the US",
-    "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-    "content": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-    "source": "TechCrunch AI",
-    "author": "Aisha Malik",
-    "published_date": "Tue, 08 Dec 2026 15:41:08 +0000",
+    "id": "Ars Technica_627c764f70f2dc93",
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "content": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "source": "Ars Technica",
+    "author": "Dan Goodin",
+    "published_date": "Tue, 08 Dec 2026 19:44:47 +0000",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.078232"
-  },
-  {
-    "id": "The Verge AI_acd2e6aacab27a8a",
-    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-    "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest []",
-    "content": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest []",
-    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-    "source": "The Verge AI",
-    "author": "David Pierce",
-    "published_date": "2026-12-08T11:00:00-05:00",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675443"
-  },
-  {
-    "id": "The Verge AI_e570762d2ef7ea81",
-    "title": "The Verge’s 2026 in review",
-    "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
-    "content": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
-    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-    "source": "The Verge AI",
-    "author": "Kara Verlaney",
-    "published_date": "2026-12-08T08:35:49-05:00",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675530"
-  },
-  {
-    "id": "The Verge AI_6cdfd3c02ba3398c",
-    "title": "New York Times sues SpaceX over Grok copyright infringement",
-    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot...",
-    "content": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "source": "The Verge AI",
-    "author": "Robert Hart",
-    "published_date": "2026-12-08T06:35:34-05:00",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675607"
-  },
-  {
-    "id": "MIT Technology Review_51b5ddfa7d26a545",
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate...",
-    "content": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate...",
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "source": "MIT Technology Review",
-    "author": "Amit Katwala",
-    "published_date": "Tue, 08 Dec 2026 17:00:00 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:29.712772"
+    "created_at": "2026-12-09T03:01:38.328835"
   },
   {
     "id": "MIT Technology Review_465287db0022b2a7",
@@ -533,24 +496,43 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:29.713473"
+    "created_at": "2026-12-09T03:01:40.352153"
   },
   {
-    "id": "The Verge AI_b4b0f4050b588d8e",
-    "title": "Apple could build an App Store for AI agents",
-    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
-    "content": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-06T14:11:59-05:00",
+    "id": "OpenAI News_5feef6ed1d887b1d",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "content": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Tue, 08 Dec 2026 08:00:00 GMT",
     "importance_score": 6.2,
     "category": "tech",
     "keywords": [
+      "GPT",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675815"
+    "created_at": "2026-12-09T03:01:42.651050"
+  },
+  {
+    "id": "Lobsters AI_41c44743f5131a45",
+    "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+    "summary": "Abstract: To discover what deep learning is missing, let’s see how far we can go with deep learning missing. We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI, a test of fluid reasoning.",
+    "content": "Abstract: To discover what deep learning is missing, let’s see how far we can go with deep learning missing. We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI, a test of fluid reasoning.",
+    "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+    "source": "Lobsters AI",
+    "author": "ncase.me via Rexxar",
+    "published_date": "Mon, 07 Dec 2026 18:11:48 -0600",
+    "importance_score": 6.2,
+    "category": "tech",
+    "keywords": [
+      "deep learning",
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-09T03:01:54.546424"
   },
   {
     "id": "Wired AI_3506a0355d5d30fa",
@@ -567,7 +549,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:26.622678"
+    "created_at": "2026-12-09T03:01:37.332544"
   },
   {
     "id": "Google AI Blog_0f44128a55ca4659",
@@ -584,41 +566,92 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:28.882438"
+    "created_at": "2026-12-09T03:01:39.535865"
   },
   {
-    "id": "TechCrunch AI_cd9726d9eb48894b",
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-    "content": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "id": "TechCrunch AI_994c2dcfc9d528bc",
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "content": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
     "source": "TechCrunch AI",
-    "author": "Ram Iyer",
-    "published_date": "Tue, 08 Dec 2026 11:00:00 +0000",
+    "author": "Sarah Perez",
+    "published_date": "Tue, 08 Dec 2026 18:04:02 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.078485"
+    "created_at": "2026-12-09T03:01:35.354378"
   },
   {
-    "id": "TechCrunch AI_597d1bd297969ea2",
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-    "content": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "source": "TechCrunch AI",
-    "author": "Lucas Ropek",
-    "published_date": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "id": "The Verge AI_fe35e2e7d68457bc",
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts,...",
+    "content": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts,...",
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "source": "The Verge AI",
+    "author": "Emma Roth",
+    "published_date": "2026-12-08T13:00:00-05:00",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.078553"
+    "created_at": "2026-12-09T03:01:36.300867"
+  },
+  {
+    "id": "The Verge AI_acd2e6aacab27a8a",
+    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+    "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest []",
+    "content": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest []",
+    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+    "source": "The Verge AI",
+    "author": "David Pierce",
+    "published_date": "2026-12-08T11:00:00-05:00",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:36.301011"
+  },
+  {
+    "id": "The Verge AI_e570762d2ef7ea81",
+    "title": "The Verge’s 2026 in review",
+    "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
+    "content": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
+    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "source": "The Verge AI",
+    "author": "Kara Verlaney",
+    "published_date": "2026-12-08T08:35:49-05:00",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:36.301069"
+  },
+  {
+    "id": "The Verge AI_6cdfd3c02ba3398c",
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot...",
+    "content": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "source": "The Verge AI",
+    "author": "Robert Hart",
+    "published_date": "2026-12-08T06:35:34-05:00",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:36.301120"
   },
   {
     "id": "Wired AI_017266943b3786a1",
@@ -636,7 +669,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:26.622604"
+    "created_at": "2026-12-09T03:01:37.332497"
+  },
+  {
+    "id": "MIT Technology Review_51b5ddfa7d26a545",
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate...",
+    "content": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate...",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "source": "MIT Technology Review",
+    "author": "Amit Katwala",
+    "published_date": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-09T03:01:40.351667"
   },
   {
     "id": "MIT Technology Review_80b6410e260e240b",
@@ -653,24 +703,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:29.712976"
-  },
-  {
-    "id": "MIT Technology Review_b8e760df478dc700",
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s...",
-    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s...",
-    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "source": "MIT Technology Review",
-    "author": "James O'Donnell",
-    "published_date": "Mon, 07 Dec 2026 18:28:21 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-08T17:26:29.713076"
+    "created_at": "2026-12-09T03:01:40.351811"
   },
   {
     "id": "arXiv AI_02ee81c689a914ba",
@@ -688,7 +721,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:38.129890"
+    "created_at": "2026-12-09T03:01:48.732383"
   },
   {
     "id": "Google AI Blog_0372017d47137676",
@@ -705,7 +738,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:28.882351"
+    "created_at": "2026-12-09T03:01:39.535784"
   },
   {
     "id": "Google AI Blog_28c9a41d2c171442",
@@ -722,7 +755,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:28.882498"
+    "created_at": "2026-12-09T03:01:39.535940"
   },
   {
     "id": "Google AI Blog_175710b77595a4f5",
@@ -739,7 +772,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:28.882564"
+    "created_at": "2026-12-09T03:01:39.535997"
   },
   {
     "id": "Google AI Blog_3899b52401ffa439",
@@ -756,7 +789,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:28.882643"
+    "created_at": "2026-12-09T03:01:39.536069"
   },
   {
     "id": "arXiv AI_31ff22a14f3a7121",
@@ -773,7 +806,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:38.129765"
+    "created_at": "2026-12-09T03:01:48.732294"
   },
   {
     "id": "arXiv AI_ac80296e1d4b2493",
@@ -790,7 +823,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-08T17:26:38.130278"
+    "created_at": "2026-12-09T03:01:48.732636"
   },
   {
     "id": "arXiv ML_2b40e413c06299e5",
@@ -808,7 +841,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.074969"
+    "created_at": "2026-12-09T03:01:50.152018"
   },
   {
     "id": "arXiv ML_d45c8232659442c3",
@@ -826,7 +859,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.075255"
+    "created_at": "2026-12-09T03:01:50.152213"
   },
   {
     "id": "arXiv ML_fd9a2dfa4eb54a10",
@@ -843,7 +876,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.075755"
+    "created_at": "2026-12-09T03:01:50.152565"
   },
   {
     "id": "arXiv ML_40f4e9f6f5513609",
@@ -860,7 +893,7 @@
       "transformer"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.075855"
+    "created_at": "2026-12-09T03:01:50.152641"
   },
   {
     "id": "Wired AI_ee45f1173f3c9a66",
@@ -877,7 +910,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:26.622469"
+    "created_at": "2026-12-09T03:01:37.332408"
   },
   {
     "id": "arXiv AI_ed8e3d70ff4f436a",
@@ -894,7 +927,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:38.130149"
+    "created_at": "2026-12-09T03:01:48.732563"
   },
   {
     "id": "arXiv AI_a212e46230179b23",
@@ -911,7 +944,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-08T17:26:38.130395"
+    "created_at": "2026-12-09T03:01:48.732711"
   },
   {
     "id": "arXiv AI_ef8ec7c6ab0778b9",
@@ -926,7 +959,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:38.130511"
+    "created_at": "2026-12-09T03:01:48.732793"
   },
   {
     "id": "arXiv AI_b8f9d6a16e8e5daf",
@@ -941,7 +974,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:38.130631"
+    "created_at": "2026-12-09T03:01:48.732880"
   },
   {
     "id": "arXiv ML_113f18250abbecad",
@@ -958,7 +991,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.075111"
+    "created_at": "2026-12-09T03:01:50.152129"
   },
   {
     "id": "arXiv ML_91b6650673ee9e92",
@@ -975,7 +1008,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.075507"
+    "created_at": "2026-12-09T03:01:50.152387"
   },
   {
     "id": "arXiv ML_2dbdef3a4938348b",
@@ -992,7 +1025,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.075627"
+    "created_at": "2026-12-09T03:01:50.152475"
   },
   {
     "id": "arXiv ML_d6278396a6fb9ca0",
@@ -1007,24 +1040,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.075965"
-  },
-  {
-    "id": "Lobsters AI_9da04d907f694239",
-    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "summary": "Comments",
-    "content": "Comments",
-    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-    "source": "Lobsters AI",
-    "author": "vitalik.eth.limo via andyc",
-    "published_date": "Mon, 07 Dec 2026 18:14:13 -0600",
-    "importance_score": 5.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:44.129916"
+    "created_at": "2026-12-09T03:01:50.152717"
   },
   {
     "id": "The Verge AI_f8437cb3e7e22fc5",
@@ -1041,7 +1057,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675749"
+    "created_at": "2026-12-09T03:01:36.301213"
   },
   {
     "id": "Ars Technica_0dbcc75b9a0e3b21",
@@ -1058,7 +1074,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:27.665785"
+    "created_at": "2026-12-09T03:01:38.328894"
   },
   {
     "id": "Ars Technica_1a0b5e1e307aefab",
@@ -1075,7 +1091,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:27.665964"
+    "created_at": "2026-12-09T03:01:38.328988"
+  },
+  {
+    "id": "MIT Technology Review_b8e760df478dc700",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s...",
+    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s...",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "source": "MIT Technology Review",
+    "author": "James O'Donnell",
+    "published_date": "Mon, 07 Dec 2026 18:28:21 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-09T03:01:40.351879"
   },
   {
     "id": "arXiv ML_26db3836a252789e",
@@ -1090,7 +1123,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.075386"
+    "created_at": "2026-12-09T03:01:50.152300"
   },
   {
     "id": "arXiv ML_23fe7c4058c5a24c",
@@ -1105,7 +1138,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:39.076063"
+    "created_at": "2026-12-09T03:01:50.152784"
   },
   {
     "id": "Lobsters AI_b969234fd5ba59e2",
@@ -1123,7 +1156,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:44.130096"
+    "created_at": "2026-12-09T03:01:54.546457"
   },
   {
     "id": "OpenAI News_34606e23820e7594",
@@ -1140,7 +1173,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175635"
+    "created_at": "2026-12-09T03:01:42.651248"
   },
   {
     "id": "OpenAI News_a4b9fdcd41aa35e9",
@@ -1157,7 +1190,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175696"
+    "created_at": "2026-12-09T03:01:42.651287"
   },
   {
     "id": "OpenAI News_c8f035b8b77008a9",
@@ -1174,41 +1207,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:32.175840"
+    "created_at": "2026-12-09T03:01:42.651376"
   },
   {
-    "id": "The Verge AI_98baa0ef61a8c309",
-    "title": "YouTube is demonetizing AI music",
-    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
-    "content": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-06T11:21:15-05:00",
-    "importance_score": 4.9,
+    "id": "Lobsters AI_9da04d907f694239",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "summary": "Comments",
+    "content": "Comments",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "source": "Lobsters AI",
+    "author": "vitalik.eth.limo via andyc",
+    "published_date": "Mon, 07 Dec 2026 18:14:13 -0600",
+    "importance_score": 5.0,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675880"
-  },
-  {
-    "id": "The Verge AI_eac7ed50ad284f06",
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-    "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-05T17:46:47-05:00",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:25.675946"
+    "created_at": "2026-12-09T03:01:54.546337"
   },
   {
     "id": "Wired AI_df4c05a32004c16e",
@@ -1225,7 +1241,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:26.622319"
+    "created_at": "2026-12-09T03:01:37.332306"
   },
   {
     "id": "Wired AI_5c717326505591c7",
@@ -1242,7 +1258,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:26.622397"
+    "created_at": "2026-12-09T03:01:37.332360"
   },
   {
     "id": "Wired AI_eb70de5d351050ac",
@@ -1259,7 +1275,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-08T17:26:26.622539"
+    "created_at": "2026-12-09T03:01:37.332454"
   },
   {
     "id": "MIT Technology Review_8123bef1b89bd276",
@@ -1276,7 +1292,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:29.713381"
+    "created_at": "2026-12-09T03:01:40.352089"
   },
   {
     "id": "MIT Technology Review_b3930817cce0687d",
@@ -1293,7 +1309,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:29.713562"
+    "created_at": "2026-12-09T03:01:40.352216"
   },
   {
     "id": "DeepMind Blog_4ae5b533743a48a4",
@@ -1310,7 +1326,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:31.093886"
+    "created_at": "2026-12-09T03:01:41.467333"
   },
   {
     "id": "Ars Technica_c7f81779ec1b50a6",
@@ -1327,7 +1343,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:27.665880"
+    "created_at": "2026-12-09T03:01:38.328949"
   },
   {
     "id": "Ars Technica_2dddf2933ee46594",
@@ -1344,24 +1360,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:27.666147"
-  },
-  {
-    "id": "Ars Technica_b6d8c86e086a4ae8",
-    "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
-    "summary": "Malware cocktail delivers cryptocurrency theft payloads and iOS exploits, among other things.",
-    "content": "Malware cocktail delivers cryptocurrency theft payloads and iOS exploits, among other things.",
-    "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
-    "source": "Ars Technica",
-    "author": "Dan Goodin",
-    "published_date": "Tue, 17 Nov 2026 22:32:16 +0000",
-    "importance_score": 4.800000000000001,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:27.666255"
+    "created_at": "2026-12-09T03:01:38.329069"
   },
   {
     "id": "Hugging Face Blog_eea5fb8f87eb8815",
@@ -1378,7 +1377,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:34.881489"
+    "created_at": "2026-12-09T03:01:45.528569"
   },
   {
     "id": "Ars Technica_ca0a9d6027ba973e",
@@ -1395,6 +1394,6 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-08T17:26:27.666047"
+    "created_at": "2026-12-09T03:01:38.329026"
   }
 ]
