@@ -17,7 +17,26 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:20.717961"
+    "created_at": "2026-12-14T02:54:36.108302"
+  },
+  {
+    "id": "TechCrunch AI_c007deb2d427641a",
+    "title": "Claude users’ biggest request is AI safety",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "content": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sun, 13 Dec 2026 19:33:17 +0000",
+    "importance_score": 8.3,
+    "category": "tech",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:35.061179"
   },
   {
     "id": "TechCrunch AI_67ca29d000f49c41",
@@ -28,7 +47,7 @@
     "source": "TechCrunch AI",
     "author": "Rebecca Bellan",
     "published_date": "Sat, 12 Dec 2026 18:00:00 +0000",
-    "importance_score": 8.3,
+    "importance_score": 7.800000000000001,
     "category": "tech",
     "keywords": [
       "OpenAI",
@@ -36,7 +55,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:19.749978"
+    "created_at": "2026-12-14T02:54:35.061328"
   },
   {
     "id": "The Verge AI_089aefbb8d3168b8",
@@ -47,7 +66,7 @@
     "source": "The Verge AI",
     "author": "Justine Calma",
     "published_date": "2026-12-12T12:24:57-05:00",
-    "importance_score": 8.0,
+    "importance_score": 7.5,
     "category": "tech",
     "keywords": [
       "GPT",
@@ -56,7 +75,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:20.717434"
+    "created_at": "2026-12-14T02:54:36.108023"
   },
   {
     "id": "TechCrunch AI_8b24106ce5322da1",
@@ -67,33 +86,14 @@
     "source": "TechCrunch AI",
     "author": "Anthony Ha",
     "published_date": "Sat, 12 Dec 2026 17:27:55 +0000",
-    "importance_score": 7.6000000000000005,
+    "importance_score": 7.1000000000000005,
     "category": "tech",
     "keywords": [
       "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:19.750059"
-  },
-  {
-    "id": "The Verge AI_017175b878a375a5",
-    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.",
-    "content": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "source": "The Verge AI",
-    "author": "Emma Roth",
-    "published_date": "2026-12-11T14:00:00-05:00",
-    "importance_score": 7.3,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:20.717707"
+    "created_at": "2026-12-14T02:54:35.061369"
   },
   {
     "id": "Google AI Blog_43b3a8bf36f18178",
@@ -111,7 +111,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:23.847786"
+    "created_at": "2026-12-14T02:54:39.112210"
   },
   {
     "id": "OpenAI News_ce678b9ca60c70d8",
@@ -130,7 +130,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.193094"
+    "created_at": "2026-12-14T02:54:42.270647"
   },
   {
     "id": "OpenAI News_2f81ce5ff5760c68",
@@ -150,7 +150,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.193159"
+    "created_at": "2026-12-14T02:54:42.270681"
   },
   {
     "id": "OpenAI News_c45acd88b7620496",
@@ -169,7 +169,43 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.193277"
+    "created_at": "2026-12-14T02:54:42.270751"
+  },
+  {
+    "id": "The Verge AI_017175b878a375a5",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.",
+    "content": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "source": "The Verge AI",
+    "author": "Emma Roth",
+    "published_date": "2026-12-11T14:00:00-05:00",
+    "importance_score": 6.8,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:36.108161"
+  },
+  {
+    "id": "Wired AI_51d23d0fc434033a",
+    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+    "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+    "content": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "source": "Wired AI",
+    "author": "Reece Rogers",
+    "published_date": "Sun, 13 Dec 2026 11:30:00 +0000",
+    "importance_score": 6.7,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:37.048216"
   },
   {
     "id": "Google AI Blog_8cda178cf530158a",
@@ -186,7 +222,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:23.847943"
+    "created_at": "2026-12-14T02:54:39.112295"
   },
   {
     "id": "Google AI Blog_36227d22c0917a9d",
@@ -203,7 +239,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:23.848003"
+    "created_at": "2026-12-14T02:54:39.112326"
   },
   {
     "id": "OpenAI News_fcc9b069f21bf671",
@@ -221,7 +257,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.192899"
+    "created_at": "2026-12-14T02:54:42.270543"
   },
   {
     "id": "OpenAI News_7b7bf9b90b0dbc48",
@@ -239,7 +275,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.192960"
+    "created_at": "2026-12-14T02:54:42.270575"
   },
   {
     "id": "OpenAI News_b51fde49bc1a1e2d",
@@ -257,7 +293,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.193032"
+    "created_at": "2026-12-14T02:54:42.270615"
   },
   {
     "id": "OpenAI News_d3f8ff9554a39199",
@@ -275,7 +311,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.193219"
+    "created_at": "2026-12-14T02:54:42.270712"
   },
   {
     "id": "OpenAI News_afdbc0ead01c2874",
@@ -293,25 +329,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.193337"
-  },
-  {
-    "id": "Wired AI_294d6e2e5f32e5fc",
-    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-    "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-    "content": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-    "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-    "source": "Wired AI",
-    "author": "Molly Taft",
-    "published_date": "Wed, 09 Dec 2026 21:00:00 +0000",
-    "importance_score": 6.6000000000000005,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.734181"
+    "created_at": "2026-12-14T02:54:42.270782"
   },
   {
     "id": "Wired AI_e78dc61824a3815a",
@@ -328,42 +346,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.733586"
-  },
-  {
-    "id": "MIT Technology Review_d18471d49aa59882",
-    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.",
-    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.",
-    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-    "source": "MIT Technology Review",
-    "author": "Thomas Macaulay",
-    "published_date": "Fri, 11 Dec 2026 13:10:00 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:24.756341"
-  },
-  {
-    "id": "The Verge AI_7187420e862102e5",
-    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only...",
-    "content": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-    "source": "The Verge AI",
-    "author": "Stevie Bonifield",
-    "published_date": "2026-12-11T18:13:05-05:00",
-    "importance_score": 6.2,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:20.717634"
+    "created_at": "2026-12-14T02:54:37.048304"
   },
   {
     "id": "MIT Technology Review_2ba390f2d9e60525",
@@ -380,93 +363,41 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:24.756678"
+    "created_at": "2026-12-14T02:54:40.034638"
   },
   {
-    "id": "TechCrunch AI_8f687b06580f96ee",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "content": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "id": "TechCrunch AI_6ef7b77a086f5378",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "content": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
     "source": "TechCrunch AI",
-    "author": "Tim De Chant",
-    "published_date": "Fri, 11 Dec 2026 16:10:27 +0000",
+    "author": "Amanda Silberling",
+    "published_date": "Sun, 13 Dec 2026 16:00:00 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:19.750234"
+    "created_at": "2026-12-14T02:54:35.061235"
   },
   {
-    "id": "TechCrunch AI_00e021170197a0a0",
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "content": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "id": "TechCrunch AI_1697627dbab917a2",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "content": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
     "source": "TechCrunch AI",
-    "author": "Connie Loizos",
-    "published_date": "Fri, 11 Dec 2026 00:55:42 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:19.750511"
-  },
-  {
-    "id": "The Verge AI_375d5ed5835dad6a",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-    "content": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-12T14:13:02-05:00",
+    "author": "Anthony Ha",
+    "published_date": "Sun, 13 Dec 2026 15:00:00 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:20.717330"
-  },
-  {
-    "id": "The Verge AI_4bed586e0bff8336",
-    "title": "AI fan films have none of their low-budget predecessors’ human charm",
-    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
-    "content": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-    "source": "The Verge AI",
-    "author": "Charles Pulliam-Moore",
-    "published_date": "2026-12-12T07:00:00-05:00",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:20.717543"
-  },
-  {
-    "id": "Wired AI_7a15c9b0eecebfef",
-    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-    "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-    "content": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "source": "Wired AI",
-    "author": "Lily Hay Newman, Matt Burgess",
-    "published_date": "Sat, 12 Dec 2026 13:00:00 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.733496"
+    "created_at": "2026-12-14T02:54:35.061273"
   },
   {
     "id": "Wired AI_baa0ff261db7a424",
@@ -484,7 +415,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.733754"
+    "created_at": "2026-12-14T02:54:37.048389"
   },
   {
     "id": "Wired AI_7f76e828ff49abe0",
@@ -502,7 +433,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.733828"
+    "created_at": "2026-12-14T02:54:37.048427"
   },
   {
     "id": "Wired AI_84ed4a4a329e2904",
@@ -520,7 +451,42 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.734112"
+    "created_at": "2026-12-14T02:54:37.048575"
+  },
+  {
+    "id": "MIT Technology Review_d18471d49aa59882",
+    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+    "source": "MIT Technology Review",
+    "author": "Thomas Macaulay",
+    "published_date": "Fri, 11 Dec 2026 13:10:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:40.034467"
+  },
+  {
+    "id": "The Verge AI_7187420e862102e5",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only...",
+    "content": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "source": "The Verge AI",
+    "author": "Stevie Bonifield",
+    "published_date": "2026-12-11T18:13:05-05:00",
+    "importance_score": 5.7,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:36.108122"
   },
   {
     "id": "Wired AI_e66eab07ed794214",
@@ -538,7 +504,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.733675"
+    "created_at": "2026-12-14T02:54:37.048349"
   },
   {
     "id": "Google AI Blog_27b843363d5fe229",
@@ -555,7 +521,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:23.847633"
+    "created_at": "2026-12-14T02:54:39.112123"
   },
   {
     "id": "Google AI Blog_8ca10f79dd3de39f",
@@ -572,7 +538,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:23.847711"
+    "created_at": "2026-12-14T02:54:39.112169"
   },
   {
     "id": "Google AI Blog_961c806267f37c0e",
@@ -589,7 +555,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:23.847866"
+    "created_at": "2026-12-14T02:54:39.112255"
   },
   {
     "id": "Lobsters AI_41c44743f5131a45",
@@ -607,7 +573,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-13T10:47:39.009749"
+    "created_at": "2026-12-14T02:54:54.342410"
   },
   {
     "id": "Hugging Face Blog_15d5ed64d9dbae30",
@@ -624,7 +590,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:29.922897"
+    "created_at": "2026-12-14T02:54:45.156982"
   },
   {
     "id": "Hugging Face Blog_96a2090266ad2e5a",
@@ -641,58 +607,75 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:29.922992"
+    "created_at": "2026-12-14T02:54:45.157038"
   },
   {
-    "id": "OpenAI News_c42d3eff81a7cc57",
-    "title": "Introducing GPT‑6.3 Astra",
-    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 11 Dec 2026 19:00:00 GMT",
-    "importance_score": 5.5,
-    "category": "tech",
-    "keywords": [
-      "GPT"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.192748"
-  },
-  {
-    "id": "TechCrunch AI_ba199328f81f4b3b",
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "content": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "id": "TechCrunch AI_8f687b06580f96ee",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "content": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
     "source": "TechCrunch AI",
-    "author": "Rebecca Bellan",
-    "published_date": "Fri, 11 Dec 2026 16:05:06 +0000",
+    "author": "Tim De Chant",
+    "published_date": "Fri, 11 Dec 2026 16:10:27 +0000",
     "importance_score": 5.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:19.750331"
+    "created_at": "2026-12-14T02:54:35.061458"
   },
   {
-    "id": "The Verge AI_52692b3164cc7962",
-    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-    "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\"...",
-    "content": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\"...",
-    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "id": "The Verge AI_375d5ed5835dad6a",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+    "content": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
     "source": "The Verge AI",
-    "author": "Lauren Feiner",
-    "published_date": "2026-12-11T08:00:00-05:00",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-12T14:13:02-05:00",
     "importance_score": 5.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:20.717803"
+    "created_at": "2026-12-14T02:54:36.107960"
+  },
+  {
+    "id": "The Verge AI_4bed586e0bff8336",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+    "content": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "source": "The Verge AI",
+    "author": "Charles Pulliam-Moore",
+    "published_date": "2026-12-12T07:00:00-05:00",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:36.108073"
+  },
+  {
+    "id": "Wired AI_7a15c9b0eecebfef",
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "content": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "source": "Wired AI",
+    "author": "Lily Hay Newman, Matt Burgess",
+    "published_date": "Sat, 12 Dec 2026 13:00:00 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:37.048263"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -709,7 +692,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:22.755265"
+    "created_at": "2026-12-14T02:54:38.054991"
   },
   {
     "id": "Ars Technica_0dbcc75b9a0e3b21",
@@ -726,7 +709,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:22.755350"
+    "created_at": "2026-12-14T02:54:38.055041"
   },
   {
     "id": "Ars Technica_1a0b5e1e307aefab",
@@ -743,24 +726,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:22.755470"
-  },
-  {
-    "id": "TechCrunch AI_5783dedc2581d64f",
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "content": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "source": "TechCrunch AI",
-    "author": "Tim De Chant",
-    "published_date": "Fri, 11 Dec 2026 20:57:05 +0000",
-    "importance_score": 5.2,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:19.750161"
+    "created_at": "2026-12-14T02:54:38.055102"
   },
   {
     "id": "MIT Technology Review_90b049a6fdc0c38c",
@@ -778,7 +744,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:24.756455"
+    "created_at": "2026-12-14T02:54:40.034535"
+  },
+  {
+    "id": "OpenAI News_c42d3eff81a7cc57",
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "importance_score": 5.0,
+    "category": "tech",
+    "keywords": [
+      "GPT"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:42.270451"
   },
   {
     "id": "OpenAI News_d0bb5556a9ab64d2",
@@ -795,24 +778,24 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:27.192831"
+    "created_at": "2026-12-14T02:54:42.270503"
   },
   {
-    "id": "TechCrunch AI_732332b8cec4f732",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "content": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "source": "TechCrunch AI",
-    "author": "Ivan Mehta",
-    "published_date": "Fri, 11 Dec 2026 07:41:20 +0000",
+    "id": "The Verge AI_52692b3164cc7962",
+    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\"...",
+    "content": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\"...",
+    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "source": "The Verge AI",
+    "author": "Lauren Feiner",
+    "published_date": "2026-12-11T08:00:00-05:00",
     "importance_score": 4.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:19.750412"
+    "created_at": "2026-12-14T02:54:36.108216"
   },
   {
     "id": "The Verge AI_054606d9bc5a99ef",
@@ -829,7 +812,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:20.717889"
+    "created_at": "2026-12-14T02:54:36.108263"
   },
   {
     "id": "Wired AI_577f652fadcf526d",
@@ -846,7 +829,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-13T10:47:21.733895"
+    "created_at": "2026-12-14T02:54:37.048460"
   },
   {
     "id": "Wired AI_0f74f04654256099",
@@ -863,7 +846,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.733965"
+    "created_at": "2026-12-14T02:54:37.048498"
   },
   {
     "id": "Wired AI_c9609f78217d2f0d",
@@ -880,7 +863,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:21.734040"
+    "created_at": "2026-12-14T02:54:37.048537"
   },
   {
     "id": "MIT Technology Review_c6e61fc9125b2299",
@@ -897,7 +880,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:24.756579"
+    "created_at": "2026-12-14T02:54:40.034588"
   },
   {
     "id": "MIT Technology Review_c4ef7627cff48727",
@@ -914,7 +897,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:24.756774"
+    "created_at": "2026-12-14T02:54:40.034688"
   },
   {
     "id": "MIT Technology Review_9659a794e124fa27",
@@ -931,7 +914,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:24.756868"
+    "created_at": "2026-12-14T02:54:40.034751"
   },
   {
     "id": "MIT Technology Review_34869c069438c33f",
@@ -948,7 +931,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:24.756963"
+    "created_at": "2026-12-14T02:54:40.034805"
   },
   {
     "id": "Ars Technica_c7f81779ec1b50a6",
@@ -965,7 +948,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:22.755412"
+    "created_at": "2026-12-14T02:54:38.055072"
+  },
+  {
+    "id": "TechCrunch AI_5783dedc2581d64f",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "content": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "source": "TechCrunch AI",
+    "author": "Tim De Chant",
+    "published_date": "Fri, 11 Dec 2026 20:57:05 +0000",
+    "importance_score": 4.7,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T02:54:35.061423"
   },
   {
     "id": "Lobsters AI_b969234fd5ba59e2",
@@ -983,7 +983,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:39.009808"
+    "created_at": "2026-12-14T02:54:54.342439"
   },
   {
     "id": "Lobsters AI_9da04d907f694239",
@@ -1000,6 +1000,6 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-13T10:47:39.009628"
+    "created_at": "2026-12-14T02:54:54.342337"
   }
 ]
