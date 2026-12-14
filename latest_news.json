@@ -1,23 +1,129 @@
 [
   {
-    "id": "The Verge AI_1df292823b0ea5b5",
-    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.",
-    "content": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "id": "OpenAI News_f71faec7ab7ba9b5",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "content": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "importance_score": 9.4,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:39.765037"
+  },
+  {
+    "id": "The Verge AI_e964f53a30b47b94",
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.",
+    "content": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
     "source": "The Verge AI",
-    "author": "Jay Peters",
-    "published_date": "2026-12-10T16:59:56-05:00",
-    "importance_score": 8.399999999999999,
+    "author": "Emma Roth",
+    "published_date": "2026-12-14T14:00:00-05:00",
+    "importance_score": 8.5,
     "category": "tech",
     "keywords": [
       "GPT",
       "ChatGPT",
-      "Claude",
+      "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:36.108302"
+    "created_at": "2026-12-14T23:53:33.426204"
+  },
+  {
+    "id": "TechCrunch AI_fadc1e9fbecc0362",
+    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "content": "Perplexity's pivot to enterprise AI is working.",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "source": "TechCrunch AI",
+    "author": "Russell Brandom",
+    "published_date": "Mon, 14 Dec 2026 20:41:52 +0000",
+    "importance_score": 8.4,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:32.461262"
+  },
+  {
+    "id": "TechCrunch AI_7e8644a6851ae610",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "content": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "source": "TechCrunch AI",
+    "author": "Tim Fernholz",
+    "published_date": "Mon, 14 Dec 2026 19:38:11 +0000",
+    "importance_score": 8.100000000000001,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:32.461326"
+  },
+  {
+    "id": "OpenAI News_330e9ea1c2e2fa64",
+    "title": "Meet Skydive",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "content": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "importance_score": 8.0,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "ChatGPT"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:39.765091"
+  },
+  {
+    "id": "TechCrunch AI_725623d189cb3695",
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "content": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "source": "TechCrunch AI",
+    "author": "Ivan Mehta",
+    "published_date": "Mon, 14 Dec 2026 17:00:00 +0000",
+    "importance_score": 7.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:32.461502"
+  },
+  {
+    "id": "The Verge AI_a768280236a61620",
+    "title": "Gemini AI is getting a Muse-like agentic makeover",
+    "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI...",
+    "content": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI...",
+    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "source": "The Verge AI",
+    "author": "Jay Peters",
+    "published_date": "2026-12-14T12:00:00-05:00",
+    "importance_score": 7.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:33.426431"
   },
   {
     "id": "TechCrunch AI_c007deb2d427641a",
@@ -28,7 +134,7 @@
     "source": "TechCrunch AI",
     "author": "Anthony Ha",
     "published_date": "Sun, 13 Dec 2026 19:33:17 +0000",
-    "importance_score": 8.3,
+    "importance_score": 7.8,
     "category": "tech",
     "keywords": [
       "Anthropic",
@@ -36,64 +142,59 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:35.061179"
+    "created_at": "2026-12-14T23:53:32.461557"
   },
   {
-    "id": "TechCrunch AI_67ca29d000f49c41",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "content": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "source": "TechCrunch AI",
-    "author": "Rebecca Bellan",
-    "published_date": "Sat, 12 Dec 2026 18:00:00 +0000",
-    "importance_score": 7.800000000000001,
+    "id": "OpenAI News_464b560f5e99143d",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "content": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 14 Dec 2026 12:00:00 GMT",
+    "importance_score": 7.7,
     "category": "tech",
     "keywords": [
       "OpenAI",
-      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:35.061328"
+    "created_at": "2026-12-14T23:53:39.765135"
   },
   {
-    "id": "The Verge AI_089aefbb8d3168b8",
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
-    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.",
-    "content": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.",
-    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "id": "TechCrunch AI_00f2d2145cd20f6d",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "content": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Mon, 14 Dec 2026 19:32:28 +0000",
+    "importance_score": 7.2,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:32.461385"
+  },
+  {
+    "id": "The Verge AI_6e860aad2c698e43",
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg...",
+    "content": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg...",
+    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
     "source": "The Verge AI",
-    "author": "Justine Calma",
-    "published_date": "2026-12-12T12:24:57-05:00",
-    "importance_score": 7.5,
+    "author": "Jess Weatherbed",
+    "published_date": "2026-12-14T13:32:19-05:00",
+    "importance_score": 7.2,
     "category": "tech",
     "keywords": [
-      "GPT",
-      "ChatGPT",
-      "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:36.108023"
-  },
-  {
-    "id": "TechCrunch AI_8b24106ce5322da1",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-    "content": "OpenAI reportedly missed most of its revenue targets in November.",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "source": "TechCrunch AI",
-    "author": "Anthony Ha",
-    "published_date": "Sat, 12 Dec 2026 17:27:55 +0000",
-    "importance_score": 7.1000000000000005,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:35.061369"
+    "created_at": "2026-12-14T23:53:33.426291"
   },
   {
     "id": "Google AI Blog_43b3a8bf36f18178",
@@ -111,101 +212,97 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:39.112210"
+    "created_at": "2026-12-14T23:53:36.553531"
   },
   {
-    "id": "OpenAI News_ce678b9ca60c70d8",
-    "title": "Reconstructing molecular structures with AI",
-    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "content": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Thu, 10 Dec 2026 08:00:00 GMT",
-    "importance_score": 6.8999999999999995,
+    "id": "MIT Technology Review_181cf2d714a00a9b",
+    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
+    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
+    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+    "source": "MIT Technology Review",
+    "author": "Thomas Macaulay",
+    "published_date": "Mon, 14 Dec 2026 13:10:00 +0000",
+    "importance_score": 7.1000000000000005,
     "category": "tech",
     "keywords": [
-      "GPT",
-      "OpenAI",
       "AI"
     ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270647"
+    "sentiment": "positive",
+    "created_at": "2026-12-14T23:53:37.464861"
   },
   {
-    "id": "OpenAI News_2f81ce5ff5760c68",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-    "content": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Wed, 09 Dec 2026 18:00:00 GMT",
-    "importance_score": 6.8999999999999995,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "ChatGPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270681"
-  },
-  {
-    "id": "OpenAI News_c45acd88b7620496",
-    "title": "How much water and electricity does AI use?",
-    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-    "content": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Wed, 09 Dec 2026 09:00:00 GMT",
-    "importance_score": 6.8999999999999995,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "ChatGPT",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270751"
-  },
-  {
-    "id": "The Verge AI_017175b878a375a5",
-    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.",
-    "content": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "id": "The Verge AI_089aefbb8d3168b8",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.",
+    "content": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
     "source": "The Verge AI",
-    "author": "Emma Roth",
-    "published_date": "2026-12-11T14:00:00-05:00",
-    "importance_score": 6.8,
+    "author": "Justine Calma",
+    "published_date": "2026-12-12T12:24:57-05:00",
+    "importance_score": 7.0,
     "category": "tech",
     "keywords": [
       "GPT",
+      "ChatGPT",
       "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:36.108161"
+    "created_at": "2026-12-14T23:53:33.426650"
   },
   {
-    "id": "Wired AI_51d23d0fc434033a",
-    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-    "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-    "content": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-    "source": "Wired AI",
-    "author": "Reece Rogers",
-    "published_date": "Sun, 13 Dec 2026 11:30:00 +0000",
+    "id": "arXiv AI_51252a6eba97eca1",
+    "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+    "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture.",
+    "content": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture.",
+    "url": "https://arxiv.org/abs/2612.17398",
+    "source": "arXiv AI",
+    "author": "Jim Woodcock",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 7.0,
+    "category": "research",
+    "keywords": [
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:45.620141"
+  },
+  {
+    "id": "The Verge AI_9b2c1179e5cbc13c",
+    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+    "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to...",
+    "content": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to...",
+    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "source": "The Verge AI",
+    "author": "Stevie Bonifield",
+    "published_date": "2026-12-14T12:37:01-05:00",
     "importance_score": 6.7,
     "category": "tech",
     "keywords": [
       "AI"
     ],
+    "sentiment": "negative",
+    "created_at": "2026-12-14T23:53:33.426364"
+  },
+  {
+    "id": "The Verge AI_af5506ca7ba7d4bb",
+    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+    "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico.",
+    "content": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico.",
+    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "source": "The Verge AI",
+    "author": "Emma Roth",
+    "published_date": "2026-12-14T10:27:04-05:00",
+    "importance_score": 6.7,
+    "category": "tech",
+    "keywords": [
+      "Meta AI",
+      "AI"
+    ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048216"
+    "created_at": "2026-12-14T23:53:33.426486"
   },
   {
     "id": "Google AI Blog_8cda178cf530158a",
@@ -222,7 +319,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:39.112295"
+    "created_at": "2026-12-14T23:53:36.553635"
   },
   {
     "id": "Google AI Blog_36227d22c0917a9d",
@@ -239,7 +336,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:39.112326"
+    "created_at": "2026-12-14T23:53:36.553674"
   },
   {
     "id": "OpenAI News_fcc9b069f21bf671",
@@ -257,7 +354,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270543"
+    "created_at": "2026-12-14T23:53:39.765298"
   },
   {
     "id": "OpenAI News_7b7bf9b90b0dbc48",
@@ -275,7 +372,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270575"
+    "created_at": "2026-12-14T23:53:39.765334"
   },
   {
     "id": "OpenAI News_b51fde49bc1a1e2d",
@@ -293,60 +390,93 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270615"
+    "created_at": "2026-12-14T23:53:39.765377"
   },
   {
-    "id": "OpenAI News_d3f8ff9554a39199",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-    "content": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "id": "arXiv AI_44d7cb657be89d91",
+    "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+    "summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment.",
+    "content": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment.",
+    "url": "https://arxiv.org/abs/2612.17495",
+    "source": "arXiv AI",
+    "author": "Dongkeun Yoon, Sagnik Das, Wei Zhu, Shabnam Ghadar, Peng Tang",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 6.7,
+    "category": "research",
+    "keywords": [
+      "AI",
+      "LLM"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:45.620837"
+  },
+  {
+    "id": "OpenAI News_410f42f2f39a0804",
+    "title": "Is insurance the answer?",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "content": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "url": "https://openai.com/index/is-insurance-the-answer",
     "source": "OpenAI News",
     "author": "",
-    "published_date": "Wed, 09 Dec 2026 16:00:00 GMT",
-    "importance_score": 6.7,
+    "published_date": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "importance_score": 6.5,
     "category": "tech",
     "keywords": [
-      "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270712"
+    "created_at": "2026-12-14T23:53:39.765173"
   },
   {
-    "id": "OpenAI News_afdbc0ead01c2874",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Tue, 08 Dec 2026 18:00:00 GMT",
-    "importance_score": 6.7,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270782"
-  },
-  {
-    "id": "Wired AI_e78dc61824a3815a",
-    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-    "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-    "content": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-    "source": "Wired AI",
-    "author": "Fernanda González",
-    "published_date": "Sat, 12 Dec 2026 10:30:00 +0000",
+    "id": "TechCrunch AI_89f398a5e4542788",
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "content": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "source": "TechCrunch AI",
+    "author": "Aditya Mehta",
+    "published_date": "Mon, 14 Dec 2026 17:00:00 +0000",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048304"
+    "created_at": "2026-12-14T23:53:32.461454"
+  },
+  {
+    "id": "MIT Technology Review_05dddc69a27fd14a",
+    "title": "The AI clone economy",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in...",
+    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in...",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "source": "MIT Technology Review",
+    "author": "James O'Donnell",
+    "published_date": "Mon, 14 Dec 2026 18:07:49 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:37.464799"
+  },
+  {
+    "id": "Wired AI_51d23d0fc434033a",
+    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+    "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+    "content": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "source": "Wired AI",
+    "author": "Reece Rogers",
+    "published_date": "Sun, 13 Dec 2026 11:30:00 +0000",
+    "importance_score": 6.2,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:34.422075"
   },
   {
     "id": "MIT Technology Review_2ba390f2d9e60525",
@@ -363,41 +493,94 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:40.034638"
+    "created_at": "2026-12-14T23:53:37.465187"
   },
   {
-    "id": "TechCrunch AI_6ef7b77a086f5378",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "content": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "source": "TechCrunch AI",
-    "author": "Amanda Silberling",
-    "published_date": "Sun, 13 Dec 2026 16:00:00 +0000",
+    "id": "arXiv AI_21cc3a83cd05e39a",
+    "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+    "summary": "arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear.",
+    "content": "arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear.",
+    "url": "https://arxiv.org/abs/2612.17452",
+    "source": "arXiv AI",
+    "author": "Chao Gao, Chaohui Guo",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 6.1,
+    "category": "research",
+    "keywords": [
+      "AI",
+      "ML",
+      "LLM"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:45.620627"
+  },
+  {
+    "id": "The Verge AI_d542bdfbdff466a0",
+    "title": "Stack Overflow’s boss insists it isn’t dying",
+    "summary": "Today, Im talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time.",
+    "content": "Today, Im talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time.",
+    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "source": "The Verge AI",
+    "author": "Nilay Patel",
+    "published_date": "2026-12-14T10:00:00-05:00",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:35.061235"
+    "created_at": "2026-12-14T23:53:33.426546"
   },
   {
-    "id": "TechCrunch AI_1697627dbab917a2",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "content": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "source": "TechCrunch AI",
-    "author": "Anthony Ha",
-    "published_date": "Sun, 13 Dec 2026 15:00:00 +0000",
+    "id": "Wired AI_3aff2685ee67b352",
+    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+    "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+    "content": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+    "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+    "source": "Wired AI",
+    "author": "Ej Dickson",
+    "published_date": "Mon, 14 Dec 2026 12:00:00 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:35.061273"
+    "created_at": "2026-12-14T23:53:34.421959"
+  },
+  {
+    "id": "Wired AI_0179009da689580c",
+    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+    "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+    "content": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+    "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+    "source": "Wired AI",
+    "author": "Kate Taylor",
+    "published_date": "Mon, 14 Dec 2026 11:30:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:34.422013"
+  },
+  {
+    "id": "Wired AI_e78dc61824a3815a",
+    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+    "content": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "source": "Wired AI",
+    "author": "Fernanda González",
+    "published_date": "Sat, 12 Dec 2026 10:30:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:34.422164"
   },
   {
     "id": "Wired AI_baa0ff261db7a424",
@@ -415,7 +598,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048389"
+    "created_at": "2026-12-14T23:53:34.422278"
   },
   {
     "id": "Wired AI_7f76e828ff49abe0",
@@ -433,25 +616,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048427"
+    "created_at": "2026-12-14T23:53:34.422324"
   },
   {
-    "id": "Wired AI_84ed4a4a329e2904",
-    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-    "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-    "content": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-    "source": "Wired AI",
-    "author": "Caroline Haskins, Paresh Dave",
-    "published_date": "Wed, 09 Dec 2026 22:45:59 +0000",
+    "id": "MIT Technology Review_90cca40126be63f9",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.",
+    "content": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "source": "MIT Technology Review",
+    "author": "James O'Donnell",
+    "published_date": "Mon, 14 Dec 2026 10:00:00 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
-      "NVIDIA",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048575"
+    "created_at": "2026-12-14T23:53:37.464929"
   },
   {
     "id": "MIT Technology Review_d18471d49aa59882",
@@ -469,24 +651,43 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:40.034467"
+    "created_at": "2026-12-14T23:53:37.464999"
   },
   {
-    "id": "The Verge AI_7187420e862102e5",
-    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only...",
-    "content": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-    "source": "The Verge AI",
-    "author": "Stevie Bonifield",
-    "published_date": "2026-12-11T18:13:05-05:00",
-    "importance_score": 5.7,
-    "category": "tech",
+    "id": "arXiv AI_1f765d0d17bfda1a",
+    "title": "LLMs as Automated Trading Strategy Generators",
+    "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic.",
+    "content": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic.",
+    "url": "https://arxiv.org/abs/2612.17405",
+    "source": "arXiv AI",
+    "author": "Niv Vaknin, Daniel Yellin",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.9,
+    "category": "research",
     "keywords": [
-      "AI"
+      "AI",
+      "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:36.108122"
+    "created_at": "2026-12-14T23:53:45.620239"
+  },
+  {
+    "id": "arXiv ML_6c95ac4110dfdb92",
+    "title": "Physics-Based Machine Learning: Lecture Notes",
+    "summary": "arXiv:2612.17513v1 Announce Type: new Abstract: These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals.",
+    "content": "arXiv:2612.17513v1 Announce Type: new Abstract: These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals.",
+    "url": "https://arxiv.org/abs/2612.17513",
+    "source": "arXiv ML",
+    "author": "Romulo M. Silva, Alvaro L. G. A. Coutinho",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.9,
+    "category": "research",
+    "keywords": [
+      "machine learning",
+      "neural network"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.534528"
   },
   {
     "id": "Wired AI_e66eab07ed794214",
@@ -504,7 +705,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048349"
+    "created_at": "2026-12-14T23:53:34.422224"
   },
   {
     "id": "Google AI Blog_27b843363d5fe229",
@@ -521,7 +722,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:39.112123"
+    "created_at": "2026-12-14T23:53:36.553419"
   },
   {
     "id": "Google AI Blog_8ca10f79dd3de39f",
@@ -538,7 +739,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:39.112169"
+    "created_at": "2026-12-14T23:53:36.553478"
   },
   {
     "id": "Google AI Blog_961c806267f37c0e",
@@ -555,7 +756,110 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:39.112255"
+    "created_at": "2026-12-14T23:53:36.553585"
+  },
+  {
+    "id": "arXiv AI_2e3895a8aedca44f",
+    "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+    "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics.",
+    "content": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics.",
+    "url": "https://arxiv.org/abs/2612.17425",
+    "source": "arXiv AI",
+    "author": "Linzhe Zhang, Changming Xu",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "machine learning"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:45.620408"
+  },
+  {
+    "id": "arXiv AI_7b69a86fabc05395",
+    "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+    "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers.",
+    "content": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers.",
+    "url": "https://arxiv.org/abs/2612.17446",
+    "source": "arXiv AI",
+    "author": "Patrick Rubin-Delanchy, Andrew Jones",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:45.620486"
+  },
+  {
+    "id": "arXiv AI_6e8dcedb946b1e93",
+    "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+    "summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and...",
+    "content": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and...",
+    "url": "https://arxiv.org/abs/2612.17451",
+    "source": "arXiv AI",
+    "author": "Dongqing Li, Geoff K. Nicholls, Songqi Li, Jeong Lee, Zheqiao Cheng, You Luo, Quyu Kong",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:45.620559"
+  },
+  {
+    "id": "arXiv ML_1e66e3e6aa040874",
+    "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
+    "summary": "arXiv:2612.17504v1 Announce Type: new Abstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning...",
+    "content": "arXiv:2612.17504v1 Announce Type: new Abstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning...",
+    "url": "https://arxiv.org/abs/2612.17504",
+    "source": "arXiv ML",
+    "author": "Zhiyong Zheng, Ke Xu, Jiangtao Wang",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.534331"
+  },
+  {
+    "id": "arXiv ML_2ef61650bf405121",
+    "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
+    "summary": "arXiv:2612.17505v1 Announce Type: new Abstract: Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive.",
+    "content": "arXiv:2612.17505v1 Announce Type: new Abstract: Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive.",
+    "url": "https://arxiv.org/abs/2612.17505",
+    "source": "arXiv ML",
+    "author": "Trisrota Bose, Radu Timofte, Dmitry Ignatov",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "neural network",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.534446"
+  },
+  {
+    "id": "arXiv ML_9da26da1cce34fee",
+    "title": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
+    "summary": "arXiv:2612.17606v1 Announce Type: new Abstract: A central question in artificial intelligence and cognitive science is how language-like symbolic structure arises from perceptual experience.",
+    "content": "arXiv:2612.17606v1 Announce Type: new Abstract: A central question in artificial intelligence and cognitive science is how language-like symbolic structure arises from perceptual experience.",
+    "url": "https://arxiv.org/abs/2612.17606",
+    "source": "arXiv ML",
+    "author": "Xuanjie Liu, Yuxuan Wu, Ziyu Wang, Gus Xia",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "artificial intelligence"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.535030"
   },
   {
     "id": "Lobsters AI_41c44743f5131a45",
@@ -573,7 +877,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-14T02:54:54.342410"
+    "created_at": "2026-12-14T23:53:51.622036"
   },
   {
     "id": "Hugging Face Blog_15d5ed64d9dbae30",
@@ -590,7 +894,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:45.156982"
+    "created_at": "2026-12-14T23:53:42.629382"
   },
   {
     "id": "Hugging Face Blog_96a2090266ad2e5a",
@@ -607,75 +911,137 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:45.157038"
+    "created_at": "2026-12-14T23:53:42.629471"
   },
   {
-    "id": "TechCrunch AI_8f687b06580f96ee",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "content": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "id": "arXiv AI_5a026ab75d212b87",
+    "title": "When Should Agents Build Reusable Tools?",
+    "summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off.",
+    "content": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off.",
+    "url": "https://arxiv.org/abs/2612.17463",
+    "source": "arXiv AI",
+    "author": "Jianyu Xu, Bryan Wilder, Aarti Singh",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:45.620762"
+  },
+  {
+    "id": "arXiv ML_0d2f48561e015544",
+    "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
+    "summary": "arXiv:2612.17515v1 Announce Type: new Abstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials.",
+    "content": "arXiv:2612.17515v1 Announce Type: new Abstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials.",
+    "url": "https://arxiv.org/abs/2612.17515",
+    "source": "arXiv ML",
+    "author": "Austin C. Houston, Darel Pates, Elizabeth Heon, Utkarsh Pratiush, Kai Xiao, Gerd Duscher",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.534595"
+  },
+  {
+    "id": "arXiv ML_ee98f1cebacf95a2",
+    "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
+    "summary": "arXiv:2612.17564v1 Announce Type: new Abstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity.",
+    "content": "arXiv:2612.17564v1 Announce Type: new Abstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity.",
+    "url": "https://arxiv.org/abs/2612.17564",
+    "source": "arXiv ML",
+    "author": "Ravindranath Sedidi, Charles Nicholas, Ajinkya Borle",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [
+      "machine learning"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.534682"
+  },
+  {
+    "id": "arXiv ML_da8302c3f8a2d444",
+    "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+    "summary": "arXiv:2612.17569v1 Announce Type: new Abstract: One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification.",
+    "content": "arXiv:2612.17569v1 Announce Type: new Abstract: One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification.",
+    "url": "https://arxiv.org/abs/2612.17569",
+    "source": "arXiv ML",
+    "author": "Ripu Daman Singh Bankawat, Bikash Santra",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.534752"
+  },
+  {
+    "id": "arXiv ML_de9a4aeb11c974b1",
+    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+    "summary": "arXiv:2612.17576v1 Announce Type: new Abstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling.",
+    "content": "arXiv:2612.17576v1 Announce Type: new Abstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling.",
+    "url": "https://arxiv.org/abs/2612.17576",
+    "source": "arXiv ML",
+    "author": "Alex Souza Carvalho, Alessandro S. Nascimento",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [
+      "transformer"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.534830"
+  },
+  {
+    "id": "arXiv ML_bbd5483b5afabd2a",
+    "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+    "summary": "arXiv:2612.17604v1 Announce Type: new Abstract: Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death.",
+    "content": "arXiv:2612.17604v1 Announce Type: new Abstract: Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death.",
+    "url": "https://arxiv.org/abs/2612.17604",
+    "source": "arXiv ML",
+    "author": "Hongye Jin, Linwei Li, Xiaotian Han, Xin Liu, Haoyang Wen, Sha Li, Chia-Yuan Chang, Qingyu Yin, Tuo Zhao, Binxuan Huang",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-14T23:53:46.534975"
+  },
+  {
+    "id": "TechCrunch AI_8333d25d712fcd38",
+    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "content": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
     "source": "TechCrunch AI",
-    "author": "Tim De Chant",
-    "published_date": "Fri, 11 Dec 2026 16:10:27 +0000",
+    "author": "Amanda Silberling",
+    "published_date": "Sun, 13 Dec 2026 16:00:00 +0000",
     "importance_score": 5.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:35.061458"
+    "created_at": "2026-12-14T23:53:32.461602"
   },
   {
-    "id": "The Verge AI_375d5ed5835dad6a",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-    "content": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "source": "The Verge AI",
-    "author": "Terrence O’Brien",
-    "published_date": "2026-12-12T14:13:02-05:00",
+    "id": "TechCrunch AI_1697627dbab917a2",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "content": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "source": "TechCrunch AI",
+    "author": "Anthony Ha",
+    "published_date": "Sun, 13 Dec 2026 15:00:00 +0000",
     "importance_score": 5.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:36.107960"
-  },
-  {
-    "id": "The Verge AI_4bed586e0bff8336",
-    "title": "AI fan films have none of their low-budget predecessors’ human charm",
-    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
-    "content": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-    "source": "The Verge AI",
-    "author": "Charles Pulliam-Moore",
-    "published_date": "2026-12-12T07:00:00-05:00",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:36.108073"
-  },
-  {
-    "id": "Wired AI_7a15c9b0eecebfef",
-    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-    "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-    "content": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "source": "Wired AI",
-    "author": "Lily Hay Newman, Matt Burgess",
-    "published_date": "Sat, 12 Dec 2026 13:00:00 +0000",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048263"
+    "created_at": "2026-12-14T23:53:32.461662"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -692,7 +1058,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:38.054991"
+    "created_at": "2026-12-14T23:53:35.439276"
   },
   {
     "id": "Ars Technica_0dbcc75b9a0e3b21",
@@ -709,24 +1075,52 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:38.055041"
+    "created_at": "2026-12-14T23:53:35.439334"
   },
   {
-    "id": "Ars Technica_1a0b5e1e307aefab",
-    "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-    "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-    "content": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-    "source": "Ars Technica",
-    "author": "Dan Goodin",
-    "published_date": "Tue, 24 Nov 2026 12:30:05 +0000",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
+    "id": "arXiv AI_ec9d981334a27e0c",
+    "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+    "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify.",
+    "content": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify.",
+    "url": "https://arxiv.org/abs/2612.17422",
+    "source": "arXiv AI",
+    "author": "Qingchuan Zhu, Shuyue Tong, Pengju Ren",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.3,
+    "category": "research",
+    "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:38.055102"
+    "created_at": "2026-12-14T23:53:45.620324"
+  },
+  {
+    "id": "arXiv AI_1cf2789125ca9ca6",
+    "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+    "summary": "arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows.",
+    "content": "arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows.",
+    "url": "https://arxiv.org/abs/2612.17453",
+    "source": "arXiv AI",
+    "author": "Donghua Cai, Yunfei Chu, Yongheng Deng, Ruixun Liu, Yuxuan Wang, Hongcheng Liu, Jin Xu, Ju Ren",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.3,
+    "category": "research",
+    "keywords": [],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:45.620698"
+  },
+  {
+    "id": "arXiv ML_436311cabd4b209d",
+    "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+    "summary": "arXiv:2612.17584v1 Announce Type: new Abstract: Logs are the language of engineered systems. In 5G networks, log traces can span millions of lines and use implementation-specific formats.",
+    "content": "arXiv:2612.17584v1 Announce Type: new Abstract: Logs are the language of engineered systems. In 5G networks, log traces can span millions of lines and use implementation-specific formats.",
+    "url": "https://arxiv.org/abs/2612.17584",
+    "source": "arXiv ML",
+    "author": "Ali Mamaghani, Narendran Srinivasan, Qingyuan Zheng, Sushila Seshasayee, Ushasi Ghosh, Srinivas Shakkottai, Dinesh Bharadia",
+    "published_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.3,
+    "category": "research",
+    "keywords": [],
+    "sentiment": "neutral",
+    "created_at": "2026-12-14T23:53:46.534905"
   },
   {
     "id": "MIT Technology Review_90b049a6fdc0c38c",
@@ -744,7 +1138,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:40.034535"
+    "created_at": "2026-12-14T23:53:37.465067"
   },
   {
     "id": "OpenAI News_c42d3eff81a7cc57",
@@ -761,7 +1155,7 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270451"
+    "created_at": "2026-12-14T23:53:39.765221"
   },
   {
     "id": "OpenAI News_d0bb5556a9ab64d2",
@@ -778,92 +1172,58 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:42.270503"
+    "created_at": "2026-12-14T23:53:39.765261"
   },
   {
-    "id": "The Verge AI_52692b3164cc7962",
-    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-    "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\"...",
-    "content": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\"...",
-    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "id": "The Verge AI_375d5ed5835dad6a",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+    "content": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
     "source": "The Verge AI",
-    "author": "Lauren Feiner",
-    "published_date": "2026-12-11T08:00:00-05:00",
+    "author": "Terrence O’Brien",
+    "published_date": "2026-12-12T14:13:02-05:00",
     "importance_score": 4.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:36.108216"
+    "created_at": "2026-12-14T23:53:33.426593"
   },
   {
-    "id": "The Verge AI_054606d9bc5a99ef",
-    "title": "After outcry, Chamberlain decides it doesn’t own your data",
-    "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras.",
-    "content": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "id": "The Verge AI_4bed586e0bff8336",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+    "content": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
     "source": "The Verge AI",
-    "author": "Sean Hollister",
-    "published_date": "2026-12-11T04:07:13-05:00",
+    "author": "Charles Pulliam-Moore",
+    "published_date": "2026-12-12T07:00:00-05:00",
     "importance_score": 4.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:36.108263"
+    "created_at": "2026-12-14T23:53:33.426703"
   },
   {
-    "id": "Wired AI_577f652fadcf526d",
-    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-    "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-    "content": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-    "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "id": "Wired AI_7a15c9b0eecebfef",
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "content": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
     "source": "Wired AI",
-    "author": "Will Knight",
-    "published_date": "Thu, 10 Dec 2026 18:38:50 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-14T02:54:37.048460"
-  },
-  {
-    "id": "Wired AI_0f74f04654256099",
-    "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-    "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-    "content": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-    "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-    "source": "Wired AI",
-    "author": "Reece Rogers",
-    "published_date": "Thu, 10 Dec 2026 14:00:00 +0000",
+    "author": "Lily Hay Newman, Matt Burgess",
+    "published_date": "Sat, 12 Dec 2026 13:00:00 +0000",
     "importance_score": 4.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048498"
-  },
-  {
-    "id": "Wired AI_c9609f78217d2f0d",
-    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-    "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-    "content": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-    "source": "Wired AI",
-    "author": "Joel Khalili",
-    "published_date": "Thu, 10 Dec 2026 08:00:00 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:37.048537"
+    "created_at": "2026-12-14T23:53:34.422119"
   },
   {
     "id": "MIT Technology Review_c6e61fc9125b2299",
@@ -880,7 +1240,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:40.034588"
+    "created_at": "2026-12-14T23:53:37.465130"
   },
   {
     "id": "MIT Technology Review_c4ef7627cff48727",
@@ -897,41 +1257,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:40.034688"
-  },
-  {
-    "id": "MIT Technology Review_9659a794e124fa27",
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
-    "content": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
-    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-    "source": "MIT Technology Review",
-    "author": "Amit Katwala",
-    "published_date": "Wed, 09 Dec 2026 14:54:05 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:40.034751"
-  },
-  {
-    "id": "MIT Technology Review_34869c069438c33f",
-    "title": "The Download: AI maps the world, and reverse game theory",
-    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into",
-    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into",
-    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-    "source": "MIT Technology Review",
-    "author": "Thomas Macaulay",
-    "published_date": "Wed, 09 Dec 2026 13:10:00 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:40.034805"
+    "created_at": "2026-12-14T23:53:37.465246"
   },
   {
     "id": "Ars Technica_c7f81779ec1b50a6",
@@ -948,24 +1274,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:38.055072"
-  },
-  {
-    "id": "TechCrunch AI_5783dedc2581d64f",
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "content": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "source": "TechCrunch AI",
-    "author": "Tim De Chant",
-    "published_date": "Fri, 11 Dec 2026 20:57:05 +0000",
-    "importance_score": 4.7,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:35.061423"
+    "created_at": "2026-12-14T23:53:35.439371"
   },
   {
     "id": "Lobsters AI_b969234fd5ba59e2",
@@ -983,7 +1292,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:54.342439"
+    "created_at": "2026-12-14T23:53:51.622072"
   },
   {
     "id": "Lobsters AI_9da04d907f694239",
@@ -1000,6 +1309,6 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-14T02:54:54.342337"
+    "created_at": "2026-12-14T23:53:51.621947"
   }
 ]
