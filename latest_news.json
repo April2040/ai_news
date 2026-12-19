@@ -1,31 +1,13 @@
 [
   {
-    "id": "TechCrunch AI_d86df7b5a3b361a8",
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "content": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "source": "TechCrunch AI",
-    "author": "Rebecca Bellan",
-    "published_date": "Fri, 18 Dec 2026 20:48:26 +0000",
-    "importance_score": 8.6,
-    "category": "tech",
-    "keywords": [
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:28.816064"
-  },
-  {
-    "id": "TechCrunch AI_5c9fd0117086352d",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "content": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "source": "TechCrunch AI",
-    "author": "Ivan Mehta",
-    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "id": "The Verge AI_258ac96775cf8d5b",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature...",
+    "content": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "source": "The Verge AI",
+    "author": "Jay Peters",
+    "published_date": "2026-12-18T18:04:08-05:00",
     "importance_score": 8.5,
     "category": "tech",
     "keywords": [
@@ -35,7 +17,43 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:28.816147"
+    "created_at": "2026-12-19T03:05:14.373380"
+  },
+  {
+    "id": "OpenAI News_1867531c4f17a9a8",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "content": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "importance_score": 8.200000000000001,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:20.854728"
+  },
+  {
+    "id": "TechCrunch AI_d86df7b5a3b361a8",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "content": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source": "TechCrunch AI",
+    "author": "Rebecca Bellan",
+    "published_date": "Fri, 18 Dec 2026 20:48:26 +0000",
+    "importance_score": 8.100000000000001,
+    "category": "tech",
+    "keywords": [
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:13.331141"
   },
   {
     "id": "OpenAI News_3f0e683ce52bc592",
@@ -55,7 +73,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:36.314863"
+    "created_at": "2026-12-19T03:05:20.854530"
   },
   {
     "id": "OpenAI News_0086b70158246cfb",
@@ -75,26 +93,44 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:36.314944"
+    "created_at": "2026-12-19T03:05:20.854599"
   },
   {
-    "id": "OpenAI News_77d4c83131f86e48",
-    "title": "Market beyond your means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "content": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 18 Dec 2026 00:00:00 GMT",
-    "importance_score": 7.8999999999999995,
+    "id": "TechCrunch AI_dbdc3adf81120ddc",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "content": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Fri, 18 Dec 2026 22:19:44 +0000",
+    "importance_score": 8.0,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:13.331058"
+  },
+  {
+    "id": "TechCrunch AI_5c9fd0117086352d",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "content": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source": "TechCrunch AI",
+    "author": "Ivan Mehta",
+    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "importance_score": 8.0,
     "category": "tech",
     "keywords": [
       "GPT",
       "ChatGPT",
+      "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:36.315009"
+    "created_at": "2026-12-19T03:05:13.331210"
   },
   {
     "id": "OpenAI News_f2c7e06491034070",
@@ -112,7 +148,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:36.314768"
+    "created_at": "2026-12-19T03:05:20.854446"
   },
   {
     "id": "The Verge AI_ad66a67d1a345dd5",
@@ -131,7 +167,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.783711"
+    "created_at": "2026-12-19T03:05:14.373563"
   },
   {
     "id": "OpenAI News_c1fcbe59fcad5125",
@@ -151,45 +187,45 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:36.315071"
+    "created_at": "2026-12-19T03:05:20.854951"
   },
   {
-    "id": "OpenAI News_3fe6e3a8fec4b965",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "content": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "url": "https://openai.com/business/customer-stories/perfectted",
+    "id": "OpenAI News_ca44e2b10145081b",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "content": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "source": "OpenAI News",
     "author": "",
-    "published_date": "Thu, 17 Dec 2026 00:00:00 GMT",
-    "importance_score": 7.6,
+    "published_date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "importance_score": 7.3999999999999995,
     "category": "tech",
     "keywords": [
       "GPT",
       "ChatGPT",
-      "OpenAI",
       "AI"
     ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:36.315149"
+    "sentiment": "negative",
+    "created_at": "2026-12-19T03:05:20.854664"
   },
   {
-    "id": "Wired AI_6248d67b1e6be2bd",
-    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-    "content": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-    "source": "Wired AI",
-    "author": "Lauren Goode",
-    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
-    "importance_score": 7.4,
+    "id": "OpenAI News_77d4c83131f86e48",
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "content": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "importance_score": 7.3999999999999995,
     "category": "tech",
     "keywords": [
-      "NVIDIA",
+      "GPT",
+      "ChatGPT",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.750376"
+    "created_at": "2026-12-19T03:05:20.854819"
   },
   {
     "id": "The Verge AI_2b40064370f4744c",
@@ -208,7 +244,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.784000"
+    "created_at": "2026-12-19T03:05:14.373833"
   },
   {
     "id": "Wired AI_0f196d9c84fca306",
@@ -227,7 +263,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.750866"
+    "created_at": "2026-12-19T03:05:15.335896"
+  },
+  {
+    "id": "OpenAI News_ccd18828af0229b2",
+    "title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "content": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "importance_score": 7.2,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:20.854890"
   },
   {
     "id": "Wired AI_e68a60cc9122c7b4",
@@ -246,24 +300,27 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.750942"
+    "created_at": "2026-12-19T03:05:15.335971"
   },
   {
-    "id": "TechCrunch AI_56dad2dbf7238b22",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-    "content": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "source": "TechCrunch AI",
-    "author": "Connie Loizos",
-    "published_date": "Fri, 18 Dec 2026 01:32:25 +0000",
-    "importance_score": 6.9,
+    "id": "OpenAI News_3fe6e3a8fec4b965",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "content": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "importance_score": 7.1,
     "category": "tech",
     "keywords": [
+      "GPT",
+      "ChatGPT",
+      "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:28.816239"
+    "created_at": "2026-12-19T03:05:20.855028"
   },
   {
     "id": "The Verge AI_dd9e6593bde99de0",
@@ -281,43 +338,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.784071"
+    "created_at": "2026-12-19T03:05:14.373906"
   },
   {
-    "id": "OpenAI News_322543d8ba66136c",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "content": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Tue, 15 Dec 2026 18:00:00 GMT",
-    "importance_score": 6.8999999999999995,
+    "id": "Wired AI_6248d67b1e6be2bd",
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "content": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "source": "Wired AI",
+    "author": "Lauren Goode",
+    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "importance_score": 6.9,
     "category": "tech",
     "keywords": [
-      "GPT",
-      "OpenAI",
+      "NVIDIA",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:36.315284"
-  },
-  {
-    "id": "The Verge AI_1c32a1be8352cf66",
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
-    "content": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
-    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "source": "The Verge AI",
-    "author": "Lauren Feiner",
-    "published_date": "2026-12-17T16:56:23-05:00",
-    "importance_score": 6.7,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.783923"
+    "created_at": "2026-12-19T03:05:15.335387"
   },
   {
     "id": "Wired AI_f6238f54f3fa5d80",
@@ -334,7 +373,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-18T21:25:30.750469"
+    "created_at": "2026-12-19T03:05:15.335484"
   },
   {
     "id": "OpenAI News_36270040b5eeab0b",
@@ -352,7 +391,7 @@
       "AI"
     ],
     "sentiment": "positive",
-    "created_at": "2026-12-18T21:25:36.315215"
+    "created_at": "2026-12-19T03:05:20.855093"
   },
   {
     "id": "arXiv AI_a99d8a399b145466",
@@ -369,42 +408,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.023634"
-  },
-  {
-    "id": "The Verge AI_e9705f201a2c0c7e",
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.",
-    "content": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "source": "The Verge AI",
-    "author": "Hayden Field",
-    "published_date": "2026-12-16T11:33:19-05:00",
-    "importance_score": 6.6000000000000005,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.784468"
-  },
-  {
-    "id": "The Verge AI_98ac02a12d2c3c0d",
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new...",
-    "content": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "source": "The Verge AI",
-    "author": "Justine Calma",
-    "published_date": "2026-12-17T21:01:55-05:00",
-    "importance_score": 6.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.783829"
+    "created_at": "2026-12-19T03:05:26.598268"
   },
   {
     "id": "arXiv AI_0c711382ccbb7c9a",
@@ -419,7 +423,41 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.023981"
+    "created_at": "2026-12-19T03:05:26.598611"
+  },
+  {
+    "id": "TechCrunch AI_29564859179825ca",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "content": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "source": "TechCrunch AI",
+    "author": "Julie Bort",
+    "published_date": "Fri, 18 Dec 2026 23:43:27 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:13.330966"
+  },
+  {
+    "id": "TechCrunch AI_56dad2dbf7238b22",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+    "content": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch AI",
+    "author": "Connie Loizos",
+    "published_date": "Fri, 18 Dec 2026 01:32:25 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:13.331294"
   },
   {
     "id": "TechCrunch AI_1a2df49af21b7331",
@@ -437,7 +475,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:28.816545"
+    "created_at": "2026-12-19T03:05:13.331616"
+  },
+  {
+    "id": "The Verge AI_80506eeca1061213",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\"...",
+    "content": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\"...",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "source": "The Verge AI",
+    "author": "Jay Peters",
+    "published_date": "2026-12-18T17:37:33-05:00",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:14.373470"
   },
   {
     "id": "The Verge AI_54c1599af00b8aac",
@@ -454,41 +509,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.784164"
+    "created_at": "2026-12-19T03:05:14.373999"
   },
   {
-    "id": "Hugging Face Blog_d6dd9b39afb38817",
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "summary": "",
-    "content": "",
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "source": "Hugging Face Blog",
-    "author": "",
-    "published_date": "Thu, 17 Dec 2026 00:00:00 GMT",
-    "importance_score": 6.300000000000001,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:38.853756"
-  },
-  {
-    "id": "TechCrunch AI_f4ec58f5b9d82f2c",
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "content": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "source": "TechCrunch AI",
-    "author": "Rebecca Bellan",
-    "published_date": "Thu, 17 Dec 2026 18:29:37 +0000",
+    "id": "The Verge AI_1c32a1be8352cf66",
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
+    "content": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "source": "The Verge AI",
+    "author": "Lauren Feiner",
+    "published_date": "2026-12-17T16:56:23-05:00",
     "importance_score": 6.2,
     "category": "tech",
     "keywords": [
-      "AI"
+      "NVIDIA"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:28.816670"
+    "created_at": "2026-12-19T03:05:14.373740"
   },
   {
     "id": "Google AI Blog_91a4d19ab6459f87",
@@ -505,7 +543,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.003903"
+    "created_at": "2026-12-19T03:05:17.507411"
+  },
+  {
+    "id": "The Verge AI_98ac02a12d2c3c0d",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new...",
+    "content": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "source": "The Verge AI",
+    "author": "Justine Calma",
+    "published_date": "2026-12-17T21:01:55-05:00",
+    "importance_score": 6.0,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:14.373654"
   },
   {
     "id": "Wired AI_1abd2618b50d8e13",
@@ -522,7 +577,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.750771"
+    "created_at": "2026-12-19T03:05:15.335818"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -539,41 +594,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.003790"
+    "created_at": "2026-12-19T03:05:17.507312"
   },
   {
-    "id": "TechCrunch AI_93bb0332aa06c14b",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "content": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "source": "TechCrunch AI",
-    "author": "Jagmeet Singh",
-    "published_date": "Fri, 18 Dec 2026 01:02:00 +0000",
-    "importance_score": 5.9,
+    "id": "Lobsters AI_301c498cd87a8d8f",
+    "title": "Expanding our safeguards on AI research",
+    "summary": "Comments",
+    "content": "Comments",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Lobsters AI",
+    "author": "anthropic.com via martinald",
+    "published_date": "Fri, 18 Dec 2026 20:07:26 -0600",
+    "importance_score": 6.0,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:28.816332"
-  },
-  {
-    "id": "TechCrunch AI_e7d9c6e494fe6563",
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-    "content": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "source": "TechCrunch AI",
-    "author": "Amanda Silberling",
-    "published_date": "Thu, 17 Dec 2026 22:16:36 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:28.816407"
+    "created_at": "2026-12-19T03:05:32.602246"
   },
   {
     "id": "Wired AI_615b5f3d2a91f2f7",
@@ -590,7 +628,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.750554"
+    "created_at": "2026-12-19T03:05:15.335573"
   },
   {
     "id": "Wired AI_061b297666b25524",
@@ -607,7 +645,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.750625"
+    "created_at": "2026-12-19T03:05:15.335645"
   },
   {
     "id": "Google AI Blog_82fbf12594c0a7a0",
@@ -625,7 +663,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.003981"
+    "created_at": "2026-12-19T03:05:17.507489"
   },
   {
     "id": "MIT Technology Review_c9fb555cfcc34d54",
@@ -642,7 +680,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.867207"
+    "created_at": "2026-12-19T03:05:18.458475"
   },
   {
     "id": "MIT Technology Review_fb2b07e1671e1369",
@@ -659,7 +697,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.867304"
+    "created_at": "2026-12-19T03:05:18.458571"
   },
   {
     "id": "arXiv ML_8c6dda1c43f4f0db",
@@ -677,7 +715,24 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:43.000193"
+    "created_at": "2026-12-19T03:05:27.528971"
+  },
+  {
+    "id": "Hugging Face Blog_d6dd9b39afb38817",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "summary": "",
+    "content": "",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face Blog",
+    "author": "",
+    "published_date": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "importance_score": 5.800000000000001,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:23.403382"
   },
   {
     "id": "The Verge AI_b326783e674fdab4",
@@ -694,24 +749,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.784328"
-  },
-  {
-    "id": "The Verge AI_285bb81f5b1814cd",
-    "title": "Google scraps plan to force schools to allow AI summaries to use search",
-    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators...",
-    "content": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators...",
-    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "source": "The Verge AI",
-    "author": "Lauren Feiner",
-    "published_date": "2026-12-16T13:20:59-05:00",
-    "importance_score": 5.7,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.784399"
+    "created_at": "2026-12-19T03:05:14.374163"
   },
   {
     "id": "Google AI Blog_bc5fc3da2f869742",
@@ -728,7 +766,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.004045"
+    "created_at": "2026-12-19T03:05:17.507553"
   },
   {
     "id": "Google AI Blog_27b843363d5fe229",
@@ -745,7 +783,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.004108"
+    "created_at": "2026-12-19T03:05:17.507616"
   },
   {
     "id": "arXiv AI_64c137879903874a",
@@ -762,7 +800,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.023516"
+    "created_at": "2026-12-19T03:05:26.598145"
   },
   {
     "id": "arXiv AI_4bb546f76469c8aa",
@@ -779,7 +817,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.023877"
+    "created_at": "2026-12-19T03:05:26.598501"
   },
   {
     "id": "arXiv AI_3779b006a160fa2f",
@@ -796,7 +834,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.024212"
+    "created_at": "2026-12-19T03:05:26.598876"
   },
   {
     "id": "arXiv ML_b53e5036d013faa8",
@@ -814,7 +852,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:43.000278"
+    "created_at": "2026-12-19T03:05:27.529059"
   },
   {
     "id": "MIT Technology Review_ce4ca4b1519a8005",
@@ -832,7 +870,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.867505"
+    "created_at": "2026-12-19T03:05:18.458771"
   },
   {
     "id": "arXiv AI_70deae4d1ff348a2",
@@ -849,7 +887,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.023269"
+    "created_at": "2026-12-19T03:05:26.597875"
   },
   {
     "id": "arXiv AI_b129a9daacf0d440",
@@ -864,7 +902,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.023390"
+    "created_at": "2026-12-19T03:05:26.598012"
   },
   {
     "id": "arXiv AI_0d2fb52c25a3bd0a",
@@ -881,7 +919,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.023748"
+    "created_at": "2026-12-19T03:05:26.598388"
   },
   {
     "id": "arXiv AI_880ad22ac2f6841f",
@@ -896,7 +934,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.024098"
+    "created_at": "2026-12-19T03:05:26.598736"
   },
   {
     "id": "arXiv AI_9cb2ec5380f782b1",
@@ -913,7 +951,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.024316"
+    "created_at": "2026-12-19T03:05:26.598996"
   },
   {
     "id": "arXiv ML_d2d3f78daa9adc9e",
@@ -930,7 +968,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.999454"
+    "created_at": "2026-12-19T03:05:27.528181"
   },
   {
     "id": "arXiv ML_791d20f3031bc417",
@@ -945,7 +983,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.999693"
+    "created_at": "2026-12-19T03:05:27.528446"
   },
   {
     "id": "arXiv ML_6521c5a4e2158319",
@@ -962,7 +1000,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.999951"
+    "created_at": "2026-12-19T03:05:27.528692"
   },
   {
     "id": "arXiv ML_166c6298dd6cf653",
@@ -979,7 +1017,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-18T21:25:43.000387"
+    "created_at": "2026-12-19T03:05:27.529171"
   },
   {
     "id": "arXiv ML_3bbb814459fa0a66",
@@ -994,7 +1032,41 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:43.000485"
+    "created_at": "2026-12-19T03:05:27.529272"
+  },
+  {
+    "id": "TechCrunch AI_93bb0332aa06c14b",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "content": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "source": "TechCrunch AI",
+    "author": "Jagmeet Singh",
+    "published_date": "Fri, 18 Dec 2026 01:02:00 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:13.331387"
+  },
+  {
+    "id": "TechCrunch AI_e7d9c6e494fe6563",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "content": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "source": "TechCrunch AI",
+    "author": "Amanda Silberling",
+    "published_date": "Thu, 17 Dec 2026 22:16:36 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-19T03:05:13.331458"
   },
   {
     "id": "TechCrunch AI_78341f74820e197a",
@@ -1011,7 +1083,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:28.816476"
+    "created_at": "2026-12-19T03:05:13.331546"
   },
   {
     "id": "The Verge AI_af1f863aabd420ad",
@@ -1028,7 +1100,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:29.784246"
+    "created_at": "2026-12-19T03:05:14.374081"
   },
   {
     "id": "Wired AI_2863786c254c34cd",
@@ -1045,7 +1117,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.750700"
+    "created_at": "2026-12-19T03:05:15.335723"
   },
   {
     "id": "Wired AI_0e3af787645c9d11",
@@ -1062,7 +1134,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.751075"
+    "created_at": "2026-12-19T03:05:15.336109"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -1079,24 +1151,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:31.812757"
-  },
-  {
-    "id": "Ars Technica_0dbcc75b9a0e3b21",
-    "title": "Amazon takes another shot at productivity software, this time with AI agents",
-    "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-    "content": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-    "source": "Ars Technica",
-    "author": "Scharon Harding",
-    "published_date": "Mon, 30 Nov 2026 20:13:36 +0000",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:31.812859"
+    "created_at": "2026-12-19T03:05:16.346114"
   },
   {
     "id": "MIT Technology Review_31ef5f181697ccc8",
@@ -1113,7 +1168,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.867412"
+    "created_at": "2026-12-19T03:05:18.458678"
   },
   {
     "id": "MIT Technology Review_19a31e348bac7d5f",
@@ -1130,7 +1185,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-18T21:25:33.867592"
+    "created_at": "2026-12-19T03:05:18.458878"
   },
   {
     "id": "arXiv ML_88e219f232ccbfc4",
@@ -1145,7 +1200,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.999581"
+    "created_at": "2026-12-19T03:05:27.528322"
   },
   {
     "id": "arXiv ML_f5e412a9329dd60d",
@@ -1160,7 +1215,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:42.999800"
+    "created_at": "2026-12-19T03:05:27.528558"
   },
   {
     "id": "arXiv ML_5e830a972493a493",
@@ -1175,7 +1230,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "negative",
-    "created_at": "2026-12-18T21:25:43.000071"
+    "created_at": "2026-12-19T03:05:27.528836"
   },
   {
     "id": "Wired AI_17fecd197526bb4a",
@@ -1192,24 +1247,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:30.751011"
-  },
-  {
-    "id": "OpenAI News_86bc28e67bf6e7f7",
-    "title": "The judgement bubble",
-    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "content": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Tue, 15 Dec 2026 18:00:00 GMT",
-    "importance_score": 5.0,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:36.315351"
+    "created_at": "2026-12-19T03:05:15.336043"
   },
   {
     "id": "MIT Technology Review_710a0bb7c697aeef",
@@ -1226,7 +1264,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.867684"
+    "created_at": "2026-12-19T03:05:18.458970"
   },
   {
     "id": "MIT Technology Review_944487354ad9dc15",
@@ -1243,7 +1281,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:33.867773"
+    "created_at": "2026-12-19T03:05:18.459058"
   },
   {
     "id": "Hugging Face Blog_12c95fc48b64e7f9",
@@ -1260,7 +1298,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:38.853860"
+    "created_at": "2026-12-19T03:05:23.403479"
   },
   {
     "id": "Lobsters AI_4f4b58aa52b6a858",
@@ -1277,24 +1315,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:48.202079"
-  },
-  {
-    "id": "Lobsters AI_9da04d907f694239",
-    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "summary": "Comments",
-    "content": "Comments",
-    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-    "source": "Lobsters AI",
-    "author": "vitalik.eth.limo via andyc",
-    "published_date": "Mon, 07 Dec 2026 18:14:13 -0600",
-    "importance_score": 4.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:48.202164"
+    "created_at": "2026-12-19T03:05:32.602449"
   },
   {
     "id": "Lobsters AI_4903e7e3b4bc2eee",
@@ -1309,6 +1330,6 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-18T21:25:48.201993"
+    "created_at": "2026-12-19T03:05:32.602367"
   }
 ]
