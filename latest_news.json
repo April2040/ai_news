@@ -1,23 +1,5 @@
 [
   {
-    "id": "Wired AI_b6874671a9adc50d",
-    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-    "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-    "content": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-    "source": "Wired AI",
-    "author": "Reece Rogers",
-    "published_date": "Sun, 20 Dec 2026 10:30:00 +0000",
-    "importance_score": 8.100000000000001,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.957947"
-  },
-  {
     "id": "TechCrunch AI_8682114d55931264",
     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
@@ -33,7 +15,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.992870"
+    "created_at": "2026-12-20T16:31:01.006863"
+  },
+  {
+    "id": "The Verge AI_38a5534aaa30daa0",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left...",
+    "content": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge AI",
+    "author": "Robert Hart",
+    "published_date": "2026-12-20T06:59:15-05:00",
+    "importance_score": 7.9,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-20T16:31:02.012068"
   },
   {
     "id": "OpenAI News_1867531c4f17a9a8",
@@ -51,7 +51,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:08.579228"
+    "created_at": "2026-12-20T16:31:08.364818"
   },
   {
     "id": "TechCrunch AI_d86df7b5a3b361a8",
@@ -69,27 +69,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.993119"
+    "created_at": "2026-12-20T16:31:01.007022"
   },
   {
-    "id": "TechCrunch AI_5c9fd0117086352d",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "content": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "source": "TechCrunch AI",
-    "author": "Ivan Mehta",
-    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
-    "importance_score": 7.5,
+    "id": "Wired AI_b6874671a9adc50d",
+    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+    "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+    "content": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "source": "Wired AI",
+    "author": "Reece Rogers",
+    "published_date": "Sun, 20 Dec 2026 10:30:00 +0000",
+    "importance_score": 7.6000000000000005,
     "category": "tech",
     "keywords": [
-      "GPT",
-      "ChatGPT",
       "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.993183"
+    "created_at": "2026-12-20T16:31:03.004837"
   },
   {
     "id": "The Verge AI_258ac96775cf8d5b",
@@ -109,44 +107,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.033981"
-  },
-  {
-    "id": "OpenAI News_f2c7e06491034070",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "content": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 18 Dec 2026 11:30:00 GMT",
-    "importance_score": 7.2,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:08.578953"
-  },
-  {
-    "id": "The Verge AI_ad66a67d1a345dd5",
-    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
-    "content": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-    "source": "The Verge AI",
-    "author": "Robert Hart",
-    "published_date": "2026-12-18T08:00:03-05:00",
-    "importance_score": 7.1000000000000005,
-    "category": "tech",
-    "keywords": [
-      "Anthropic",
-      "Claude",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.034150"
+    "created_at": "2026-12-20T16:31:02.012288"
   },
   {
     "id": "OpenAI News_3f0e683ce52bc592",
@@ -166,7 +127,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:08.579033"
+    "created_at": "2026-12-20T16:31:08.364696"
   },
   {
     "id": "OpenAI News_0086b70158246cfb",
@@ -186,7 +147,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:08.579103"
+    "created_at": "2026-12-20T16:31:08.364741"
   },
   {
     "id": "OpenAI News_c1fcbe59fcad5125",
@@ -206,7 +167,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:08.579430"
+    "created_at": "2026-12-20T16:31:08.364952"
   },
   {
     "id": "OpenAI News_3fe6e3a8fec4b965",
@@ -226,7 +187,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:08.579510"
+    "created_at": "2026-12-20T16:31:08.364999"
   },
   {
     "id": "TechCrunch AI_dbdc3adf81120ddc",
@@ -243,7 +204,27 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.993044"
+    "created_at": "2026-12-20T16:31:01.006972"
+  },
+  {
+    "id": "TechCrunch AI_5c9fd0117086352d",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "content": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source": "TechCrunch AI",
+    "author": "Ivan Mehta",
+    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "importance_score": 7.0,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "ChatGPT",
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-20T16:31:01.007061"
   },
   {
     "id": "OpenAI News_ca44e2b10145081b",
@@ -262,7 +243,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-20T11:23:08.579167"
+    "created_at": "2026-12-20T16:31:08.364781"
   },
   {
     "id": "OpenAI News_77d4c83131f86e48",
@@ -281,7 +262,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:08.579287"
+    "created_at": "2026-12-20T16:31:08.364874"
   },
   {
     "id": "The Verge AI_2b40064370f4744c",
@@ -300,7 +281,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.034417"
+    "created_at": "2026-12-20T16:31:02.012577"
   },
   {
     "id": "Wired AI_0f196d9c84fca306",
@@ -319,7 +300,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.958576"
+    "created_at": "2026-12-20T16:31:03.005253"
+  },
+  {
+    "id": "OpenAI News_f2c7e06491034070",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "content": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Fri, 18 Dec 2026 11:30:00 GMT",
+    "importance_score": 6.7,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-20T16:31:08.364642"
   },
   {
     "id": "OpenAI News_ccd18828af0229b2",
@@ -337,7 +336,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:08.579349"
+    "created_at": "2026-12-20T16:31:08.364915"
   },
   {
     "id": "OpenAI News_36270040b5eeab0b",
@@ -355,60 +354,43 @@
       "AI"
     ],
     "sentiment": "positive",
-    "created_at": "2026-12-20T11:23:08.579577"
+    "created_at": "2026-12-20T16:31:08.365039"
   },
   {
-    "id": "The Verge AI_dd9e6593bde99de0",
-    "title": "You can use Claude to dictate text in other apps and websites now",
-    "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in []",
-    "content": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in []",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "id": "The Verge AI_ad66a67d1a345dd5",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
+    "content": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
     "source": "The Verge AI",
-    "author": "Stevie Bonifield",
-    "published_date": "2026-12-17T13:12:25-05:00",
-    "importance_score": 6.4,
+    "author": "Robert Hart",
+    "published_date": "2026-12-18T08:00:03-05:00",
+    "importance_score": 6.6000000000000005,
     "category": "tech",
     "keywords": [
+      "Anthropic",
       "Claude",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.034491"
+    "created_at": "2026-12-20T16:31:02.012394"
   },
   {
-    "id": "Wired AI_6248d67b1e6be2bd",
-    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-    "content": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-    "source": "Wired AI",
-    "author": "Lauren Goode",
-    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.958110"
-  },
-  {
-    "id": "Wired AI_f6238f54f3fa5d80",
-    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-    "content": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-    "source": "Wired AI",
-    "author": "Miles Klee",
-    "published_date": "Fri, 18 Dec 2026 12:00:00 +0000",
+    "id": "TechCrunch AI_1c05f30f69303693",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "content": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "source": "TechCrunch AI",
+    "author": "Julie Bort",
+    "published_date": "Sun, 20 Dec 2026 16:10:00 +0000",
     "importance_score": 6.2,
     "category": "tech",
     "keywords": [
       "AI"
     ],
-    "sentiment": "negative",
-    "created_at": "2026-12-20T11:23:02.958190"
+    "sentiment": "positive",
+    "created_at": "2026-12-20T16:31:01.006720"
   },
   {
     "id": "Google AI Blog_91a4d19ab6459f87",
@@ -425,7 +407,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:05.132241"
+    "created_at": "2026-12-20T16:31:05.129970"
   },
   {
     "id": "TechCrunch AI_56dad2dbf7238b22",
@@ -442,41 +424,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.993262"
+    "created_at": "2026-12-20T16:31:01.007129"
   },
   {
-    "id": "The Verge AI_7b307f819c620185",
-    "title": "The year AI got better, and the backlash got worse",
-    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got []",
-    "content": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got []",
-    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "source": "The Verge AI",
-    "author": "Nilay Patel",
-    "published_date": "2026-12-19T10:00:00-05:00",
+    "id": "Wired AI_6248d67b1e6be2bd",
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "content": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "source": "Wired AI",
+    "author": "Lauren Goode",
+    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
+      "NVIDIA",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.033722"
-  },
-  {
-    "id": "The Verge AI_3d07e29eaf24e0ad",
-    "title": "Of course AI can’t make GTA VI",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make...",
-    "content": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make...",
-    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "source": "The Verge AI",
-    "author": "Andrew Webster",
-    "published_date": "2026-12-19T09:00:00-05:00",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.033821"
+    "created_at": "2026-12-20T16:31:03.004964"
   },
   {
     "id": "Google AI Blog_82fbf12594c0a7a0",
@@ -494,7 +460,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:05.132328"
+    "created_at": "2026-12-20T16:31:05.130024"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -511,7 +477,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:11.028257"
+    "created_at": "2026-12-20T16:31:11.092235"
   },
   {
     "id": "TechCrunch AI_3504c0d3188cc715",
@@ -528,22 +494,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.992776"
-  },
-  {
-    "id": "The Verge AI_2036ecbb752e4e0e",
-    "title": "Our favorite Installer things of 2026",
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.",
-    "content": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.",
-    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "source": "The Verge AI",
-    "author": "David Pierce",
-    "published_date": "2026-12-19T08:00:00-05:00",
-    "importance_score": 5.7,
-    "category": "tech",
-    "keywords": [],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.033894"
+    "created_at": "2026-12-20T16:31:01.006800"
   },
   {
     "id": "The Verge AI_1c32a1be8352cf66",
@@ -560,7 +511,24 @@
       "NVIDIA"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.034324"
+    "created_at": "2026-12-20T16:31:02.012524"
+  },
+  {
+    "id": "Wired AI_f6238f54f3fa5d80",
+    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+    "content": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "source": "Wired AI",
+    "author": "Miles Klee",
+    "published_date": "Fri, 18 Dec 2026 12:00:00 +0000",
+    "importance_score": 5.7,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-20T16:31:03.005019"
   },
   {
     "id": "Google AI Blog_bc5fc3da2f869742",
@@ -577,7 +545,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:05.132413"
+    "created_at": "2026-12-20T16:31:05.130066"
   },
   {
     "id": "Google AI Blog_27b843363d5fe229",
@@ -594,7 +562,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:05.132479"
+    "created_at": "2026-12-20T16:31:05.130106"
   },
   {
     "id": "The Verge AI_98ac02a12d2c3c0d",
@@ -611,7 +579,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.034239"
+    "created_at": "2026-12-20T16:31:02.012455"
   },
   {
     "id": "Wired AI_1abd2618b50d8e13",
@@ -628,7 +596,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.958503"
+    "created_at": "2026-12-20T16:31:03.005207"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -645,7 +613,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:05.132142"
+    "created_at": "2026-12-20T16:31:05.129899"
   },
   {
     "id": "TechCrunch AI_29564859179825ca",
@@ -662,7 +630,41 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.992971"
+    "created_at": "2026-12-20T16:31:01.006925"
+  },
+  {
+    "id": "The Verge AI_7b307f819c620185",
+    "title": "The year AI got better, and the backlash got worse",
+    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got []",
+    "content": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got []",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "source": "The Verge AI",
+    "author": "Nilay Patel",
+    "published_date": "2026-12-19T10:00:00-05:00",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-20T16:31:02.012126"
+  },
+  {
+    "id": "The Verge AI_3d07e29eaf24e0ad",
+    "title": "Of course AI can’t make GTA VI",
+    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make...",
+    "content": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make...",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "source": "The Verge AI",
+    "author": "Andrew Webster",
+    "published_date": "2026-12-19T09:00:00-05:00",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-20T16:31:02.012186"
   },
   {
     "id": "The Verge AI_80506eeca1061213",
@@ -679,7 +681,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.034055"
+    "created_at": "2026-12-20T16:31:02.012337"
   },
   {
     "id": "Wired AI_2ef1a0b05dfe6aa6",
@@ -696,7 +698,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.958042"
+    "created_at": "2026-12-20T16:31:03.004918"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -713,24 +715,22 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:03.997835"
+    "created_at": "2026-12-20T16:31:04.014060"
   },
   {
-    "id": "MIT Technology Review_c9fb555cfcc34d54",
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.",
-    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.",
-    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-    "source": "MIT Technology Review",
-    "author": "Thomas Macaulay",
-    "published_date": "Fri, 18 Dec 2026 13:10:00 +0000",
-    "importance_score": 5.4,
+    "id": "The Verge AI_2036ecbb752e4e0e",
+    "title": "Our favorite Installer things of 2026",
+    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.",
+    "content": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.",
+    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "source": "The Verge AI",
+    "author": "David Pierce",
+    "published_date": "2026-12-19T08:00:00-05:00",
+    "importance_score": 5.2,
     "category": "tech",
-    "keywords": [
-      "AI"
-    ],
+    "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:06.039649"
+    "created_at": "2026-12-20T16:31:02.012231"
   },
   {
     "id": "MIT Technology Review_ce4ca4b1519a8005",
@@ -748,7 +748,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:06.039945"
+    "created_at": "2026-12-20T16:31:06.052427"
   },
   {
     "id": "TechCrunch AI_93bb0332aa06c14b",
@@ -765,7 +765,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.993361"
+    "created_at": "2026-12-20T16:31:01.007180"
   },
   {
     "id": "TechCrunch AI_e7d9c6e494fe6563",
@@ -782,24 +782,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.993453"
-  },
-  {
-    "id": "TechCrunch AI_78341f74820e197a",
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-    "content": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "source": "TechCrunch AI",
-    "author": "Jagmeet Singh",
-    "published_date": "Thu, 17 Dec 2026 20:58:38 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:00.993520"
+    "created_at": "2026-12-20T16:31:01.007223"
   },
   {
     "id": "Wired AI_615b5f3d2a91f2f7",
@@ -816,7 +799,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.958269"
+    "created_at": "2026-12-20T16:31:03.005071"
   },
   {
     "id": "Wired AI_061b297666b25524",
@@ -833,7 +816,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.958335"
+    "created_at": "2026-12-20T16:31:03.005113"
   },
   {
     "id": "Wired AI_2863786c254c34cd",
@@ -850,7 +833,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:02.958428"
+    "created_at": "2026-12-20T16:31:03.005161"
+  },
+  {
+    "id": "MIT Technology Review_c9fb555cfcc34d54",
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.",
+    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.",
+    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "source": "MIT Technology Review",
+    "author": "Thomas Macaulay",
+    "published_date": "Fri, 18 Dec 2026 13:10:00 +0000",
+    "importance_score": 4.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-20T16:31:06.052227"
   },
   {
     "id": "MIT Technology Review_fb2b07e1671e1369",
@@ -867,7 +867,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:06.039745"
+    "created_at": "2026-12-20T16:31:06.052295"
   },
   {
     "id": "MIT Technology Review_31ef5f181697ccc8",
@@ -884,7 +884,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:06.039852"
+    "created_at": "2026-12-20T16:31:06.052369"
   },
   {
     "id": "MIT Technology Review_19a31e348bac7d5f",
@@ -901,7 +901,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-20T11:23:06.040031"
+    "created_at": "2026-12-20T16:31:06.052482"
   },
   {
     "id": "MIT Technology Review_710a0bb7c697aeef",
@@ -918,7 +918,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:06.040122"
+    "created_at": "2026-12-20T16:31:06.052539"
   },
   {
     "id": "MIT Technology Review_944487354ad9dc15",
@@ -935,7 +935,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:06.040209"
+    "created_at": "2026-12-20T16:31:06.052599"
   },
   {
     "id": "Hugging Face Blog_12c95fc48b64e7f9",
@@ -952,24 +952,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:11.028344"
-  },
-  {
-    "id": "Lobsters AI_4f4b58aa52b6a858",
-    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
-    "summary": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c Comments",
-    "content": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c Comments",
-    "url": "https://www.namtao.com/it-s-not-wasted-data",
-    "source": "Lobsters AI",
-    "author": "namtao.com via florianhartung",
-    "published_date": "Tue, 15 Dec 2026 16:02:29 -0600",
-    "importance_score": 4.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:25.543802"
+    "created_at": "2026-12-20T16:31:11.092293"
   },
   {
     "id": "Lobsters AI_4903e7e3b4bc2eee",
@@ -984,6 +967,6 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T11:23:25.543712"
+    "created_at": "2026-12-20T16:31:20.196649"
   }
 ]
