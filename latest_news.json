@@ -1,5 +1,23 @@
 [
   {
+    "id": "The Verge AI_f728f54ed5825b0a",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its...",
+    "content": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "source": "The Verge AI",
+    "author": "Richard Lawler",
+    "published_date": "2026-12-20T21:03:04-05:00",
+    "importance_score": 8.600000000000001,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-21T03:07:11.272110"
+  },
+  {
     "id": "OpenAI News_1867531c4f17a9a8",
     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
     "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
@@ -15,7 +33,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:55.610862"
+    "created_at": "2026-12-21T03:07:17.653493"
   },
   {
     "id": "Wired AI_b6874671a9adc50d",
@@ -33,27 +51,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:50.252229"
-  },
-  {
-    "id": "The Verge AI_258ac96775cf8d5b",
-    "title": "ChatGPT’s Skydive voice control is now on Windows",
-    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature...",
-    "content": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "source": "The Verge AI",
-    "author": "Jay Peters",
-    "published_date": "2026-12-18T18:04:08-05:00",
-    "importance_score": 7.5,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "ChatGPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252502"
+    "created_at": "2026-12-21T03:07:12.277026"
   },
   {
     "id": "TechCrunch AI_8682114d55931264",
@@ -71,7 +69,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255545"
+    "created_at": "2026-12-21T03:07:10.272327"
   },
   {
     "id": "The Verge AI_38a5534aaa30daa0",
@@ -89,7 +87,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-20T20:54:49.252285"
+    "created_at": "2026-12-21T03:07:11.272175"
   },
   {
     "id": "TechCrunch AI_d86df7b5a3b361a8",
@@ -107,7 +105,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255690"
+    "created_at": "2026-12-21T03:07:10.272506"
   },
   {
     "id": "OpenAI News_3f0e683ce52bc592",
@@ -127,7 +125,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:55.610741"
+    "created_at": "2026-12-21T03:07:17.653340"
   },
   {
     "id": "OpenAI News_0086b70158246cfb",
@@ -147,7 +145,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:55.610784"
+    "created_at": "2026-12-21T03:07:17.653386"
   },
   {
     "id": "OpenAI News_c1fcbe59fcad5125",
@@ -167,7 +165,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:55.610997"
+    "created_at": "2026-12-21T03:07:17.653610"
   },
   {
     "id": "OpenAI News_3fe6e3a8fec4b965",
@@ -187,34 +185,17 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:55.611046"
+    "created_at": "2026-12-21T03:07:17.653660"
   },
   {
-    "id": "TechCrunch AI_dbdc3adf81120ddc",
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "content": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "source": "TechCrunch AI",
-    "author": "Sarah Perez",
-    "published_date": "Fri, 18 Dec 2026 22:19:44 +0000",
-    "importance_score": 7.0,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255643"
-  },
-  {
-    "id": "TechCrunch AI_5c9fd0117086352d",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "content": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "source": "TechCrunch AI",
-    "author": "Ivan Mehta",
-    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "id": "The Verge AI_258ac96775cf8d5b",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature...",
+    "content": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "source": "The Verge AI",
+    "author": "Jay Peters",
+    "published_date": "2026-12-18T18:04:08-05:00",
     "importance_score": 7.0,
     "category": "tech",
     "keywords": [
@@ -224,7 +205,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255748"
+    "created_at": "2026-12-21T03:07:11.272392"
   },
   {
     "id": "OpenAI News_ca44e2b10145081b",
@@ -243,7 +224,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-20T20:54:55.610824"
+    "created_at": "2026-12-21T03:07:17.653448"
   },
   {
     "id": "OpenAI News_77d4c83131f86e48",
@@ -262,26 +243,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:55.610920"
-  },
-  {
-    "id": "The Verge AI_2b40064370f4744c",
-    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private.",
-    "content": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "source": "The Verge AI",
-    "author": "Robert Hart",
-    "published_date": "2026-12-17T13:53:08-05:00",
-    "importance_score": 6.8,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252770"
+    "created_at": "2026-12-21T03:07:17.653530"
   },
   {
     "id": "Wired AI_0f196d9c84fca306",
@@ -300,7 +262,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:50.252620"
+    "created_at": "2026-12-21T03:07:12.277433"
   },
   {
     "id": "OpenAI News_f2c7e06491034070",
@@ -318,7 +280,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:55.610685"
+    "created_at": "2026-12-21T03:07:17.653281"
   },
   {
     "id": "OpenAI News_ccd18828af0229b2",
@@ -336,7 +298,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:55.610961"
+    "created_at": "2026-12-21T03:07:17.653572"
   },
   {
     "id": "OpenAI News_36270040b5eeab0b",
@@ -354,7 +316,7 @@
       "AI"
     ],
     "sentiment": "positive",
-    "created_at": "2026-12-20T20:54:55.611086"
+    "created_at": "2026-12-21T03:07:17.653699"
   },
   {
     "id": "The Verge AI_ad66a67d1a345dd5",
@@ -373,41 +335,58 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252608"
+    "created_at": "2026-12-21T03:07:11.272517"
   },
   {
-    "id": "TechCrunch AI_b7f9602c0e4fa426",
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "content": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "id": "TechCrunch AI_dbdc3adf81120ddc",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "content": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
     "source": "TechCrunch AI",
-    "author": "Anthony Ha",
-    "published_date": "Sun, 20 Dec 2026 17:26:34 +0000",
+    "author": "Sarah Perez",
+    "published_date": "Fri, 18 Dec 2026 22:19:44 +0000",
+    "importance_score": 6.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-21T03:07:10.272456"
+  },
+  {
+    "id": "TechCrunch AI_5643a4556b4efcb8",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "content": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "source": "TechCrunch AI",
+    "author": "Jagmeet Singh",
+    "published_date": "Mon, 21 Dec 2026 01:00:00 +0000",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255353"
+    "created_at": "2026-12-21T03:07:10.272027"
   },
   {
-    "id": "TechCrunch AI_1c05f30f69303693",
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-    "content": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "id": "TechCrunch AI_2865ad11947430c5",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "content": "\"If it replaces human creativity, then there's a problem.\"",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
     "source": "TechCrunch AI",
-    "author": "Julie Bort",
-    "published_date": "Sun, 20 Dec 2026 16:10:00 +0000",
-    "importance_score": 6.2,
+    "author": "Anthony Ha",
+    "published_date": "Sun, 20 Dec 2026 21:48:42 +0000",
+    "importance_score": 6.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
-    "sentiment": "positive",
-    "created_at": "2026-12-20T20:54:48.255428"
+    "sentiment": "negative",
+    "created_at": "2026-12-21T03:07:10.272090"
   },
   {
     "id": "Google AI Blog_91a4d19ab6459f87",
@@ -424,24 +403,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:52.464973"
+    "created_at": "2026-12-21T03:07:14.405385"
   },
   {
-    "id": "TechCrunch AI_56dad2dbf7238b22",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-    "content": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "id": "TechCrunch AI_b7f9602c0e4fa426",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "content": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "source": "TechCrunch AI",
-    "author": "Connie Loizos",
-    "published_date": "Fri, 18 Dec 2026 01:32:25 +0000",
+    "author": "Anthony Ha",
+    "published_date": "Sun, 20 Dec 2026 17:26:34 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255799"
+    "created_at": "2026-12-21T03:07:10.272158"
   },
   {
     "id": "Wired AI_6248d67b1e6be2bd",
@@ -459,7 +438,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:50.252340"
+    "created_at": "2026-12-21T03:07:12.277138"
   },
   {
     "id": "Google AI Blog_82fbf12594c0a7a0",
@@ -477,7 +456,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:52.465027"
+    "created_at": "2026-12-21T03:07:14.405452"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -494,7 +473,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:58.327677"
+    "created_at": "2026-12-21T03:07:20.360297"
+  },
+  {
+    "id": "TechCrunch AI_1c05f30f69303693",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "content": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "source": "TechCrunch AI",
+    "author": "Julie Bort",
+    "published_date": "Sun, 20 Dec 2026 16:10:00 +0000",
+    "importance_score": 5.7,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "positive",
+    "created_at": "2026-12-21T03:07:10.272221"
   },
   {
     "id": "The Verge AI_1c32a1be8352cf66",
@@ -511,7 +507,7 @@
       "NVIDIA"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252723"
+    "created_at": "2026-12-21T03:07:11.272634"
   },
   {
     "id": "Wired AI_f6238f54f3fa5d80",
@@ -528,7 +524,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-20T20:54:50.252394"
+    "created_at": "2026-12-21T03:07:12.277191"
   },
   {
     "id": "Google AI Blog_bc5fc3da2f869742",
@@ -545,7 +541,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:52.465068"
+    "created_at": "2026-12-21T03:07:14.405491"
   },
   {
     "id": "Google AI Blog_27b843363d5fe229",
@@ -562,7 +558,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:52.465109"
+    "created_at": "2026-12-21T03:07:14.405530"
   },
   {
     "id": "The Verge AI_98ac02a12d2c3c0d",
@@ -579,7 +575,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252667"
+    "created_at": "2026-12-21T03:07:11.272576"
   },
   {
     "id": "Wired AI_1abd2618b50d8e13",
@@ -596,7 +592,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:50.252575"
+    "created_at": "2026-12-21T03:07:12.277375"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -613,24 +609,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:52.464900"
-  },
-  {
-    "id": "TechCrunch AI_29564859179825ca",
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "content": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "source": "TechCrunch AI",
-    "author": "Julie Bort",
-    "published_date": "Fri, 18 Dec 2026 23:43:27 +0000",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255597"
+    "created_at": "2026-12-21T03:07:14.405315"
   },
   {
     "id": "The Verge AI_7b307f819c620185",
@@ -647,7 +626,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252341"
+    "created_at": "2026-12-21T03:07:11.272226"
   },
   {
     "id": "The Verge AI_3d07e29eaf24e0ad",
@@ -664,24 +643,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252401"
-  },
-  {
-    "id": "The Verge AI_80506eeca1061213",
-    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\"...",
-    "content": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\"...",
-    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "source": "The Verge AI",
-    "author": "Jay Peters",
-    "published_date": "2026-12-18T17:37:33-05:00",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252551"
+    "created_at": "2026-12-21T03:07:11.272285"
   },
   {
     "id": "Wired AI_2ef1a0b05dfe6aa6",
@@ -698,7 +660,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:50.252294"
+    "created_at": "2026-12-21T03:07:12.277092"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -715,7 +677,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:51.263821"
+    "created_at": "2026-12-21T03:07:13.296045"
   },
   {
     "id": "TechCrunch AI_3504c0d3188cc715",
@@ -732,7 +694,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255496"
+    "created_at": "2026-12-21T03:07:10.272281"
   },
   {
     "id": "The Verge AI_2036ecbb752e4e0e",
@@ -747,7 +709,7 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:49.252445"
+    "created_at": "2026-12-21T03:07:11.272331"
   },
   {
     "id": "MIT Technology Review_ce4ca4b1519a8005",
@@ -765,24 +727,41 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:53.289260"
+    "created_at": "2026-12-21T03:07:15.306935"
   },
   {
-    "id": "TechCrunch AI_93bb0332aa06c14b",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "content": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "id": "TechCrunch AI_29564859179825ca",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "content": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "source": "TechCrunch AI",
-    "author": "Jagmeet Singh",
-    "published_date": "Fri, 18 Dec 2026 01:02:00 +0000",
+    "author": "Julie Bort",
+    "published_date": "Fri, 18 Dec 2026 23:43:27 +0000",
     "importance_score": 4.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:48.255844"
+    "created_at": "2026-12-21T03:07:10.272379"
+  },
+  {
+    "id": "The Verge AI_80506eeca1061213",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\"...",
+    "content": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\"...",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "source": "The Verge AI",
+    "author": "Jay Peters",
+    "published_date": "2026-12-18T17:37:33-05:00",
+    "importance_score": 4.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-21T03:07:11.272455"
   },
   {
     "id": "Wired AI_615b5f3d2a91f2f7",
@@ -799,7 +778,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:50.252444"
+    "created_at": "2026-12-21T03:07:12.277243"
   },
   {
     "id": "Wired AI_061b297666b25524",
@@ -816,7 +795,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:50.252484"
+    "created_at": "2026-12-21T03:07:12.277284"
   },
   {
     "id": "Wired AI_2863786c254c34cd",
@@ -833,7 +812,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:50.252531"
+    "created_at": "2026-12-21T03:07:12.277330"
   },
   {
     "id": "MIT Technology Review_c9fb555cfcc34d54",
@@ -850,7 +829,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:53.289063"
+    "created_at": "2026-12-21T03:07:15.306734"
   },
   {
     "id": "MIT Technology Review_fb2b07e1671e1369",
@@ -867,7 +846,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:53.289130"
+    "created_at": "2026-12-21T03:07:15.306803"
   },
   {
     "id": "MIT Technology Review_31ef5f181697ccc8",
@@ -884,7 +863,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:53.289202"
+    "created_at": "2026-12-21T03:07:15.306875"
   },
   {
     "id": "MIT Technology Review_19a31e348bac7d5f",
@@ -901,7 +880,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-20T20:54:53.289316"
+    "created_at": "2026-12-21T03:07:15.306990"
   },
   {
     "id": "MIT Technology Review_710a0bb7c697aeef",
@@ -918,7 +897,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:53.289374"
+    "created_at": "2026-12-21T03:07:15.307048"
   },
   {
     "id": "MIT Technology Review_944487354ad9dc15",
@@ -935,7 +914,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:53.289430"
+    "created_at": "2026-12-21T03:07:15.307104"
   },
   {
     "id": "Hugging Face Blog_12c95fc48b64e7f9",
@@ -952,7 +931,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:54:58.327735"
+    "created_at": "2026-12-21T03:07:20.360357"
   },
   {
     "id": "Lobsters AI_4f4b58aa52b6a858",
@@ -969,7 +948,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:55:07.463873"
+    "created_at": "2026-12-21T03:07:29.493191"
   },
   {
     "id": "Lobsters AI_4903e7e3b4bc2eee",
@@ -984,6 +963,6 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-20T20:55:07.463813"
+    "created_at": "2026-12-21T03:07:29.493131"
   }
 ]
