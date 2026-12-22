@@ -8,14 +8,14 @@
     "source": "TechCrunch AI",
     "author": "Rebecca Bellan",
     "published_date": "Mon, 21 Dec 2026 18:13:37 +0000",
-    "importance_score": 9.3,
+    "importance_score": 8.8,
     "category": "tech",
     "keywords": [
       "DeepMind",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934413"
+    "created_at": "2026-12-22T04:51:23.015469"
   },
   {
     "id": "TechCrunch AI_28fe8e1669aeeea4",
@@ -26,7 +26,7 @@
     "source": "TechCrunch AI",
     "author": "Tim Fernholz",
     "published_date": "Mon, 21 Dec 2026 18:05:35 +0000",
-    "importance_score": 9.299999999999999,
+    "importance_score": 8.799999999999999,
     "category": "tech",
     "keywords": [
       "GPT",
@@ -34,7 +34,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934461"
+    "created_at": "2026-12-22T04:51:23.015506"
   },
   {
     "id": "TechCrunch AI_d8dcfddaf24f15dd",
@@ -45,69 +45,14 @@
     "source": "TechCrunch AI",
     "author": "Russell Brandom",
     "published_date": "Mon, 21 Dec 2026 19:30:00 +0000",
-    "importance_score": 8.899999999999999,
+    "importance_score": 8.4,
     "category": "tech",
     "keywords": [
       "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934330"
-  },
-  {
-    "id": "TechCrunch AI_8b326fc1b2aef4b0",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Mon, 21 Dec 2026 21:35:40 +0000",
-    "importance_score": 8.100000000000001,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934213"
-  },
-  {
-    "id": "The Verge AI_5532ee34be811845",
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
-    "content": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "source": "The Verge AI",
-    "author": "Hayden Field",
-    "published_date": "2026-12-21T14:00:00-05:00",
-    "importance_score": 8.100000000000001,
-    "category": "tech",
-    "keywords": [
-      "Anthropic",
-      "Claude",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:24.984142"
-  },
-  {
-    "id": "The Verge AI_f728f54ed5825b0a",
-    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its...",
-    "content": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "source": "The Verge AI",
-    "author": "Richard Lawler",
-    "published_date": "2026-12-20T21:03:04-05:00",
-    "importance_score": 8.100000000000001,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:24.984402"
+    "created_at": "2026-12-22T04:51:23.015398"
   },
   {
     "id": "TechCrunch AI_52f0971f4246aef0",
@@ -124,25 +69,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934579"
-  },
-  {
-    "id": "MIT Technology Review_0fcd2028dd739acb",
-    "title": "Why biologists sense an AI reckoning ahead",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "source": "MIT Technology Review",
-    "author": "James O'Donnell",
-    "published_date": "Mon, 21 Dec 2026 19:26:41 +0000",
-    "importance_score": 7.9,
-    "category": "tech",
-    "keywords": [
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.985269"
+    "created_at": "2026-12-22T04:51:23.015615"
   },
   {
     "id": "OpenAI News_5af2a6d059d6d19f",
@@ -161,26 +88,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:31.346769"
-  },
-  {
-    "id": "OpenAI News_303dc556e7c4c401",
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-    "content": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 GMT",
-    "importance_score": 7.8999999999999995,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:31.346834"
+    "created_at": "2026-12-22T04:51:30.338861"
   },
   {
     "id": "OpenAI News_1bf91728f257b941",
@@ -198,7 +106,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:31.346650"
+    "created_at": "2026-12-22T04:51:30.338766"
   },
   {
     "id": "OpenAI News_1867531c4f17a9a8",
@@ -216,7 +124,62 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:31.347069"
+    "created_at": "2026-12-22T04:51:30.339129"
+  },
+  {
+    "id": "TechCrunch AI_8b326fc1b2aef4b0",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source": "TechCrunch AI",
+    "author": "Tim Fernholz",
+    "published_date": "Mon, 21 Dec 2026 21:35:40 +0000",
+    "importance_score": 7.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T04:51:23.015295"
+  },
+  {
+    "id": "The Verge AI_5532ee34be811845",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
+    "content": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "source": "The Verge AI",
+    "author": "Hayden Field",
+    "published_date": "2026-12-21T14:00:00-05:00",
+    "importance_score": 7.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T04:51:24.066265"
+  },
+  {
+    "id": "The Verge AI_f728f54ed5825b0a",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its...",
+    "content": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "source": "The Verge AI",
+    "author": "Richard Lawler",
+    "published_date": "2026-12-20T21:03:04-05:00",
+    "importance_score": 7.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T04:51:24.066475"
   },
   {
     "id": "Wired AI_f621d51e4e51344b",
@@ -234,7 +197,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:25.927844"
+    "created_at": "2026-12-22T04:51:25.061225"
   },
   {
     "id": "TechCrunch AI_5dc4a4461344203e",
@@ -252,25 +215,44 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934649"
+    "created_at": "2026-12-22T04:51:23.015680"
   },
   {
-    "id": "Wired AI_4b1b47fd7d26266f",
-    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "source": "Wired AI",
-    "author": "Paresh Dave",
-    "published_date": "Mon, 21 Dec 2026 21:52:38 +0000",
+    "id": "MIT Technology Review_0fcd2028dd739acb",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "source": "MIT Technology Review",
+    "author": "James O'Donnell",
+    "published_date": "Mon, 21 Dec 2026 19:26:41 +0000",
     "importance_score": 7.4,
     "category": "tech",
     "keywords": [
-      "NVIDIA",
+      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:25.927770"
+    "created_at": "2026-12-22T04:51:28.076579"
+  },
+  {
+    "id": "OpenAI News_303dc556e7c4c401",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "content": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "importance_score": 7.3999999999999995,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T04:51:30.338954"
   },
   {
     "id": "The Verge AI_679483d8d3334d8f",
@@ -287,7 +269,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:24.984261"
+    "created_at": "2026-12-22T04:51:24.066363"
   },
   {
     "id": "The Verge AI_8a15a5b3a86a5837",
@@ -304,7 +286,7 @@
       "NVIDIA"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:24.984067"
+    "created_at": "2026-12-22T04:51:24.066202"
   },
   {
     "id": "The Verge AI_5fb2b59ae54c41af",
@@ -321,7 +303,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:24.984314"
+    "created_at": "2026-12-22T04:51:24.066407"
   },
   {
     "id": "Wired AI_b6874671a9adc50d",
@@ -339,7 +321,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:25.928018"
+    "created_at": "2026-12-22T04:51:25.061373"
   },
   {
     "id": "OpenAI News_3f0e683ce52bc592",
@@ -359,7 +341,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:31.346925"
+    "created_at": "2026-12-22T04:51:30.339028"
   },
   {
     "id": "OpenAI News_0086b70158246cfb",
@@ -379,41 +361,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:31.346967"
-  },
-  {
-    "id": "TechCrunch AI_be71b326106c8888",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "source": "TechCrunch AI",
-    "author": "Julie Bort",
-    "published_date": "Mon, 21 Dec 2026 21:55:48 +0000",
-    "importance_score": 7.0,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934144"
-  },
-  {
-    "id": "TechCrunch AI_afd4a03213de14fa",
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "source": "TechCrunch AI",
-    "author": "Sarah Perez",
-    "published_date": "Mon, 21 Dec 2026 20:14:47 +0000",
-    "importance_score": 7.0,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934280"
+    "created_at": "2026-12-22T04:51:30.339062"
   },
   {
     "id": "The Verge AI_38a5534aaa30daa0",
@@ -431,26 +379,25 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:24.984462"
+    "created_at": "2026-12-22T04:51:24.066521"
   },
   {
-    "id": "OpenAI News_77d4c83131f86e48",
-    "title": "Market beyond your means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "content": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 18 Dec 2026 00:00:00 GMT",
-    "importance_score": 6.8999999999999995,
+    "id": "Wired AI_4b1b47fd7d26266f",
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "source": "Wired AI",
+    "author": "Paresh Dave",
+    "published_date": "Mon, 21 Dec 2026 21:52:38 +0000",
+    "importance_score": 6.9,
     "category": "tech",
     "keywords": [
-      "GPT",
-      "ChatGPT",
+      "NVIDIA",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:31.347025"
+    "created_at": "2026-12-22T04:51:25.061162"
   },
   {
     "id": "TechCrunch AI_3a3237c3c1fe2a89",
@@ -467,7 +414,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934509"
+    "created_at": "2026-12-22T04:51:23.015544"
   },
   {
     "id": "Wired AI_b19febab8ac5c28d",
@@ -485,7 +432,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:25.927963"
+    "created_at": "2026-12-22T04:51:25.061325"
   },
   {
     "id": "OpenAI News_f2c7e06491034070",
@@ -503,7 +450,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:31.346882"
+    "created_at": "2026-12-22T04:51:30.338992"
   },
   {
     "id": "OpenAI News_ccd18828af0229b2",
@@ -521,7 +468,41 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:31.347114"
+    "created_at": "2026-12-22T04:51:30.339096"
+  },
+  {
+    "id": "TechCrunch AI_be71b326106c8888",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch AI",
+    "author": "Julie Bort",
+    "published_date": "Mon, 21 Dec 2026 21:55:48 +0000",
+    "importance_score": 6.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T04:51:23.015233"
+  },
+  {
+    "id": "TechCrunch AI_afd4a03213de14fa",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Mon, 21 Dec 2026 20:14:47 +0000",
+    "importance_score": 6.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T04:51:23.015354"
   },
   {
     "id": "arXiv AI_4e0af4b6d45fcc03",
@@ -538,7 +519,7 @@
       "NVIDIA"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.140079"
+    "created_at": "2026-12-22T04:51:36.229365"
   },
   {
     "id": "TechCrunch AI_f3468d6ca96b7598",
@@ -555,7 +536,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:23.934702"
+    "created_at": "2026-12-22T04:51:23.015726"
   },
   {
     "id": "Google AI Blog_91a4d19ab6459f87",
@@ -572,7 +553,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.071270"
+    "created_at": "2026-12-22T04:51:27.094749"
   },
   {
     "id": "arXiv AI_ba648e3106780269",
@@ -587,7 +568,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.140594"
+    "created_at": "2026-12-22T04:51:36.229763"
   },
   {
     "id": "OpenAI News_dc9123d41e26a0cc",
@@ -604,7 +585,41 @@
       "GPT"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:31.346719"
+    "created_at": "2026-12-22T04:51:30.338822"
+  },
+  {
+    "id": "OpenAI News_cc045cb74b81c506",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "content": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "importance_score": 6.0,
+    "category": "tech",
+    "keywords": [
+      "GPT"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T04:51:30.338899"
+  },
+  {
+    "id": "Lobsters AI_3d3c808ff89230fb",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "summary": "Comments",
+    "content": "Comments",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "source": "Lobsters AI",
+    "author": "anthropic.com via arcade",
+    "published_date": "Mon, 21 Dec 2026 21:54:11 -0600",
+    "importance_score": 6.0,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T04:51:42.256293"
   },
   {
     "id": "The Verge AI_b9f5e4ea8444fb9d",
@@ -621,7 +636,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:24.984202"
+    "created_at": "2026-12-22T04:51:24.066315"
   },
   {
     "id": "Wired AI_70bca97fbe92666c",
@@ -638,7 +653,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:25.927897"
+    "created_at": "2026-12-22T04:51:25.061269"
   },
   {
     "id": "Wired AI_6248d67b1e6be2bd",
@@ -656,7 +671,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:25.928122"
+    "created_at": "2026-12-22T04:51:25.061460"
   },
   {
     "id": "Google AI Blog_82fbf12594c0a7a0",
@@ -674,7 +689,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.071331"
+    "created_at": "2026-12-22T04:51:27.094802"
   },
   {
     "id": "MIT Technology Review_4cadf122e055672f",
@@ -691,7 +706,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:28.985355"
+    "created_at": "2026-12-22T04:51:28.076682"
   },
   {
     "id": "MIT Technology Review_0cc876cc45ce02d2",
@@ -708,7 +723,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.985441"
+    "created_at": "2026-12-22T04:51:28.076751"
   },
   {
     "id": "arXiv ML_ad787184d04c565f",
@@ -726,7 +741,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:38.048262"
+    "created_at": "2026-12-22T04:51:37.077933"
   },
   {
     "id": "arXiv ML_5aa320646e2e204a",
@@ -745,7 +760,7 @@
       "LLM"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:38.048165"
+    "created_at": "2026-12-22T04:51:37.077851"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -762,7 +777,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:33.981214"
+    "created_at": "2026-12-22T04:51:33.074420"
   },
   {
     "id": "Wired AI_f6238f54f3fa5d80",
@@ -779,7 +794,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:25.928178"
+    "created_at": "2026-12-22T04:51:25.061509"
   },
   {
     "id": "Google AI Blog_bc5fc3da2f869742",
@@ -796,7 +811,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.071386"
+    "created_at": "2026-12-22T04:51:27.094837"
   },
   {
     "id": "arXiv ML_a3cbaf9c26e32e23",
@@ -813,7 +828,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:38.048746"
+    "created_at": "2026-12-22T04:51:37.078309"
   },
   {
     "id": "arXiv ML_c3191cfce5f2b083",
@@ -830,7 +845,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:38.048812"
+    "created_at": "2026-12-22T04:51:37.078362"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -847,7 +862,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.071189"
+    "created_at": "2026-12-22T04:51:27.094682"
   },
   {
     "id": "arXiv AI_bbfcf5c74770cff4",
@@ -864,7 +879,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.140190"
+    "created_at": "2026-12-22T04:51:36.229450"
   },
   {
     "id": "arXiv AI_1bf12d96c91f2e32",
@@ -881,7 +896,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.140292"
+    "created_at": "2026-12-22T04:51:36.229529"
   },
   {
     "id": "arXiv AI_7c3dfde95d52204a",
@@ -898,7 +913,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.140488"
+    "created_at": "2026-12-22T04:51:36.229680"
   },
   {
     "id": "arXiv AI_27467b5117e77a27",
@@ -913,7 +928,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.140677"
+    "created_at": "2026-12-22T04:51:36.229827"
   },
   {
     "id": "arXiv AI_6b97030226f45124",
@@ -928,7 +943,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.140761"
+    "created_at": "2026-12-22T04:51:36.229893"
   },
   {
     "id": "arXiv ML_8eff98fe0bde5066",
@@ -945,7 +960,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:38.048487"
+    "created_at": "2026-12-22T04:51:37.078097"
   },
   {
     "id": "arXiv ML_4c00b7377ce2aadd",
@@ -962,7 +977,7 @@
       "deep learning"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:38.048570"
+    "created_at": "2026-12-22T04:51:37.078163"
   },
   {
     "id": "arXiv ML_07e1b209f89ea359",
@@ -979,7 +994,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:38.048661"
+    "created_at": "2026-12-22T04:51:37.078238"
   },
   {
     "id": "arXiv ML_bca61de1309b47ea",
@@ -996,7 +1011,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:38.048895"
+    "created_at": "2026-12-22T04:51:37.078431"
   },
   {
     "id": "arXiv ML_e62e4bb2910bd9da",
@@ -1013,7 +1028,7 @@
       "LLM"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:38.048973"
+    "created_at": "2026-12-22T04:51:37.078493"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -1030,7 +1045,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:26.947618"
+    "created_at": "2026-12-22T04:51:26.050691"
   },
   {
     "id": "arXiv AI_2c2d494afc48ce7f",
@@ -1045,7 +1060,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.139964"
+    "created_at": "2026-12-22T04:51:36.229273"
   },
   {
     "id": "arXiv AI_c465843903cdbfa9",
@@ -1060,7 +1075,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:37.140394"
+    "created_at": "2026-12-22T04:51:36.229610"
   },
   {
     "id": "arXiv ML_b9280a5124c7a290",
@@ -1075,7 +1090,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:38.048359"
+    "created_at": "2026-12-22T04:51:37.078013"
   },
   {
     "id": "MIT Technology Review_ce4ca4b1519a8005",
@@ -1093,7 +1108,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.985710"
+    "created_at": "2026-12-22T04:51:28.076999"
   },
   {
     "id": "The Verge AI_7b307f819c620185",
@@ -1110,7 +1125,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:24.984511"
+    "created_at": "2026-12-22T04:51:24.066562"
   },
   {
     "id": "The Verge AI_3d07e29eaf24e0ad",
@@ -1127,7 +1142,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:24.984574"
+    "created_at": "2026-12-22T04:51:24.066645"
   },
   {
     "id": "Wired AI_2ef1a0b05dfe6aa6",
@@ -1144,7 +1159,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:25.928077"
+    "created_at": "2026-12-22T04:51:25.061424"
   },
   {
     "id": "MIT Technology Review_c9fb555cfcc34d54",
@@ -1161,7 +1176,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.985510"
+    "created_at": "2026-12-22T04:51:28.076813"
   },
   {
     "id": "MIT Technology Review_fb2b07e1671e1369",
@@ -1178,7 +1193,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.985572"
+    "created_at": "2026-12-22T04:51:28.076868"
   },
   {
     "id": "MIT Technology Review_31ef5f181697ccc8",
@@ -1195,7 +1210,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:28.985647"
+    "created_at": "2026-12-22T04:51:28.076939"
   },
   {
     "id": "MIT Technology Review_19a31e348bac7d5f",
@@ -1212,7 +1227,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-21T23:54:28.985768"
+    "created_at": "2026-12-22T04:51:28.077052"
   },
   {
     "id": "The Verge AI_2036ecbb752e4e0e",
@@ -1227,7 +1242,7 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:24.984623"
+    "created_at": "2026-12-22T04:51:24.066686"
   },
   {
     "id": "Lobsters AI_4f4b58aa52b6a858",
@@ -1244,7 +1259,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:43.611574"
+    "created_at": "2026-12-22T04:51:42.256436"
   },
   {
     "id": "Lobsters AI_4903e7e3b4bc2eee",
@@ -1259,6 +1274,6 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-21T23:54:43.611504"
+    "created_at": "2026-12-22T04:51:42.256384"
   }
 ]
