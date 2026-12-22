@@ -15,7 +15,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015469"
+    "created_at": "2026-12-22T13:10:40.123380"
   },
   {
     "id": "TechCrunch AI_28fe8e1669aeeea4",
@@ -34,7 +34,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015506"
+    "created_at": "2026-12-22T13:10:40.123445"
   },
   {
     "id": "TechCrunch AI_d8dcfddaf24f15dd",
@@ -52,7 +52,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015398"
+    "created_at": "2026-12-22T13:10:40.123288"
   },
   {
     "id": "TechCrunch AI_52f0971f4246aef0",
@@ -69,26 +69,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015615"
-  },
-  {
-    "id": "OpenAI News_5af2a6d059d6d19f",
-    "title": "The next generation of game development",
-    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "content": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "url": "https://openai.com/index/next-generation-game-development",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Mon, 21 Dec 2026 05:44:00 GMT",
-    "importance_score": 7.8999999999999995,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:30.338861"
+    "created_at": "2026-12-22T13:10:40.123601"
   },
   {
     "id": "OpenAI News_1bf91728f257b941",
@@ -106,7 +87,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:30.338766"
+    "created_at": "2026-12-22T13:10:47.630348"
   },
   {
     "id": "OpenAI News_1867531c4f17a9a8",
@@ -124,7 +105,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:30.339129"
+    "created_at": "2026-12-22T13:10:47.630971"
   },
   {
     "id": "TechCrunch AI_8b326fc1b2aef4b0",
@@ -142,7 +123,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015295"
+    "created_at": "2026-12-22T13:10:40.123129"
   },
   {
     "id": "The Verge AI_5532ee34be811845",
@@ -161,7 +142,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:24.066265"
+    "created_at": "2026-12-22T13:10:41.102501"
   },
   {
     "id": "The Verge AI_f728f54ed5825b0a",
@@ -179,25 +160,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:24.066475"
-  },
-  {
-    "id": "Wired AI_f621d51e4e51344b",
-    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-    "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-    "content": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-    "source": "Wired AI",
-    "author": "John Semley",
-    "published_date": "Mon, 21 Dec 2026 12:00:00 +0000",
-    "importance_score": 7.6000000000000005,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:25.061225"
+    "created_at": "2026-12-22T13:10:41.102808"
   },
   {
     "id": "TechCrunch AI_5dc4a4461344203e",
@@ -215,7 +178,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015680"
+    "created_at": "2026-12-22T13:10:40.123694"
   },
   {
     "id": "MIT Technology Review_0fcd2028dd739acb",
@@ -233,7 +196,26 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:28.076579"
+    "created_at": "2026-12-22T13:10:45.206926"
+  },
+  {
+    "id": "OpenAI News_5af2a6d059d6d19f",
+    "title": "The next generation of game development",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "content": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 21 Dec 2026 05:44:00 GMT",
+    "importance_score": 7.3999999999999995,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:47.630497"
   },
   {
     "id": "OpenAI News_303dc556e7c4c401",
@@ -252,7 +234,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:30.338954"
+    "created_at": "2026-12-22T13:10:47.630646"
   },
   {
     "id": "The Verge AI_679483d8d3334d8f",
@@ -269,51 +251,17 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:24.066363"
+    "created_at": "2026-12-22T13:10:41.102647"
   },
   {
-    "id": "The Verge AI_8a15a5b3a86a5837",
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-    "content": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "source": "The Verge AI",
-    "author": "Lauren Feiner",
-    "published_date": "2026-12-21T18:05:26-05:00",
-    "importance_score": 7.2,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:24.066202"
-  },
-  {
-    "id": "The Verge AI_5fb2b59ae54c41af",
-    "title": "When we look at AI all we see is ourselves",
-    "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang...",
-    "content": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-    "source": "The Verge AI",
-    "author": "Elizabeth Lopatto",
-    "published_date": "2026-12-21T07:00:00-05:00",
-    "importance_score": 7.1000000000000005,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:24.066407"
-  },
-  {
-    "id": "Wired AI_b6874671a9adc50d",
-    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-    "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-    "content": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "id": "Wired AI_f621d51e4e51344b",
+    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+    "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+    "content": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
     "source": "Wired AI",
-    "author": "Reece Rogers",
-    "published_date": "Sun, 20 Dec 2026 10:30:00 +0000",
+    "author": "John Semley",
+    "published_date": "Mon, 21 Dec 2026 12:00:00 +0000",
     "importance_score": 7.1000000000000005,
     "category": "tech",
     "keywords": [
@@ -321,7 +269,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:25.061373"
+    "created_at": "2026-12-22T13:10:42.043110"
   },
   {
     "id": "OpenAI News_3f0e683ce52bc592",
@@ -341,7 +289,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:30.339028"
+    "created_at": "2026-12-22T13:10:47.630774"
   },
   {
     "id": "OpenAI News_0086b70158246cfb",
@@ -361,25 +309,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:30.339062"
-  },
-  {
-    "id": "The Verge AI_38a5534aaa30daa0",
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left...",
-    "content": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "source": "The Verge AI",
-    "author": "Robert Hart",
-    "published_date": "2026-12-20T06:59:15-05:00",
-    "importance_score": 6.9,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:24.066521"
+    "created_at": "2026-12-22T13:10:47.630834"
   },
   {
     "id": "Wired AI_4b1b47fd7d26266f",
@@ -397,7 +327,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:25.061162"
+    "created_at": "2026-12-22T13:10:42.043027"
   },
   {
     "id": "TechCrunch AI_3a3237c3c1fe2a89",
@@ -414,25 +344,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015544"
+    "created_at": "2026-12-22T13:10:40.123512"
   },
   {
-    "id": "Wired AI_b19febab8ac5c28d",
-    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-    "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-    "content": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-    "source": "Wired AI",
-    "author": "Will Knight",
-    "published_date": "Mon, 21 Dec 2026 10:45:00 +0000",
+    "id": "The Verge AI_8a15a5b3a86a5837",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+    "content": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "source": "The Verge AI",
+    "author": "Lauren Feiner",
+    "published_date": "2026-12-21T18:05:26-05:00",
     "importance_score": 6.7,
     "category": "tech",
     "keywords": [
-      "NVIDIA",
-      "AI"
+      "NVIDIA"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:25.061325"
+    "created_at": "2026-12-22T13:10:41.102418"
   },
   {
     "id": "OpenAI News_f2c7e06491034070",
@@ -450,7 +379,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:30.338992"
+    "created_at": "2026-12-22T13:10:47.630713"
   },
   {
     "id": "OpenAI News_ccd18828af0229b2",
@@ -468,7 +397,60 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:30.339096"
+    "created_at": "2026-12-22T13:10:47.630895"
+  },
+  {
+    "id": "arXiv AI_454e052b50000033",
+    "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+    "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult.",
+    "content": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult.",
+    "url": "https://arxiv.org/abs/2612.31455",
+    "source": "arXiv AI",
+    "author": "Jiaxin Hong, Jian Hu, Kehan Wang, Yanpei Guo, Xinhao Zhong, Qianyu Li, Mengxuan Wu, Chonghua Liao, Hao Tan, Yinsong Liu, Yunfei Wu, Ziheng Qin, Yuhang Jiang, Xuanlei Zhao, Haiyang Guo, Wanbo Zhang, Zichang Tan, Mingjia Shi, Jason Li, Zheng Zhu, Shangchen Zhou, Kaijing Chen, Mingcai Jiang, Xiao Xiao, Weijie Chen, Zihan Xu, Ke Li, Yongxiang Hua, Zhixiang Wei, Xin Li, Xing Sun, Junyuan Hong, Yixiao Chen, Qiang Lin, Huazhe Xu, Atlas Wang, Haoyu Cao, Ruicheng Feng, Kai Wang",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 6.7,
+    "category": "research",
+    "keywords": [
+      "AI",
+      "LLM"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:53.550020"
+  },
+  {
+    "id": "The Verge AI_5fb2b59ae54c41af",
+    "title": "When we look at AI all we see is ourselves",
+    "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang...",
+    "content": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "source": "The Verge AI",
+    "author": "Elizabeth Lopatto",
+    "published_date": "2026-12-21T07:00:00-05:00",
+    "importance_score": 6.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:41.102715"
+  },
+  {
+    "id": "Wired AI_b6874671a9adc50d",
+    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+    "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+    "content": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "source": "Wired AI",
+    "author": "Reece Rogers",
+    "published_date": "Sun, 20 Dec 2026 10:30:00 +0000",
+    "importance_score": 6.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:42.043338"
   },
   {
     "id": "TechCrunch AI_be71b326106c8888",
@@ -485,7 +467,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015233"
+    "created_at": "2026-12-22T13:10:40.123040"
   },
   {
     "id": "TechCrunch AI_afd4a03213de14fa",
@@ -502,24 +484,59 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015354"
+    "created_at": "2026-12-22T13:10:40.123221"
   },
   {
-    "id": "arXiv AI_4e0af4b6d45fcc03",
-    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-    "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes.",
-    "content": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes.",
-    "url": "https://arxiv.org/abs/2612.29645",
-    "source": "arXiv AI",
-    "author": "Xuelin Li, Abhishek Pillai, Samir Kumar Nayak, Yuan Chen, Samyak Shrimali, Sanjana Somayajula, Michael Fu, Kris Murphy, Nicola Sessions",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 6.5,
-    "category": "research",
+    "id": "The Verge AI_38a5534aaa30daa0",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left...",
+    "content": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge AI",
+    "author": "Robert Hart",
+    "published_date": "2026-12-20T06:59:15-05:00",
+    "importance_score": 6.4,
+    "category": "tech",
     "keywords": [
-      "NVIDIA"
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-22T13:10:41.102881"
+  },
+  {
+    "id": "Wired AI_bd969831fc54ea92",
+    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+    "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+    "content": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "source": "Wired AI",
+    "author": "Angela Watercutter",
+    "published_date": "Tue, 22 Dec 2026 11:00:00 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229365"
+    "created_at": "2026-12-22T13:10:42.042922"
+  },
+  {
+    "id": "MIT Technology Review_a94b0b1728e7bd38",
+    "title": "AI in science: 5 existential questions, answered",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+    "content": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Technology Review",
+    "author": "Daniel Grushkin",
+    "published_date": "Tue, 22 Dec 2026 10:00:00 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:45.206805"
   },
   {
     "id": "TechCrunch AI_f3468d6ca96b7598",
@@ -536,7 +553,42 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:23.015726"
+    "created_at": "2026-12-22T13:10:40.123768"
+  },
+  {
+    "id": "arXiv AI_ab87ac1a6ce10985",
+    "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+    "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive...",
+    "content": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive...",
+    "url": "https://arxiv.org/abs/2612.31537",
+    "source": "arXiv AI",
+    "author": "Ruiheng Yu, James H. Bray, Yunqi Liu, Xinyu Qin, Lu Wang",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 6.3,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-22T13:10:53.550280"
+  },
+  {
+    "id": "Wired AI_b19febab8ac5c28d",
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+    "content": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "source": "Wired AI",
+    "author": "Will Knight",
+    "published_date": "Mon, 21 Dec 2026 10:45:00 +0000",
+    "importance_score": 6.2,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:42.043261"
   },
   {
     "id": "Google AI Blog_91a4d19ab6459f87",
@@ -553,39 +605,26 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:27.094749"
+    "created_at": "2026-12-22T13:10:44.259736"
   },
   {
-    "id": "arXiv AI_ba648e3106780269",
-    "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-    "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses.",
-    "content": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses.",
-    "url": "https://arxiv.org/abs/2612.29743",
-    "source": "arXiv AI",
-    "author": "Pascal Nsunba Kanuayi, Jean Frederic Isingizwe Nturambirwe, Clement Nthambazale Nyirenda",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "id": "arXiv ML_209e922a11594131",
+    "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+    "summary": "arXiv:2612.31380v1 Announce Type: new Abstract: Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks.",
+    "content": "arXiv:2612.31380v1 Announce Type: new Abstract: Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks.",
+    "url": "https://arxiv.org/abs/2612.31380",
+    "source": "arXiv ML",
+    "author": "Masahito Yamazaki",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
     "importance_score": 6.1,
     "category": "research",
-    "keywords": [],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229763"
-  },
-  {
-    "id": "OpenAI News_dc9123d41e26a0cc",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "content": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "url": "https://openai.com/index/gpt-ada-physics",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Mon, 21 Dec 2026 06:00:00 GMT",
-    "importance_score": 6.0,
-    "category": "tech",
     "keywords": [
-      "GPT"
+      "neural network",
+      "AI",
+      "transformer"
     ],
-    "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:30.338822"
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:54.528533"
   },
   {
     "id": "OpenAI News_cc045cb74b81c506",
@@ -602,24 +641,24 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:30.338899"
+    "created_at": "2026-12-22T13:10:47.630563"
   },
   {
-    "id": "Lobsters AI_3d3c808ff89230fb",
-    "title": "Piloting a speed limit on AI self-improvement",
+    "id": "Lobsters AI_638941b728dca32a",
+    "title": "Investigating Pangram's false positives and building my own AI detector",
     "summary": "Comments",
     "content": "Comments",
-    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
     "source": "Lobsters AI",
-    "author": "anthropic.com via arcade",
-    "published_date": "Mon, 21 Dec 2026 21:54:11 -0600",
+    "author": "xda-developers.com via pl",
+    "published_date": "Tue, 22 Dec 2026 04:13:44 -0600",
     "importance_score": 6.0,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:42.256293"
+    "created_at": "2026-12-22T13:10:59.401181"
   },
   {
     "id": "The Verge AI_b9f5e4ea8444fb9d",
@@ -636,24 +675,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:24.066315"
-  },
-  {
-    "id": "Wired AI_70bca97fbe92666c",
-    "title": "Why People Hate Data Centers This Time Around",
-    "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-    "content": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-    "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-    "source": "Wired AI",
-    "author": "Molly Taft",
-    "published_date": "Mon, 21 Dec 2026 11:00:00 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:25.061269"
+    "created_at": "2026-12-22T13:10:41.102576"
   },
   {
     "id": "Wired AI_6248d67b1e6be2bd",
@@ -671,7 +693,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:25.061460"
+    "created_at": "2026-12-22T13:10:42.043479"
   },
   {
     "id": "Google AI Blog_82fbf12594c0a7a0",
@@ -689,78 +711,43 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:27.094802"
+    "created_at": "2026-12-22T13:10:44.259812"
   },
   {
-    "id": "MIT Technology Review_4cadf122e055672f",
-    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that",
-    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that",
-    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-    "source": "MIT Technology Review",
-    "author": "Thomas Macaulay",
-    "published_date": "Mon, 21 Dec 2026 13:10:00 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:28.076682"
-  },
-  {
-    "id": "MIT Technology Review_0cc876cc45ce02d2",
-    "title": "The six worst technologies of 2026",
-    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying...",
-    "content": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying...",
-    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-    "source": "MIT Technology Review",
-    "author": "Antonio Regalado",
-    "published_date": "Mon, 21 Dec 2026 10:00:00 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:28.076751"
-  },
-  {
-    "id": "arXiv ML_ad787184d04c565f",
-    "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
-    "summary": "arXiv:2612.29460v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs.",
-    "content": "arXiv:2612.29460v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs.",
-    "url": "https://arxiv.org/abs/2612.29460",
-    "source": "arXiv ML",
-    "author": "Xinghao Niu",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "id": "arXiv AI_d87efcc990d6e87a",
+    "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+    "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines.",
+    "content": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines.",
+    "url": "https://arxiv.org/abs/2612.31364",
+    "source": "arXiv AI",
+    "author": "Hengwei Luan, Ying Li, Hengtong Bu",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
     "importance_score": 5.9,
     "category": "research",
     "keywords": [
-      "neural network",
-      "LLM"
+      "artificial intelligence",
+      "AI"
     ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:37.077933"
+    "sentiment": "positive",
+    "created_at": "2026-12-22T13:10:53.549757"
   },
   {
-    "id": "arXiv ML_5aa320646e2e204a",
-    "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-    "summary": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible.",
-    "content": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible.",
-    "url": "https://arxiv.org/abs/2612.29452",
-    "source": "arXiv ML",
-    "author": "Mingyu Jin, Haoming Wang, Jie Cai, Woody Gan, Hui Shen, Jie Fu, Xi Ye, Mengnan Du, Jesse Thomason, Julian McAuley",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.8999999999999995,
+    "id": "arXiv AI_22a7af437cd0de69",
+    "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+    "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their...",
+    "content": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their...",
+    "url": "https://arxiv.org/abs/2612.31466",
+    "source": "arXiv AI",
+    "author": "Ikram Aissiou, Tasneem Selim, Murad Hossen, Rosa Y. G. Paccotacya-Yanque, Faran Taimoor Butt, Mubaraq Onipede, Dominika {\\L}ykowska, Asma Derja, Islem Rekik",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.9,
     "category": "research",
     "keywords": [
-      "GPT",
-      "AI",
-      "LLM"
+      "artificial intelligence",
+      "AI"
     ],
-    "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:37.077851"
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:53.550146"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -777,24 +764,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:33.074420"
-  },
-  {
-    "id": "Wired AI_f6238f54f3fa5d80",
-    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-    "content": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-    "source": "Wired AI",
-    "author": "Miles Klee",
-    "published_date": "Fri, 18 Dec 2026 12:00:00 +0000",
-    "importance_score": 5.7,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:25.061509"
+    "created_at": "2026-12-22T13:10:50.152099"
   },
   {
     "id": "Google AI Blog_bc5fc3da2f869742",
@@ -811,41 +781,93 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:27.094837"
+    "created_at": "2026-12-22T13:10:44.259873"
   },
   {
-    "id": "arXiv ML_a3cbaf9c26e32e23",
-    "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
-    "summary": "arXiv:2612.29495v1 Announce Type: new Abstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking...",
-    "content": "arXiv:2612.29495v1 Announce Type: new Abstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking...",
-    "url": "https://arxiv.org/abs/2612.29495",
-    "source": "arXiv ML",
-    "author": "Fali Wang, Jingying Zeng, Zhenwei Dai, Ziwei Dong, Pasan Dissanayake, Yue Xing, Hui Liu, Xianfeng Tang, Qi He, Suhang Wang",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "id": "arXiv AI_095009dc57693ea1",
+    "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+    "summary": "arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources.",
+    "content": "arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources.",
+    "url": "https://arxiv.org/abs/2612.31555",
+    "source": "arXiv AI",
+    "author": "Ruiheng Yu, Martin Katzman, Alexandria Greifenberger, Elssa Toumeh, Sachinthya Lokuge, Tia Sternat, Xinyu Qin, Lu Wang",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "neural network",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:53.550379"
+  },
+  {
+    "id": "arXiv AI_4058ea417124e4ea",
+    "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+    "summary": "arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment,...",
+    "content": "arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment,...",
+    "url": "https://arxiv.org/abs/2612.31608",
+    "source": "arXiv AI",
+    "author": "Hussein Aderinko, Abodunrin Ojetola, Shibbir Ahmed",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
     "importance_score": 5.7,
     "category": "research",
     "keywords": [
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:37.078309"
+    "created_at": "2026-12-22T13:10:53.550612"
   },
   {
-    "id": "arXiv ML_c3191cfce5f2b083",
-    "title": "Post-training World Models for Control",
-    "summary": "arXiv:2612.29520v1 Announce Type: new Abstract: The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space.",
-    "content": "arXiv:2612.29520v1 Announce Type: new Abstract: The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space.",
-    "url": "https://arxiv.org/abs/2612.29520",
-    "source": "arXiv ML",
-    "author": "Francesco Capuano, Tanish Baranwal, James Harvey, Alex Goldie, Uljad Berdica, Lucas Maes, Bidipta Sarkar, Mattie Fellows, Ingmar Posner, Joao F Henriques, Jakob N Foerster",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "id": "arXiv AI_829df6c4dbe729f7",
+    "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+    "summary": "arXiv:2612.31618v1 Announce Type: new Abstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy.",
+    "content": "arXiv:2612.31618v1 Announce Type: new Abstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy.",
+    "url": "https://arxiv.org/abs/2612.31618",
+    "source": "arXiv AI",
+    "author": "ZeMing Gong, Austin T. Wang, Chuanqi Tang, Graham W. Taylor, Angel X. Chang, Joakim Bruslund Haurum, Scott C. Lowe",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
     "importance_score": 5.7,
     "category": "research",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:37.078362"
+    "created_at": "2026-12-22T13:10:53.550714"
+  },
+  {
+    "id": "arXiv ML_41bedfb65f249aa4",
+    "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+    "summary": "arXiv:2612.31531v1 Announce Type: new Abstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory.",
+    "content": "arXiv:2612.31531v1 Announce Type: new Abstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory.",
+    "url": "https://arxiv.org/abs/2612.31531",
+    "source": "arXiv ML",
+    "author": "Franki Nguimatsia Tiofack, Theotime Le Hellard, Fabian Schramm, Justin Carpentier",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:54.529052"
+  },
+  {
+    "id": "arXiv ML_6869b02f185074fa",
+    "title": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+    "summary": "arXiv:2612.31546v1 Announce Type: new Abstract: Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins...",
+    "content": "arXiv:2612.31546v1 Announce Type: new Abstract: Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins...",
+    "url": "https://arxiv.org/abs/2612.31546",
+    "source": "arXiv ML",
+    "author": "Chenchen Han, Fajie Yuan",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.7,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:54.529311"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -862,173 +884,141 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:27.094682"
+    "created_at": "2026-12-22T13:10:44.259641"
   },
   {
-    "id": "arXiv AI_bbfcf5c74770cff4",
-    "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-    "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms,...",
-    "content": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms,...",
-    "url": "https://arxiv.org/abs/2612.29654",
-    "source": "arXiv AI",
-    "author": "T. J. Barton",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "id": "OpenAI News_dc9123d41e26a0cc",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "content": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 21 Dec 2026 06:00:00 GMT",
     "importance_score": 5.5,
-    "category": "research",
+    "category": "tech",
     "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229450"
-  },
-  {
-    "id": "arXiv AI_1bf12d96c91f2e32",
-    "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-    "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models...",
-    "content": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models...",
-    "url": "https://arxiv.org/abs/2612.29685",
-    "source": "arXiv AI",
-    "author": "Elijah N. Boardman",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [
-      "LLM"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229529"
-  },
-  {
-    "id": "arXiv AI_7c3dfde95d52204a",
-    "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-    "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception.",
-    "content": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception.",
-    "url": "https://arxiv.org/abs/2612.29697",
-    "source": "arXiv AI",
-    "author": "Ricardo Santana, Ekaterina Torubarova, Julia Udden, Andre Pereira",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229680"
-  },
-  {
-    "id": "arXiv AI_27467b5117e77a27",
-    "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-    "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models.",
-    "content": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models.",
-    "url": "https://arxiv.org/abs/2612.29747",
-    "source": "arXiv AI",
-    "author": "Subrahmanyam Arunachalam, Karthik Ragunath Ananda Kumar",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229827"
-  },
-  {
-    "id": "arXiv AI_6b97030226f45124",
-    "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-    "summary": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop.",
-    "content": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop.",
-    "url": "https://arxiv.org/abs/2612.29759",
-    "source": "arXiv AI",
-    "author": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229893"
-  },
-  {
-    "id": "arXiv ML_8eff98fe0bde5066",
-    "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
-    "summary": "arXiv:2612.29462v1 Announce Type: new Abstract: Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes.",
-    "content": "arXiv:2612.29462v1 Announce Type: new Abstract: Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes.",
-    "url": "https://arxiv.org/abs/2612.29462",
-    "source": "arXiv ML",
-    "author": "Haoran Xu",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:37.078097"
-  },
-  {
-    "id": "arXiv ML_4c00b7377ce2aadd",
-    "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
-    "summary": "arXiv:2612.29482v1 Announce Type: new Abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures.",
-    "content": "arXiv:2612.29482v1 Announce Type: new Abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures.",
-    "url": "https://arxiv.org/abs/2612.29482",
-    "source": "arXiv ML",
-    "author": "Carlota Garc\\'ia-Fern\\'andez, Jose Gonz\\'alez-Abad, Jorge Ba\\~no-Medina, Jos\\'e Manuel Guti\\'errez",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [
-      "deep learning"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:37.078163"
-  },
-  {
-    "id": "arXiv ML_07e1b209f89ea359",
-    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-    "summary": "arXiv:2612.29491v1 Announce Type: new Abstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments.",
-    "content": "arXiv:2612.29491v1 Announce Type: new Abstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments.",
-    "url": "https://arxiv.org/abs/2612.29491",
-    "source": "arXiv ML",
-    "author": "Weize Liu, Yunhao Wang, Zongxia Li, Chen Qian, Chengcheng Xu, Jiangtao Guan, Feng Zhang",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:37.078238"
-  },
-  {
-    "id": "arXiv ML_bca61de1309b47ea",
-    "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
-    "summary": "arXiv:2612.29573v1 Announce Type: new Abstract: Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically applied to regularly...",
-    "content": "arXiv:2612.29573v1 Announce Type: new Abstract: Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically applied to regularly...",
-    "url": "https://arxiv.org/abs/2612.29573",
-    "source": "arXiv ML",
-    "author": "Chin-Chia Michael Yeh, Minghua Xu, Leo Arnal, Mukul Goyal, Jingze Sun, Yuhan Ellen Song, Surya Vamsi Kurella, Aravind Padmasanan, Udaya Prasad Vakalapudi, Abhinav Ayush, Praneet Pabolu, Kristal Curtis, Joseph Ross, Abhinav Mathur, Liang Gou",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:37.078431"
-  },
-  {
-    "id": "arXiv ML_e62e4bb2910bd9da",
-    "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
-    "summary": "arXiv:2612.29580v1 Announce Type: new Abstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32.",
-    "content": "arXiv:2612.29580v1 Announce Type: new Abstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32.",
-    "url": "https://arxiv.org/abs/2612.29580",
-    "source": "arXiv ML",
-    "author": "Yingzhe Qin, Ming Shao",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.5,
-    "category": "research",
-    "keywords": [
-      "LLM"
+      "GPT"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:37.078493"
+    "created_at": "2026-12-22T13:10:47.630430"
+  },
+  {
+    "id": "arXiv AI_ffa886830e5d5b28",
+    "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+    "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions.",
+    "content": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions.",
+    "url": "https://arxiv.org/abs/2612.31382",
+    "source": "arXiv AI",
+    "author": "Qichuan Yin, Linwei Xin",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:53.549873"
+  },
+  {
+    "id": "arXiv AI_97bda96f366bc3b7",
+    "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+    "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their...",
+    "content": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their...",
+    "url": "https://arxiv.org/abs/2612.31562",
+    "source": "arXiv AI",
+    "author": "Joseph Killian Jr., Youssef Ait Alama, Razvan Bunescu, Tomek Strzalkowski",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [
+      "LLM"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:53.550497"
+  },
+  {
+    "id": "arXiv ML_324202dde2fc60d9",
+    "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+    "summary": "arXiv:2612.31430v1 Announce Type: new Abstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and...",
+    "content": "arXiv:2612.31430v1 Announce Type: new Abstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and...",
+    "url": "https://arxiv.org/abs/2612.31430",
+    "source": "arXiv ML",
+    "author": "Chensheng Wang, Yunfan Li, Boyun Li, Peng Hu, Yuanbiao Gou, Xi Peng",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:54.528655"
+  },
+  {
+    "id": "arXiv ML_e57690a6ba182930",
+    "title": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
+    "summary": "arXiv:2612.31495v1 Announce Type: new Abstract: Generative AI models such as flow-matching generators produce plausible outputs that transform noise into data, but when used to model physical systems they typically do not enforce physical constraints.",
+    "content": "arXiv:2612.31495v1 Announce Type: new Abstract: Generative AI models such as flow-matching generators produce plausible outputs that transform noise into data, but when used to model physical systems they typically do not enforce physical constraints.",
+    "url": "https://arxiv.org/abs/2612.31495",
+    "source": "arXiv ML",
+    "author": "Emil Hovad",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:54.528920"
+  },
+  {
+    "id": "arXiv ML_2a3266623a5921b0",
+    "title": "MESCO: Learning to Solve Large-Scale TSP with Self-Supervision via MCTS Ensembles",
+    "summary": "arXiv:2612.31542v1 Announce Type: new Abstract: Many neural methods for solving the Traveling Salesman Problem (TSP) follow the heatmap-guided Monte Carlo Tree Search (MCTS) paradigm, in which a neural network assigns a probability to each edge and MCTS uses those probabilities to guide an...",
+    "content": "arXiv:2612.31542v1 Announce Type: new Abstract: Many neural methods for solving the Traveling Salesman Problem (TSP) follow the heatmap-guided Monte Carlo Tree Search (MCTS) paradigm, in which a neural network assigns a probability to each edge and MCTS uses those probabilities to guide an...",
+    "url": "https://arxiv.org/abs/2612.31542",
+    "source": "arXiv ML",
+    "author": "Jacob Buckelew, Jose Paolo Talusan, Abhishek Dubey, Aron Laszka",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [
+      "neural network"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-22T13:10:54.529188"
+  },
+  {
+    "id": "arXiv ML_03424955b667dd3a",
+    "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+    "summary": "arXiv:2612.31557v1 Announce Type: new Abstract: Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks by constraining its updates to directions that earlier tasks do not use.",
+    "content": "arXiv:2612.31557v1 Announce Type: new Abstract: Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks by constraining its updates to directions that earlier tasks do not use.",
+    "url": "https://arxiv.org/abs/2612.31557",
+    "source": "arXiv ML",
+    "author": "Zhiyong Jin",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.5,
+    "category": "research",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-22T13:10:54.529432"
+  },
+  {
+    "id": "Wired AI_70bca97fbe92666c",
+    "title": "Why People Hate Data Centers This Time Around",
+    "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+    "content": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+    "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+    "source": "Wired AI",
+    "author": "Molly Taft",
+    "published_date": "Mon, 21 Dec 2026 11:00:00 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T13:10:42.043176"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -1045,70 +1035,56 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:26.050691"
+    "created_at": "2026-12-22T13:10:43.112932"
   },
   {
-    "id": "arXiv AI_2c2d494afc48ce7f",
-    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-    "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history.",
-    "content": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history.",
-    "url": "https://arxiv.org/abs/2612.29581",
-    "source": "arXiv AI",
-    "author": "Keertana Chidambaram, Myungha Jang, Adith Swaminathan, Nathan Kallus",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.3,
-    "category": "research",
-    "keywords": [],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229273"
-  },
-  {
-    "id": "arXiv AI_c465843903cdbfa9",
-    "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-    "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search.",
-    "content": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search.",
-    "url": "https://arxiv.org/abs/2612.29693",
-    "source": "arXiv AI",
-    "author": "Wenhan Gao, Jiarui Feng, Alvin Chen, Jian Luo, Ruichen Xu, Wenyu Wang, Limei Wang, Junjie Yang, Dongqi Fu, Chenglin Wei, Tao Jia, Ke Pan, Li Yu, Sri Reddy, Jerry Fu, Nipun Mathur, Hong Li, Lars Backstrom",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.3,
-    "category": "research",
-    "keywords": [],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:36.229610"
-  },
-  {
-    "id": "arXiv ML_b9280a5124c7a290",
-    "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
-    "summary": "arXiv:2612.29461v1 Announce Type: new Abstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process.",
-    "content": "arXiv:2612.29461v1 Announce Type: new Abstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process.",
-    "url": "https://arxiv.org/abs/2612.29461",
-    "source": "arXiv ML",
-    "author": "Ibrahim Althamary, Yunes Alqudsi, Talal Alkharobi, Gamil Ahmed",
-    "published_date": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "importance_score": 5.3,
-    "category": "research",
-    "keywords": [],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:37.078013"
-  },
-  {
-    "id": "MIT Technology Review_ce4ca4b1519a8005",
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium.",
-    "content": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium.",
-    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+    "id": "MIT Technology Review_4cadf122e055672f",
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that",
+    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
     "source": "MIT Technology Review",
-    "author": "Casey Crownhart",
-    "published_date": "Thu, 17 Dec 2026 11:00:00 +0000",
-    "importance_score": 5.1000000000000005,
+    "author": "Thomas Macaulay",
+    "published_date": "Mon, 21 Dec 2026 13:10:00 +0000",
+    "importance_score": 5.4,
     "category": "tech",
     "keywords": [
-      "artificial intelligence",
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-22T13:10:45.207044"
+  },
+  {
+    "id": "MIT Technology Review_0cc876cc45ce02d2",
+    "title": "The six worst technologies of 2026",
+    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying...",
+    "content": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying...",
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "source": "MIT Technology Review",
+    "author": "Antonio Regalado",
+    "published_date": "Mon, 21 Dec 2026 10:00:00 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:28.076999"
+    "created_at": "2026-12-22T13:10:45.207140"
+  },
+  {
+    "id": "arXiv ML_f51ebde80639eb9f",
+    "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
+    "summary": "arXiv:2612.31470v1 Announce Type: new Abstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation.",
+    "content": "arXiv:2612.31470v1 Announce Type: new Abstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation.",
+    "url": "https://arxiv.org/abs/2612.31470",
+    "source": "arXiv ML",
+    "author": "Arunselvan Ramaswamy, Anton Linder",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "importance_score": 5.3,
+    "category": "research",
+    "keywords": [],
+    "sentiment": "positive",
+    "created_at": "2026-12-22T13:10:54.528783"
   },
   {
     "id": "The Verge AI_7b307f819c620185",
@@ -1125,7 +1101,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:24.066562"
+    "created_at": "2026-12-22T13:10:41.102962"
   },
   {
     "id": "The Verge AI_3d07e29eaf24e0ad",
@@ -1142,7 +1118,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:24.066645"
+    "created_at": "2026-12-22T13:10:41.103049"
   },
   {
     "id": "Wired AI_2ef1a0b05dfe6aa6",
@@ -1159,7 +1135,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:25.061424"
+    "created_at": "2026-12-22T13:10:42.043417"
   },
   {
     "id": "MIT Technology Review_c9fb555cfcc34d54",
@@ -1176,7 +1152,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:28.076813"
+    "created_at": "2026-12-22T13:10:45.207228"
   },
   {
     "id": "MIT Technology Review_fb2b07e1671e1369",
@@ -1193,7 +1169,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:28.076868"
+    "created_at": "2026-12-22T13:10:45.207310"
   },
   {
     "id": "MIT Technology Review_31ef5f181697ccc8",
@@ -1210,39 +1186,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:28.076939"
-  },
-  {
-    "id": "MIT Technology Review_19a31e348bac7d5f",
-    "title": "These 10 charts show what changed in AI in 2026",
-    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
-    "content": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
-    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-    "source": "MIT Technology Review",
-    "author": "Michelle Kim",
-    "published_date": "Thu, 17 Dec 2026 09:40:09 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-22T04:51:28.077052"
-  },
-  {
-    "id": "The Verge AI_2036ecbb752e4e0e",
-    "title": "Our favorite Installer things of 2026",
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.",
-    "content": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.",
-    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "source": "The Verge AI",
-    "author": "David Pierce",
-    "published_date": "2026-12-19T08:00:00-05:00",
-    "importance_score": 4.7,
-    "category": "tech",
-    "keywords": [],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:24.066686"
+    "created_at": "2026-12-22T13:10:45.207410"
   },
   {
     "id": "Lobsters AI_4f4b58aa52b6a858",
@@ -1259,7 +1203,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:42.256436"
+    "created_at": "2026-12-22T13:10:59.401385"
   },
   {
     "id": "Lobsters AI_4903e7e3b4bc2eee",
@@ -1274,6 +1218,6 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T04:51:42.256384"
+    "created_at": "2026-12-22T13:10:59.401307"
   }
 ]
