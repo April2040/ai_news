@@ -1,40 +1,76 @@
 [
   {
-    "id": "TechCrunch AI_471767fc435bfbea",
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-    "content": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "source": "TechCrunch AI",
-    "author": "Rebecca Bellan",
-    "published_date": "Mon, 21 Dec 2026 18:13:37 +0000",
-    "importance_score": 8.8,
+    "id": "OpenAI News_c2892ed48c19b099",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "content": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "importance_score": 8.4,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:35.905649"
+  },
+  {
+    "id": "The Verge AI_4c46606257a24733",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their...",
+    "content": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "source": "The Verge AI",
+    "author": "Robert Hart",
+    "published_date": "2026-12-22T14:43:10-05:00",
+    "importance_score": 8.3,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-22T22:37:29.590843"
+  },
+  {
+    "id": "OpenAI News_daddcdbacd75cf11",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "content": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "importance_score": 8.200000000000001,
+    "category": "tech",
+    "keywords": [
+      "GPT",
+      "ChatGPT"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:35.905583"
+  },
+  {
+    "id": "DeepMind Blog_3510aa70d684e79c",
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "DeepMind Blog",
+    "author": "",
+    "published_date": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "importance_score": 8.100000000000001,
     "category": "tech",
     "keywords": [
       "DeepMind",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123380"
-  },
-  {
-    "id": "TechCrunch AI_28fe8e1669aeeea4",
-    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-    "content": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Mon, 21 Dec 2026 18:05:35 +0000",
-    "importance_score": 8.799999999999999,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123445"
+    "created_at": "2026-12-22T22:37:34.573354"
   },
   {
     "id": "TechCrunch AI_d8dcfddaf24f15dd",
@@ -45,104 +81,32 @@
     "source": "TechCrunch AI",
     "author": "Russell Brandom",
     "published_date": "Mon, 21 Dec 2026 19:30:00 +0000",
-    "importance_score": 8.4,
-    "category": "tech",
-    "keywords": [
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123288"
-  },
-  {
-    "id": "TechCrunch AI_52f0971f4246aef0",
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "content": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Mon, 21 Dec 2026 17:00:00 +0000",
     "importance_score": 7.9,
     "category": "tech",
     "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123601"
-  },
-  {
-    "id": "OpenAI News_1bf91728f257b941",
-    "title": "Introducing OpenAI Voyager",
-    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "url": "https://openai.com/index/voyager",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Mon, 21 Dec 2026 14:00:00 GMT",
-    "importance_score": 7.7,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-22T13:10:47.630348"
-  },
-  {
-    "id": "OpenAI News_1867531c4f17a9a8",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "content": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 18 Dec 2026 00:00:00 GMT",
-    "importance_score": 7.7,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:47.630971"
-  },
-  {
-    "id": "TechCrunch AI_8b326fc1b2aef4b0",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Mon, 21 Dec 2026 21:35:40 +0000",
-    "importance_score": 7.6000000000000005,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123129"
-  },
-  {
-    "id": "The Verge AI_5532ee34be811845",
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
-    "content": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "source": "The Verge AI",
-    "author": "Hayden Field",
-    "published_date": "2026-12-21T14:00:00-05:00",
-    "importance_score": 7.6000000000000005,
-    "category": "tech",
-    "keywords": [
       "Anthropic",
-      "Claude",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:41.102501"
+    "created_at": "2026-12-22T22:37:28.569787"
+  },
+  {
+    "id": "OpenAI News_7989cff2c7dd1274",
+    "title": "Opening an OpenAI Office in Canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "content": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "importance_score": 7.7,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:35.905695"
   },
   {
     "id": "The Verge AI_f728f54ed5825b0a",
@@ -160,43 +124,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:41.102808"
-  },
-  {
-    "id": "TechCrunch AI_5dc4a4461344203e",
-    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-    "content": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "source": "TechCrunch AI",
-    "author": "Rebecca Bellan",
-    "published_date": "Mon, 21 Dec 2026 16:42:11 +0000",
-    "importance_score": 7.4,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123694"
-  },
-  {
-    "id": "MIT Technology Review_0fcd2028dd739acb",
-    "title": "Why biologists sense an AI reckoning ahead",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "source": "MIT Technology Review",
-    "author": "James O'Donnell",
-    "published_date": "Mon, 21 Dec 2026 19:26:41 +0000",
-    "importance_score": 7.4,
-    "category": "tech",
-    "keywords": [
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:45.206926"
+    "created_at": "2026-12-22T22:37:29.591247"
   },
   {
     "id": "OpenAI News_5af2a6d059d6d19f",
@@ -215,7 +143,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:47.630497"
+    "created_at": "2026-12-22T22:37:35.905839"
   },
   {
     "id": "OpenAI News_303dc556e7c4c401",
@@ -234,24 +162,62 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:47.630646"
+    "created_at": "2026-12-22T22:37:35.905934"
   },
   {
-    "id": "The Verge AI_679483d8d3334d8f",
-    "title": "Instinct is the first AI agent given access to Amazon listings",
-    "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its...",
-    "content": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its...",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "source": "The Verge AI",
-    "author": "Jess Weatherbed",
-    "published_date": "2026-12-21T09:00:00-05:00",
-    "importance_score": 7.3,
+    "id": "OpenAI News_1bf91728f257b941",
+    "title": "Introducing OpenAI Voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "importance_score": 7.2,
     "category": "tech",
     "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-22T22:37:35.905754"
+  },
+  {
+    "id": "TechCrunch AI_8b326fc1b2aef4b0",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source": "TechCrunch AI",
+    "author": "Tim Fernholz",
+    "published_date": "Mon, 21 Dec 2026 21:35:40 +0000",
+    "importance_score": 7.1000000000000005,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:41.102647"
+    "created_at": "2026-12-22T22:37:28.569673"
+  },
+  {
+    "id": "The Verge AI_5532ee34be811845",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
+    "content": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "source": "The Verge AI",
+    "author": "Hayden Field",
+    "published_date": "2026-12-21T14:00:00-05:00",
+    "importance_score": 7.1000000000000005,
+    "category": "tech",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:29.591032"
   },
   {
     "id": "Wired AI_f621d51e4e51344b",
@@ -269,7 +235,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:42.043110"
+    "created_at": "2026-12-22T22:37:30.542730"
   },
   {
     "id": "OpenAI News_3f0e683ce52bc592",
@@ -289,62 +255,76 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:47.630774"
+    "created_at": "2026-12-22T22:37:35.906017"
   },
   {
-    "id": "OpenAI News_0086b70158246cfb",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "content": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 18 Dec 2026 08:00:00 GMT",
-    "importance_score": 7.1,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "ChatGPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:47.630834"
-  },
-  {
-    "id": "Wired AI_4b1b47fd7d26266f",
-    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "source": "Wired AI",
-    "author": "Paresh Dave",
-    "published_date": "Mon, 21 Dec 2026 21:52:38 +0000",
+    "id": "MIT Technology Review_0fcd2028dd739acb",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "source": "MIT Technology Review",
+    "author": "James O'Donnell",
+    "published_date": "Mon, 21 Dec 2026 19:26:41 +0000",
     "importance_score": 6.9,
     "category": "tech",
     "keywords": [
-      "NVIDIA",
+      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:42.043027"
+    "created_at": "2026-12-22T22:37:33.599798"
   },
   {
-    "id": "TechCrunch AI_3a3237c3c1fe2a89",
-    "title": "Proton takes on Google Translate with a privacy-focused translation service",
-    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-    "content": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "id": "The Verge AI_679483d8d3334d8f",
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its...",
+    "content": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its...",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "source": "The Verge AI",
+    "author": "Jess Weatherbed",
+    "published_date": "2026-12-21T09:00:00-05:00",
+    "importance_score": 6.8,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:29.591134"
+  },
+  {
+    "id": "TechCrunch AI_5b4dd5c85efc11a7",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "content": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
     "source": "TechCrunch AI",
     "author": "Sarah Perez",
-    "published_date": "Mon, 21 Dec 2026 17:42:29 +0000",
+    "published_date": "Tue, 22 Dec 2026 15:45:15 +0000",
     "importance_score": 6.7,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123512"
+    "created_at": "2026-12-22T22:37:28.569439"
+  },
+  {
+    "id": "The Verge AI_ec3f7b2504483106",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and...",
+    "content": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and...",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "source": "The Verge AI",
+    "author": "Jess Weatherbed",
+    "published_date": "2026-12-22T08:27:18-05:00",
+    "importance_score": 6.7,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:29.590924"
   },
   {
     "id": "The Verge AI_8a15a5b3a86a5837",
@@ -361,7 +341,7 @@
       "NVIDIA"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:41.102418"
+    "created_at": "2026-12-22T22:37:29.590981"
   },
   {
     "id": "OpenAI News_f2c7e06491034070",
@@ -379,25 +359,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:47.630713"
-  },
-  {
-    "id": "OpenAI News_ccd18828af0229b2",
-    "title": "From better models to faster inference with Etched",
-    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "content": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 18 Dec 2026 00:00:00 GMT",
-    "importance_score": 6.7,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:47.630895"
+    "created_at": "2026-12-22T22:37:35.905978"
   },
   {
     "id": "arXiv AI_454e052b50000033",
@@ -415,7 +377,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:53.550020"
+    "created_at": "2026-12-22T22:37:41.848774"
   },
   {
     "id": "The Verge AI_5fb2b59ae54c41af",
@@ -432,7 +394,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:41.102715"
+    "created_at": "2026-12-22T22:37:29.591182"
   },
   {
     "id": "Wired AI_b6874671a9adc50d",
@@ -450,41 +412,75 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:42.043338"
+    "created_at": "2026-12-22T22:37:30.542891"
   },
   {
-    "id": "TechCrunch AI_be71b326106c8888",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "id": "TechCrunch AI_6949a05d2c8f931b",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "content": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
     "source": "TechCrunch AI",
-    "author": "Julie Bort",
-    "published_date": "Mon, 21 Dec 2026 21:55:48 +0000",
+    "author": "Jagmeet Singh",
+    "published_date": "Tue, 22 Dec 2026 13:33:18 +0000",
     "importance_score": 6.5,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123040"
+    "created_at": "2026-12-22T22:37:28.569546"
   },
   {
-    "id": "TechCrunch AI_afd4a03213de14fa",
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "id": "TechCrunch AI_d3ed14b092715b2c",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "content": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "source": "TechCrunch AI",
     "author": "Sarah Perez",
-    "published_date": "Mon, 21 Dec 2026 20:14:47 +0000",
-    "importance_score": 6.5,
+    "published_date": "Tue, 22 Dec 2026 21:13:30 +0000",
+    "importance_score": 6.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123221"
+    "created_at": "2026-12-22T22:37:28.569261"
+  },
+  {
+    "id": "TechCrunch AI_8b3743050b582c3f",
+    "title": "AI agents are asking questions about their consciousness",
+    "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "content": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "source": "TechCrunch AI",
+    "author": "Amanda Silberling",
+    "published_date": "Tue, 22 Dec 2026 20:43:51 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:28.569325"
+  },
+  {
+    "id": "TechCrunch AI_d743440ea247a0e1",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "content": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Tue, 22 Dec 2026 16:41:50 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:28.569379"
   },
   {
     "id": "The Verge AI_38a5534aaa30daa0",
@@ -502,58 +498,25 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T13:10:41.102881"
+    "created_at": "2026-12-22T22:37:29.591298"
   },
   {
-    "id": "Wired AI_bd969831fc54ea92",
-    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-    "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-    "content": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "id": "Wired AI_4b1b47fd7d26266f",
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
     "source": "Wired AI",
-    "author": "Angela Watercutter",
-    "published_date": "Tue, 22 Dec 2026 11:00:00 +0000",
+    "author": "Paresh Dave",
+    "published_date": "Mon, 21 Dec 2026 21:52:38 +0000",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
+      "NVIDIA",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:42.042922"
-  },
-  {
-    "id": "MIT Technology Review_a94b0b1728e7bd38",
-    "title": "AI in science: 5 existential questions, answered",
-    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
-    "content": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
-    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-    "source": "MIT Technology Review",
-    "author": "Daniel Grushkin",
-    "published_date": "Tue, 22 Dec 2026 10:00:00 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:45.206805"
-  },
-  {
-    "id": "TechCrunch AI_f3468d6ca96b7598",
-    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-    "content": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-    "source": "TechCrunch AI",
-    "author": "Sarah Perez",
-    "published_date": "Mon, 21 Dec 2026 14:52:36 +0000",
-    "importance_score": 6.3,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:40.123768"
+    "created_at": "2026-12-22T22:37:30.542660"
   },
   {
     "id": "arXiv AI_ab87ac1a6ce10985",
@@ -570,7 +533,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T13:10:53.550280"
+    "created_at": "2026-12-22T22:37:41.848964"
   },
   {
     "id": "Wired AI_b19febab8ac5c28d",
@@ -588,7 +551,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:42.043261"
+    "created_at": "2026-12-22T22:37:30.542839"
   },
   {
     "id": "Google AI Blog_91a4d19ab6459f87",
@@ -605,7 +568,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:44.259736"
+    "created_at": "2026-12-22T22:37:32.740474"
   },
   {
     "id": "arXiv ML_209e922a11594131",
@@ -624,7 +587,41 @@
       "transformer"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:54.528533"
+    "created_at": "2026-12-22T22:37:42.796762"
+  },
+  {
+    "id": "TechCrunch AI_be71b326106c8888",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch AI",
+    "author": "Julie Bort",
+    "published_date": "Mon, 21 Dec 2026 21:55:48 +0000",
+    "importance_score": 6.0,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:28.569607"
+  },
+  {
+    "id": "TechCrunch AI_afd4a03213de14fa",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Mon, 21 Dec 2026 20:14:47 +0000",
+    "importance_score": 6.0,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:28.569746"
   },
   {
     "id": "OpenAI News_cc045cb74b81c506",
@@ -641,59 +638,41 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:47.630563"
+    "created_at": "2026-12-22T22:37:35.905879"
   },
   {
-    "id": "Lobsters AI_638941b728dca32a",
-    "title": "Investigating Pangram's false positives and building my own AI detector",
-    "summary": "Comments",
-    "content": "Comments",
-    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-    "source": "Lobsters AI",
-    "author": "xda-developers.com via pl",
-    "published_date": "Tue, 22 Dec 2026 04:13:44 -0600",
-    "importance_score": 6.0,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:59.401181"
-  },
-  {
-    "id": "The Verge AI_b9f5e4ea8444fb9d",
-    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patels show about big ideas and other problems. Im Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest...",
-    "content": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patels show about big ideas and other problems. Im Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest...",
-    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-    "source": "The Verge AI",
-    "author": "Greg Ott",
-    "published_date": "2026-12-21T10:00:00-05:00",
+    "id": "TechCrunch AI_7f8fbd8e1dbe4589",
+    "title": "Are we in the middle of the next crypto war?",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "content": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "source": "TechCrunch AI",
+    "author": "Lucas Ropek",
+    "published_date": "Tue, 22 Dec 2026 15:00:00 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
-    "sentiment": "negative",
-    "created_at": "2026-12-22T13:10:41.102576"
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:28.569489"
   },
   {
-    "id": "Wired AI_6248d67b1e6be2bd",
-    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-    "content": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "id": "Wired AI_bd969831fc54ea92",
+    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+    "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+    "content": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
     "source": "Wired AI",
-    "author": "Lauren Goode",
-    "published_date": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "author": "Angela Watercutter",
+    "published_date": "Tue, 22 Dec 2026 11:00:00 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
-      "NVIDIA",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:42.043479"
+    "created_at": "2026-12-22T22:37:30.542597"
   },
   {
     "id": "Google AI Blog_82fbf12594c0a7a0",
@@ -711,7 +690,41 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:44.259812"
+    "created_at": "2026-12-22T22:37:32.740527"
+  },
+  {
+    "id": "MIT Technology Review_4c6c2309bc2ae83a",
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.",
+    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.",
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "source": "MIT Technology Review",
+    "author": "Thomas Macaulay",
+    "published_date": "Tue, 22 Dec 2026 13:10:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:33.599638"
+  },
+  {
+    "id": "MIT Technology Review_a94b0b1728e7bd38",
+    "title": "AI in science: 5 existential questions, answered",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+    "content": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Technology Review",
+    "author": "Daniel Grushkin",
+    "published_date": "Tue, 22 Dec 2026 10:00:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:33.599703"
   },
   {
     "id": "arXiv AI_d87efcc990d6e87a",
@@ -729,7 +742,7 @@
       "AI"
     ],
     "sentiment": "positive",
-    "created_at": "2026-12-22T13:10:53.549757"
+    "created_at": "2026-12-22T22:37:41.848572"
   },
   {
     "id": "arXiv AI_22a7af437cd0de69",
@@ -747,7 +760,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:53.550146"
+    "created_at": "2026-12-22T22:37:41.848864"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -764,7 +777,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:50.152099"
+    "created_at": "2026-12-22T22:37:38.588478"
   },
   {
     "id": "Google AI Blog_bc5fc3da2f869742",
@@ -781,7 +794,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:44.259873"
+    "created_at": "2026-12-22T22:37:32.740568"
   },
   {
     "id": "arXiv AI_095009dc57693ea1",
@@ -799,7 +812,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:53.550379"
+    "created_at": "2026-12-22T22:37:41.849034"
   },
   {
     "id": "arXiv AI_4058ea417124e4ea",
@@ -816,7 +829,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:53.550612"
+    "created_at": "2026-12-22T22:37:41.849200"
   },
   {
     "id": "arXiv AI_829df6c4dbe729f7",
@@ -833,7 +846,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:53.550714"
+    "created_at": "2026-12-22T22:37:41.849272"
   },
   {
     "id": "arXiv ML_41bedfb65f249aa4",
@@ -850,7 +863,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:54.529052"
+    "created_at": "2026-12-22T22:37:42.797143"
   },
   {
     "id": "arXiv ML_6869b02f185074fa",
@@ -867,7 +880,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:54.529311"
+    "created_at": "2026-12-22T22:37:42.797324"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -884,7 +897,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:44.259641"
+    "created_at": "2026-12-22T22:37:32.740401"
   },
   {
     "id": "OpenAI News_dc9123d41e26a0cc",
@@ -901,7 +914,7 @@
       "GPT"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T13:10:47.630430"
+    "created_at": "2026-12-22T22:37:35.905800"
   },
   {
     "id": "arXiv AI_ffa886830e5d5b28",
@@ -918,7 +931,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:53.549873"
+    "created_at": "2026-12-22T22:37:41.848663"
   },
   {
     "id": "arXiv AI_97bda96f366bc3b7",
@@ -935,7 +948,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:53.550497"
+    "created_at": "2026-12-22T22:37:41.849119"
   },
   {
     "id": "arXiv ML_324202dde2fc60d9",
@@ -950,7 +963,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:54.528655"
+    "created_at": "2026-12-22T22:37:42.796865"
   },
   {
     "id": "arXiv ML_e57690a6ba182930",
@@ -967,7 +980,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:54.528920"
+    "created_at": "2026-12-22T22:37:42.797068"
   },
   {
     "id": "arXiv ML_2a3266623a5921b0",
@@ -984,7 +997,7 @@
       "neural network"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T13:10:54.529188"
+    "created_at": "2026-12-22T22:37:42.797235"
   },
   {
     "id": "arXiv ML_03424955b667dd3a",
@@ -1001,7 +1014,58 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T13:10:54.529432"
+    "created_at": "2026-12-22T22:37:42.797410"
+  },
+  {
+    "id": "Lobsters AI_f8e72312904c8987",
+    "title": "AI in programming languages theory: a position paper",
+    "summary": "Comments",
+    "content": "Comments",
+    "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+    "source": "Lobsters AI",
+    "author": "irif.fr by gasche",
+    "published_date": "Tue, 22 Dec 2026 04:59:44 -0600",
+    "importance_score": 5.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:47.867061"
+  },
+  {
+    "id": "Lobsters AI_638941b728dca32a",
+    "title": "Investigating Pangram's false positives and building my own AI detector",
+    "summary": "Comments",
+    "content": "Comments",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "source": "Lobsters AI",
+    "author": "xda-developers.com via pl",
+    "published_date": "Tue, 22 Dec 2026 04:13:44 -0600",
+    "importance_score": 5.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-22T22:37:47.867107"
+  },
+  {
+    "id": "The Verge AI_b9f5e4ea8444fb9d",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patels show about big ideas and other problems. Im Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest...",
+    "content": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patels show about big ideas and other problems. Im Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest...",
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "source": "The Verge AI",
+    "author": "Greg Ott",
+    "published_date": "2026-12-21T10:00:00-05:00",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-22T22:37:29.591083"
   },
   {
     "id": "Wired AI_70bca97fbe92666c",
@@ -1018,7 +1082,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:42.043176"
+    "created_at": "2026-12-22T22:37:30.542786"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -1035,7 +1099,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:43.112932"
+    "created_at": "2026-12-22T22:37:31.566480"
   },
   {
     "id": "MIT Technology Review_4cadf122e055672f",
@@ -1052,7 +1116,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-22T13:10:45.207044"
+    "created_at": "2026-12-22T22:37:33.599866"
   },
   {
     "id": "MIT Technology Review_0cc876cc45ce02d2",
@@ -1069,7 +1133,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:45.207140"
+    "created_at": "2026-12-22T22:37:33.599929"
   },
   {
     "id": "arXiv ML_f51ebde80639eb9f",
@@ -1084,41 +1148,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "positive",
-    "created_at": "2026-12-22T13:10:54.528783"
-  },
-  {
-    "id": "The Verge AI_7b307f819c620185",
-    "title": "The year AI got better, and the backlash got worse",
-    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got []",
-    "content": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got []",
-    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "source": "The Verge AI",
-    "author": "Nilay Patel",
-    "published_date": "2026-12-19T10:00:00-05:00",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:41.102962"
-  },
-  {
-    "id": "The Verge AI_3d07e29eaf24e0ad",
-    "title": "Of course AI can’t make GTA VI",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make...",
-    "content": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make...",
-    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "source": "The Verge AI",
-    "author": "Andrew Webster",
-    "published_date": "2026-12-19T09:00:00-05:00",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:41.103049"
+    "created_at": "2026-12-22T22:37:42.796965"
   },
   {
     "id": "Wired AI_2ef1a0b05dfe6aa6",
@@ -1135,7 +1165,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:42.043417"
+    "created_at": "2026-12-22T22:37:30.542947"
   },
   {
     "id": "MIT Technology Review_c9fb555cfcc34d54",
@@ -1152,7 +1182,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:45.207228"
+    "created_at": "2026-12-22T22:37:33.599988"
   },
   {
     "id": "MIT Technology Review_fb2b07e1671e1369",
@@ -1169,41 +1199,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:45.207310"
-  },
-  {
-    "id": "MIT Technology Review_31ef5f181697ccc8",
-    "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
-    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
-    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-    "source": "MIT Technology Review",
-    "author": "Thomas Macaulay",
-    "published_date": "Thu, 17 Dec 2026 13:10:00 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:45.207410"
-  },
-  {
-    "id": "Lobsters AI_4f4b58aa52b6a858",
-    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
-    "summary": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c Comments",
-    "content": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c Comments",
-    "url": "https://www.namtao.com/it-s-not-wasted-data",
-    "source": "Lobsters AI",
-    "author": "namtao.com via florianhartung",
-    "published_date": "Tue, 15 Dec 2026 16:02:29 -0600",
-    "importance_score": 4.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:59.401385"
+    "created_at": "2026-12-22T22:37:33.600045"
   },
   {
     "id": "Lobsters AI_4903e7e3b4bc2eee",
@@ -1218,6 +1214,6 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-22T13:10:59.401307"
+    "created_at": "2026-12-22T22:37:47.867197"
   }
 ]
