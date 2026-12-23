@@ -1,31 +1,13 @@
 [
   {
-    "id": "DeepMind Blog_3510aa70d684e79c",
-    "title": "Bringing real-time security oversight to AI agents",
-    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "source": "DeepMind Blog",
-    "author": "",
-    "published_date": "Tue, 22 Dec 2026 14:02:46 +0000",
-    "importance_score": 8.100000000000001,
-    "category": "tech",
-    "keywords": [
-      "DeepMind",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:36.006160"
-  },
-  {
-    "id": "TechCrunch AI_d8dcfddaf24f15dd",
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "summary": "Pricing will remain the same for both models.",
-    "content": "Pricing will remain the same for both models.",
-    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "id": "TechCrunch AI_6d62e59f10c13c77",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "source": "TechCrunch AI",
-    "author": "Russell Brandom",
-    "published_date": "Mon, 21 Dec 2026 19:30:00 +0000",
+    "author": "Tim Fernholz",
+    "published_date": "Wed, 23 Dec 2026 18:51:10 +0000",
     "importance_score": 7.9,
     "category": "tech",
     "keywords": [
@@ -33,7 +15,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816963"
+    "created_at": "2026-12-23T22:24:38.872244"
+  },
+  {
+    "id": "The Verge AI_4492a7e7b77d66c8",
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing...",
+    "content": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "source": "The Verge AI",
+    "author": "Emma Roth",
+    "published_date": "2026-12-23T11:07:21-05:00",
+    "importance_score": 7.9,
+    "category": "tech",
+    "keywords": [
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:39.879980"
   },
   {
     "id": "OpenAI News_c2892ed48c19b099",
@@ -51,7 +51,44 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:37.108162"
+    "created_at": "2026-12-23T22:24:46.194490"
+  },
+  {
+    "id": "The Verge AI_bb59e5501951390e",
+    "title": "Claude is refusing to do a ton of math now",
+    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
+    "content": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "source": "The Verge AI",
+    "author": "Robert Hart",
+    "published_date": "2026-12-23T10:13:22-05:00",
+    "importance_score": 7.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:39.880056"
+  },
+  {
+    "id": "DeepMind Blog_3510aa70d684e79c",
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "DeepMind Blog",
+    "author": "",
+    "published_date": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "importance_score": 7.6000000000000005,
+    "category": "tech",
+    "keywords": [
+      "DeepMind",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:44.956541"
   },
   {
     "id": "The Verge AI_4c46606257a24733",
@@ -62,7 +99,7 @@
     "source": "The Verge AI",
     "author": "Robert Hart",
     "published_date": "2026-12-22T14:43:10-05:00",
-    "importance_score": 7.8,
+    "importance_score": 7.3,
     "category": "tech",
     "keywords": [
       "OpenAI",
@@ -70,7 +107,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-23T12:52:30.820271"
+    "created_at": "2026-12-23T22:24:39.880383"
   },
   {
     "id": "OpenAI News_daddcdbacd75cf11",
@@ -81,48 +118,14 @@
     "source": "OpenAI News",
     "author": "",
     "published_date": "Tue, 22 Dec 2026 19:00:00 GMT",
-    "importance_score": 7.7,
+    "importance_score": 7.2,
     "category": "tech",
     "keywords": [
       "GPT",
       "ChatGPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:37.108094"
-  },
-  {
-    "id": "The Verge AI_756561a0c5cc55de",
-    "title": "No human in the loop",
-    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete.",
-    "content": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete.",
-    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-    "source": "The Verge AI",
-    "author": "Benjamin Riley",
-    "published_date": "2026-12-23T07:00:00-05:00",
-    "importance_score": 7.6000000000000005,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:30.820101"
-  },
-  {
-    "id": "The Verge AI_1532051a9cbb409d",
-    "title": "Meta is glasslighting me on smart glasses privacy",
-    "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers.",
-    "content": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers.",
-    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-    "source": "The Verge AI",
-    "author": "Victoria Song",
-    "published_date": "2026-12-23T07:30:00-05:00",
-    "importance_score": 7.2,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:30.820038"
+    "created_at": "2026-12-23T22:24:46.194433"
   },
   {
     "id": "OpenAI News_7989cff2c7dd1274",
@@ -140,100 +143,41 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:37.108208"
+    "created_at": "2026-12-23T22:24:46.194535"
   },
   {
-    "id": "OpenAI News_1bf91728f257b941",
-    "title": "Introducing OpenAI Voyager",
-    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "url": "https://openai.com/index/voyager",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Mon, 21 Dec 2026 14:00:00 GMT",
-    "importance_score": 7.2,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-23T12:52:37.108252"
-  },
-  {
-    "id": "TechCrunch AI_8b326fc1b2aef4b0",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Mon, 21 Dec 2026 21:35:40 +0000",
-    "importance_score": 7.1000000000000005,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816862"
-  },
-  {
-    "id": "The Verge AI_5532ee34be811845",
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
-    "content": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping...",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "id": "The Verge AI_756561a0c5cc55de",
+    "title": "No human in the loop",
+    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete.",
+    "content": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete.",
+    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
     "source": "The Verge AI",
-    "author": "Hayden Field",
-    "published_date": "2026-12-21T14:00:00-05:00",
+    "author": "Benjamin Riley",
+    "published_date": "2026-12-23T07:00:00-05:00",
     "importance_score": 7.1000000000000005,
     "category": "tech",
     "keywords": [
-      "Anthropic",
-      "Claude",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:30.820440"
+    "created_at": "2026-12-23T22:24:39.880220"
   },
   {
-    "id": "OpenAI News_3f0e683ce52bc592",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "content": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 18 Dec 2026 08:00:00 GMT",
-    "importance_score": 7.1,
-    "category": "tech",
-    "keywords": [
-      "GPT",
-      "ChatGPT",
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:37.108517"
-  },
-  {
-    "id": "MIT Technology Review_0fcd2028dd739acb",
-    "title": "Why biologists sense an AI reckoning ahead",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "source": "MIT Technology Review",
-    "author": "James O'Donnell",
-    "published_date": "Mon, 21 Dec 2026 19:26:41 +0000",
+    "id": "TechCrunch AI_d6a049a6adeb6c11",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "content": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch AI",
+    "author": "Amanda Silberling",
+    "published_date": "Wed, 23 Dec 2026 22:19:38 +0000",
     "importance_score": 6.9,
     "category": "tech",
     "keywords": [
-      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:34.908326"
+    "created_at": "2026-12-23T22:24:38.872172"
   },
   {
     "id": "OpenAI News_5af2a6d059d6d19f",
@@ -252,7 +196,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:37.108338"
+    "created_at": "2026-12-23T22:24:46.194664"
   },
   {
     "id": "OpenAI News_303dc556e7c4c401",
@@ -271,41 +215,59 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:37.108435"
+    "created_at": "2026-12-23T22:24:46.194722"
   },
   {
-    "id": "TechCrunch AI_5b4dd5c85efc11a7",
-    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-    "content": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "id": "TechCrunch AI_7159fac2d307ae40",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "content": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
     "source": "TechCrunch AI",
     "author": "Sarah Perez",
-    "published_date": "Tue, 22 Dec 2026 15:45:15 +0000",
+    "published_date": "Wed, 23 Dec 2026 16:43:29 +0000",
     "importance_score": 6.7,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816617"
+    "created_at": "2026-12-23T22:24:38.872299"
   },
   {
-    "id": "The Verge AI_ec3f7b2504483106",
-    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and...",
-    "content": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and...",
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "id": "The Verge AI_1532051a9cbb409d",
+    "title": "Meta is glasslighting me on smart glasses privacy",
+    "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers.",
+    "content": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers.",
+    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
     "source": "The Verge AI",
-    "author": "Jess Weatherbed",
-    "published_date": "2026-12-22T08:27:18-05:00",
+    "author": "Victoria Song",
+    "published_date": "2026-12-23T07:30:00-05:00",
     "importance_score": 6.7,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:30.820336"
+    "created_at": "2026-12-23T22:24:39.880173"
+  },
+  {
+    "id": "OpenAI News_1bf91728f257b941",
+    "title": "Introducing OpenAI Voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "importance_score": 6.7,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-23T22:24:46.194580"
   },
   {
     "id": "OpenAI News_f2c7e06491034070",
@@ -323,7 +285,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:37.108478"
+    "created_at": "2026-12-23T22:24:46.194815"
   },
   {
     "id": "arXiv ML_4496f6207974df29",
@@ -340,7 +302,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.864014"
+    "created_at": "2026-12-23T22:24:52.962559"
   },
   {
     "id": "Wired AI_f621d51e4e51344b",
@@ -358,7 +320,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:31.805779"
+    "created_at": "2026-12-23T22:24:40.873277"
   },
   {
     "id": "Wired AI_b6874671a9adc50d",
@@ -376,24 +338,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:31.805946"
-  },
-  {
-    "id": "TechCrunch AI_6949a05d2c8f931b",
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-    "content": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "source": "TechCrunch AI",
-    "author": "Jagmeet Singh",
-    "published_date": "Tue, 22 Dec 2026 13:33:18 +0000",
-    "importance_score": 6.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816724"
+    "created_at": "2026-12-23T22:24:40.873430"
   },
   {
     "id": "arXiv ML_543e3ffb6959a880",
@@ -410,60 +355,42 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.863934"
+    "created_at": "2026-12-23T22:24:52.962485"
   },
   {
-    "id": "The Verge AI_d2c6d6dfecb2fb2d",
-    "title": "This $99 phone has a vibe-codable OS",
-    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships...",
-    "content": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships...",
-    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-    "source": "The Verge AI",
-    "author": "Jess Weatherbed",
-    "published_date": "2026-12-23T05:39:56-05:00",
+    "id": "MIT Technology Review_18f0097610132f94",
+    "title": "The problem with crop-based jet fuel",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.",
+    "content": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.",
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "source": "MIT Technology Review",
+    "author": "Casey Crownhart",
+    "published_date": "Wed, 23 Dec 2026 17:00:00 +0000",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:30.820155"
+    "sentiment": "negative",
+    "created_at": "2026-12-23T22:24:43.910073"
   },
   {
-    "id": "Wired AI_788770a304390060",
-    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-    "content": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-    "source": "Wired AI",
-    "author": "Amiee Flynn-Curran",
-    "published_date": "Wed, 23 Dec 2026 10:30:00 +0000",
+    "id": "MIT Technology Review_0fcd2028dd739acb",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "source": "MIT Technology Review",
+    "author": "James O'Donnell",
+    "published_date": "Mon, 21 Dec 2026 19:26:41 +0000",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
-      "artificial intelligence",
+      "Anthropic",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:31.805583"
-  },
-  {
-    "id": "Wired AI_4b1b47fd7d26266f",
-    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "source": "Wired AI",
-    "author": "Paresh Dave",
-    "published_date": "Mon, 21 Dec 2026 21:52:38 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "NVIDIA",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:31.805723"
+    "created_at": "2026-12-23T22:24:43.910381"
   },
   {
     "id": "arXiv AI_8a0ca15ad6803877",
@@ -478,24 +405,41 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953240"
+    "created_at": "2026-12-23T22:24:52.098210"
   },
   {
-    "id": "The Verge AI_8a15a5b3a86a5837",
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-    "content": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "source": "The Verge AI",
-    "author": "Lauren Feiner",
-    "published_date": "2026-12-21T18:05:26-05:00",
+    "id": "TechCrunch AI_5b4dd5c85efc11a7",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "content": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Tue, 22 Dec 2026 15:45:15 +0000",
     "importance_score": 6.2,
     "category": "tech",
     "keywords": [
-      "NVIDIA"
+      "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:30.820390"
+    "created_at": "2026-12-23T22:24:38.872519"
+  },
+  {
+    "id": "The Verge AI_ec3f7b2504483106",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and...",
+    "content": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and...",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "source": "The Verge AI",
+    "author": "Jess Weatherbed",
+    "published_date": "2026-12-22T08:27:18-05:00",
+    "importance_score": 6.2,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:39.880449"
   },
   {
     "id": "Google AI Blog_91a4d19ab6459f87",
@@ -512,109 +456,75 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:33.889897"
+    "created_at": "2026-12-23T22:24:43.024114"
   },
   {
-    "id": "TechCrunch AI_be71b326106c8888",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "id": "TechCrunch AI_6949a05d2c8f931b",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "content": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
     "source": "TechCrunch AI",
-    "author": "Julie Bort",
-    "published_date": "Mon, 21 Dec 2026 21:55:48 +0000",
+    "author": "Jagmeet Singh",
+    "published_date": "Tue, 22 Dec 2026 13:33:18 +0000",
     "importance_score": 6.0,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816784"
+    "created_at": "2026-12-23T22:24:38.872641"
   },
   {
-    "id": "TechCrunch AI_afd4a03213de14fa",
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "source": "TechCrunch AI",
-    "author": "Sarah Perez",
-    "published_date": "Mon, 21 Dec 2026 20:14:47 +0000",
+    "id": "OpenAI News_bcd06e8cd851fd1c",
+    "title": "Animating worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Wed, 23 Dec 2026 00:00:00 GMT",
     "importance_score": 6.0,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816922"
+    "created_at": "2026-12-23T22:24:46.194366"
   },
   {
-    "id": "TechCrunch AI_d3ed14b092715b2c",
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "content": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "source": "TechCrunch AI",
-    "author": "Sarah Perez",
-    "published_date": "Tue, 22 Dec 2026 21:13:30 +0000",
+    "id": "The Verge AI_4271099aba3f6b46",
+    "title": "Friend’s AI pendant is now $999 per month",
+    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices.",
+    "content": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "source": "The Verge AI",
+    "author": "Jess Weatherbed",
+    "published_date": "2026-12-23T09:03:21-05:00",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816426"
+    "created_at": "2026-12-23T22:24:39.880123"
   },
   {
-    "id": "TechCrunch AI_8b3743050b582c3f",
-    "title": "AI agents are asking questions about their consciousness",
-    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-    "content": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "source": "TechCrunch AI",
-    "author": "Amanda Silberling",
-    "published_date": "Tue, 22 Dec 2026 20:43:51 +0000",
+    "id": "The Verge AI_d2c6d6dfecb2fb2d",
+    "title": "This $99 phone has a vibe-codable OS",
+    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships...",
+    "content": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships...",
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "source": "The Verge AI",
+    "author": "Jess Weatherbed",
+    "published_date": "2026-12-23T05:39:56-05:00",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816500"
-  },
-  {
-    "id": "TechCrunch AI_d743440ea247a0e1",
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "content": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "source": "TechCrunch AI",
-    "author": "Sarah Perez",
-    "published_date": "Tue, 22 Dec 2026 16:41:50 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816553"
-  },
-  {
-    "id": "TechCrunch AI_7f8fbd8e1dbe4589",
-    "title": "Are we in the middle of the next crypto war?",
-    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-    "content": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "source": "TechCrunch AI",
-    "author": "Lucas Ropek",
-    "published_date": "Tue, 22 Dec 2026 15:00:00 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:29.816668"
+    "created_at": "2026-12-23T22:24:39.880268"
   },
   {
     "id": "The Verge AI_906b71cbf9f1ba0b",
@@ -631,7 +541,43 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:30.820220"
+    "created_at": "2026-12-23T22:24:39.880330"
+  },
+  {
+    "id": "Wired AI_788770a304390060",
+    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+    "content": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "source": "Wired AI",
+    "author": "Amiee Flynn-Curran",
+    "published_date": "Wed, 23 Dec 2026 10:30:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "artificial intelligence",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:40.873080"
+  },
+  {
+    "id": "Wired AI_4b1b47fd7d26266f",
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "source": "Wired AI",
+    "author": "Paresh Dave",
+    "published_date": "Mon, 21 Dec 2026 21:52:38 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "NVIDIA",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:40.873217"
   },
   {
     "id": "Google AI Blog_82fbf12594c0a7a0",
@@ -649,24 +595,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:33.889951"
+    "created_at": "2026-12-23T22:24:43.024168"
   },
   {
-    "id": "MIT Technology Review_4c6c2309bc2ae83a",
-    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.",
-    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.",
-    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "id": "MIT Technology Review_26d407c058616574",
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers.",
+    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers.",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
     "source": "MIT Technology Review",
     "author": "Thomas Macaulay",
-    "published_date": "Tue, 22 Dec 2026 13:10:00 +0000",
+    "published_date": "Wed, 23 Dec 2026 13:10:00 +0000",
     "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:34.908180"
+    "created_at": "2026-12-23T22:24:43.910174"
   },
   {
     "id": "arXiv AI_8fcf3cb29e734604",
@@ -684,7 +630,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.952924"
+    "created_at": "2026-12-23T22:24:52.097890"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -701,7 +647,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:39.866433"
+    "created_at": "2026-12-23T22:24:48.874982"
   },
   {
     "id": "Wired AI_b19febab8ac5c28d",
@@ -719,7 +665,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:31.805895"
+    "created_at": "2026-12-23T22:24:40.873380"
   },
   {
     "id": "Google AI Blog_bc5fc3da2f869742",
@@ -736,7 +682,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:33.889992"
+    "created_at": "2026-12-23T22:24:43.024210"
   },
   {
     "id": "arXiv AI_f16d08f5b73f453f",
@@ -754,7 +700,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953039"
+    "created_at": "2026-12-23T22:24:52.098001"
   },
   {
     "id": "arXiv AI_1f93616e918114b3",
@@ -771,7 +717,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953135"
+    "created_at": "2026-12-23T22:24:52.098104"
   },
   {
     "id": "arXiv AI_e7df491da0daf5d5",
@@ -788,7 +734,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953339"
+    "created_at": "2026-12-23T22:24:52.098295"
   },
   {
     "id": "arXiv AI_48553b90f1a39423",
@@ -805,7 +751,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953402"
+    "created_at": "2026-12-23T22:24:52.098356"
   },
   {
     "id": "arXiv AI_dd91b30244fa8ba6",
@@ -822,7 +768,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953593"
+    "created_at": "2026-12-23T22:24:52.098531"
   },
   {
     "id": "arXiv AI_a582091fa65ec91e",
@@ -839,7 +785,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953781"
+    "created_at": "2026-12-23T22:24:52.098708"
   },
   {
     "id": "arXiv ML_f4c19dfea919230b",
@@ -856,7 +802,7 @@
       "neural network"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.863726"
+    "created_at": "2026-12-23T22:24:52.962297"
   },
   {
     "id": "arXiv ML_38dc806ac07c7e73",
@@ -873,7 +819,7 @@
       "machine learning"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.864257"
+    "created_at": "2026-12-23T22:24:52.962799"
   },
   {
     "id": "arXiv ML_da2d57fa41c40d17",
@@ -890,7 +836,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.864347"
+    "created_at": "2026-12-23T22:24:52.962885"
+  },
+  {
+    "id": "TechCrunch AI_be71b326106c8888",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch AI",
+    "author": "Julie Bort",
+    "published_date": "Mon, 21 Dec 2026 21:55:48 +0000",
+    "importance_score": 5.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:38.872700"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -907,7 +870,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:33.889811"
+    "created_at": "2026-12-23T22:24:43.024026"
   },
   {
     "id": "OpenAI News_cc045cb74b81c506",
@@ -924,7 +887,7 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:37.108379"
+    "created_at": "2026-12-23T22:24:46.194762"
   },
   {
     "id": "arXiv AI_dd0daf1792d3ec36",
@@ -941,7 +904,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953494"
+    "created_at": "2026-12-23T22:24:52.098448"
   },
   {
     "id": "arXiv AI_b4fc78148201e8cf",
@@ -956,7 +919,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:42.953674"
+    "created_at": "2026-12-23T22:24:52.098610"
   },
   {
     "id": "arXiv ML_ce07aa113bf0e5b2",
@@ -973,7 +936,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.863823"
+    "created_at": "2026-12-23T22:24:52.962394"
   },
   {
     "id": "arXiv ML_41f87e12a57bfcec",
@@ -990,7 +953,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.864091"
+    "created_at": "2026-12-23T22:24:52.962634"
   },
   {
     "id": "arXiv ML_045b39034b93a9f3",
@@ -1005,7 +968,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.864180"
+    "created_at": "2026-12-23T22:24:52.962723"
   },
   {
     "id": "arXiv ML_3fc560ea6e6350e7",
@@ -1020,24 +983,75 @@
     "category": "research",
     "keywords": [],
     "sentiment": "negative",
-    "created_at": "2026-12-23T12:52:43.864420"
+    "created_at": "2026-12-23T22:24:52.962956"
   },
   {
-    "id": "The Verge AI_b9f5e4ea8444fb9d",
-    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patels show about big ideas and other problems. Im Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest...",
-    "content": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patels show about big ideas and other problems. Im Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest...",
-    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-    "source": "The Verge AI",
-    "author": "Greg Ott",
-    "published_date": "2026-12-21T10:00:00-05:00",
+    "id": "TechCrunch AI_d3ed14b092715b2c",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "content": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Tue, 22 Dec 2026 21:13:30 +0000",
     "importance_score": 5.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
-    "sentiment": "negative",
-    "created_at": "2026-12-23T12:52:30.820492"
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:38.872362"
+  },
+  {
+    "id": "TechCrunch AI_8b3743050b582c3f",
+    "title": "AI agents are asking questions about their consciousness",
+    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+    "content": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "source": "TechCrunch AI",
+    "author": "Amanda Silberling",
+    "published_date": "Tue, 22 Dec 2026 20:43:51 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:38.872418"
+  },
+  {
+    "id": "TechCrunch AI_d743440ea247a0e1",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "content": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Tue, 22 Dec 2026 16:41:50 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:38.872464"
+  },
+  {
+    "id": "TechCrunch AI_7f8fbd8e1dbe4589",
+    "title": "Are we in the middle of the next crypto war?",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "content": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "source": "TechCrunch AI",
+    "author": "Lucas Ropek",
+    "published_date": "Tue, 22 Dec 2026 15:00:00 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:38.872586"
   },
   {
     "id": "Wired AI_bd969831fc54ea92",
@@ -1054,7 +1068,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:31.805668"
+    "created_at": "2026-12-23T22:24:40.873162"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -1071,7 +1085,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:32.866084"
+    "created_at": "2026-12-23T22:24:41.905354"
+  },
+  {
+    "id": "MIT Technology Review_4c6c2309bc2ae83a",
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.",
+    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.",
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "source": "MIT Technology Review",
+    "author": "Thomas Macaulay",
+    "published_date": "Tue, 22 Dec 2026 13:10:00 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-23T22:24:43.910254"
   },
   {
     "id": "MIT Technology Review_a94b0b1728e7bd38",
@@ -1088,24 +1119,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:34.908244"
-  },
-  {
-    "id": "MIT Technology Review_4cadf122e055672f",
-    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that",
-    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that",
-    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-    "source": "MIT Technology Review",
-    "author": "Thomas Macaulay",
-    "published_date": "Mon, 21 Dec 2026 13:10:00 +0000",
-    "importance_score": 5.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-23T12:52:34.908394"
+    "created_at": "2026-12-23T22:24:43.910307"
   },
   {
     "id": "arXiv ML_95753d4f390eddfb",
@@ -1120,7 +1134,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:43.863645"
+    "created_at": "2026-12-23T22:24:52.962215"
   },
   {
     "id": "OpenAI News_dc9123d41e26a0cc",
@@ -1137,7 +1151,7 @@
       "GPT"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-23T12:52:37.108298"
+    "created_at": "2026-12-23T22:24:46.194624"
   },
   {
     "id": "Lobsters AI_f8e72312904c8987",
@@ -1154,7 +1168,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:49.179436"
+    "created_at": "2026-12-23T22:24:58.266747"
   },
   {
     "id": "Lobsters AI_638941b728dca32a",
@@ -1171,7 +1185,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:49.179484"
+    "created_at": "2026-12-23T22:24:58.266794"
   },
   {
     "id": "Wired AI_70bca97fbe92666c",
@@ -1188,58 +1202,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:31.805831"
+    "created_at": "2026-12-23T22:24:40.873329"
   },
   {
-    "id": "MIT Technology Review_0cc876cc45ce02d2",
-    "title": "The six worst technologies of 2026",
-    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying...",
-    "content": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying...",
-    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-    "source": "MIT Technology Review",
-    "author": "Antonio Regalado",
-    "published_date": "Mon, 21 Dec 2026 10:00:00 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:34.908458"
-  },
-  {
-    "id": "MIT Technology Review_c9fb555cfcc34d54",
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.",
-    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.",
-    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "id": "MIT Technology Review_4cadf122e055672f",
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that",
+    "content": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
     "source": "MIT Technology Review",
     "author": "Thomas Macaulay",
-    "published_date": "Fri, 18 Dec 2026 13:10:00 +0000",
+    "published_date": "Mon, 21 Dec 2026 13:10:00 +0000",
     "importance_score": 4.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:34.908517"
-  },
-  {
-    "id": "MIT Technology Review_fb2b07e1671e1369",
-    "title": "The shocking methane math of the data center boom",
-    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
-    "content": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
-    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "source": "MIT Technology Review",
-    "author": "James Temple",
-    "published_date": "Fri, 18 Dec 2026 10:00:00 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:34.908574"
+    "sentiment": "negative",
+    "created_at": "2026-12-23T22:24:43.910445"
   },
   {
     "id": "Lobsters AI_4903e7e3b4bc2eee",
@@ -1254,6 +1234,6 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T12:52:49.179573"
+    "created_at": "2026-12-23T22:24:58.266885"
   }
 ]
