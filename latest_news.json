@@ -1,23 +1,5 @@
 [
   {
-    "id": "TechCrunch AI_6d62e59f10c13c77",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "source": "TechCrunch AI",
-    "author": "Tim Fernholz",
-    "published_date": "Wed, 23 Dec 2026 18:51:10 +0000",
-    "importance_score": 7.9,
-    "category": "tech",
-    "keywords": [
-      "Anthropic",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872244"
-  },
-  {
     "id": "The Verge AI_4492a7e7b77d66c8",
     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing...",
@@ -33,7 +15,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:39.879980"
+    "created_at": "2026-12-24T04:06:06.844748"
   },
   {
     "id": "OpenAI News_c2892ed48c19b099",
@@ -51,7 +33,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:46.194490"
+    "created_at": "2026-12-24T04:06:13.076196"
   },
   {
     "id": "The Verge AI_bb59e5501951390e",
@@ -70,7 +52,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:39.880056"
+    "created_at": "2026-12-24T04:06:06.844803"
   },
   {
     "id": "DeepMind Blog_3510aa70d684e79c",
@@ -88,7 +70,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:44.956541"
+    "created_at": "2026-12-24T04:06:11.896375"
+  },
+  {
+    "id": "TechCrunch AI_6d62e59f10c13c77",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch AI",
+    "author": "Tim Fernholz",
+    "published_date": "Wed, 23 Dec 2026 18:51:10 +0000",
+    "importance_score": 7.4,
+    "category": "tech",
+    "keywords": [
+      "Anthropic",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-24T04:06:05.785604"
   },
   {
     "id": "The Verge AI_4c46606257a24733",
@@ -107,7 +107,25 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-23T22:24:39.880383"
+    "created_at": "2026-12-24T04:06:06.845072"
+  },
+  {
+    "id": "OpenAI News_c055e350d36b08ce",
+    "title": "A Sonnet for Another Machine",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "importance_score": 7.2,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-24T04:06:13.076109"
   },
   {
     "id": "OpenAI News_daddcdbacd75cf11",
@@ -125,25 +143,7 @@
       "ChatGPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:46.194433"
-  },
-  {
-    "id": "OpenAI News_7989cff2c7dd1274",
-    "title": "Opening an OpenAI Office in Canada",
-    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "content": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Tue, 22 Dec 2026 00:00:00 GMT",
-    "importance_score": 7.2,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:46.194535"
+    "created_at": "2026-12-24T04:06:13.076152"
   },
   {
     "id": "The Verge AI_756561a0c5cc55de",
@@ -160,7 +160,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:39.880220"
+    "created_at": "2026-12-24T04:06:06.844936"
   },
   {
     "id": "TechCrunch AI_d6a049a6adeb6c11",
@@ -177,7 +177,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872172"
+    "created_at": "2026-12-24T04:06:05.785547"
   },
   {
     "id": "OpenAI News_5af2a6d059d6d19f",
@@ -196,7 +196,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:46.194664"
+    "created_at": "2026-12-24T04:06:13.076331"
   },
   {
     "id": "OpenAI News_303dc556e7c4c401",
@@ -215,24 +215,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:46.194722"
-  },
-  {
-    "id": "TechCrunch AI_7159fac2d307ae40",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "content": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "source": "TechCrunch AI",
-    "author": "Sarah Perez",
-    "published_date": "Wed, 23 Dec 2026 16:43:29 +0000",
-    "importance_score": 6.7,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872299"
+    "created_at": "2026-12-24T04:06:13.076408"
   },
   {
     "id": "The Verge AI_1532051a9cbb409d",
@@ -249,7 +232,25 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:39.880173"
+    "created_at": "2026-12-24T04:06:06.844896"
+  },
+  {
+    "id": "OpenAI News_7989cff2c7dd1274",
+    "title": "Opening an OpenAI Office in Canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "content": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "importance_score": 6.7,
+    "category": "tech",
+    "keywords": [
+      "OpenAI",
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-24T04:06:13.076231"
   },
   {
     "id": "OpenAI News_1bf91728f257b941",
@@ -267,25 +268,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-23T22:24:46.194580"
-  },
-  {
-    "id": "OpenAI News_f2c7e06491034070",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "content": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Fri, 18 Dec 2026 11:30:00 GMT",
-    "importance_score": 6.7,
-    "category": "tech",
-    "keywords": [
-      "OpenAI",
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:46.194815"
+    "created_at": "2026-12-24T04:06:13.076265"
   },
   {
     "id": "arXiv ML_4496f6207974df29",
@@ -302,7 +285,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962559"
+    "created_at": "2026-12-24T04:06:19.882082"
   },
   {
     "id": "Wired AI_f621d51e4e51344b",
@@ -320,7 +303,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:40.873277"
+    "created_at": "2026-12-24T04:06:07.787993"
   },
   {
     "id": "Wired AI_b6874671a9adc50d",
@@ -338,7 +321,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:40.873430"
+    "created_at": "2026-12-24T04:06:07.788122"
   },
   {
     "id": "arXiv ML_543e3ffb6959a880",
@@ -355,24 +338,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962485"
-  },
-  {
-    "id": "MIT Technology Review_18f0097610132f94",
-    "title": "The problem with crop-based jet fuel",
-    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.",
-    "content": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.",
-    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-    "source": "MIT Technology Review",
-    "author": "Casey Crownhart",
-    "published_date": "Wed, 23 Dec 2026 17:00:00 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "negative",
-    "created_at": "2026-12-23T22:24:43.910073"
+    "created_at": "2026-12-24T04:06:19.882028"
   },
   {
     "id": "MIT Technology Review_0fcd2028dd739acb",
@@ -390,7 +356,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:43.910381"
+    "created_at": "2026-12-24T04:06:10.799933"
   },
   {
     "id": "arXiv AI_8a0ca15ad6803877",
@@ -405,7 +371,24 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098210"
+    "created_at": "2026-12-24T04:06:19.032612"
+  },
+  {
+    "id": "TechCrunch AI_7159fac2d307ae40",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "content": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "source": "TechCrunch AI",
+    "author": "Sarah Perez",
+    "published_date": "Wed, 23 Dec 2026 16:43:29 +0000",
+    "importance_score": 6.2,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-24T04:06:05.785684"
   },
   {
     "id": "TechCrunch AI_5b4dd5c85efc11a7",
@@ -422,7 +405,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872519"
+    "created_at": "2026-12-24T04:06:05.785873"
   },
   {
     "id": "The Verge AI_ec3f7b2504483106",
@@ -439,7 +422,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:39.880449"
+    "created_at": "2026-12-24T04:06:06.845133"
   },
   {
     "id": "Google AI Blog_91a4d19ab6459f87",
@@ -456,7 +439,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:43.024114"
+    "created_at": "2026-12-24T04:06:09.939115"
   },
   {
     "id": "TechCrunch AI_6949a05d2c8f931b",
@@ -473,24 +456,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872641"
+    "created_at": "2026-12-24T04:06:05.785955"
   },
   {
-    "id": "OpenAI News_bcd06e8cd851fd1c",
-    "title": "Animating worlds",
-    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-    "url": "https://openai.com/index/animating-worlds",
-    "source": "OpenAI News",
-    "author": "",
-    "published_date": "Wed, 23 Dec 2026 00:00:00 GMT",
-    "importance_score": 6.0,
+    "id": "TechCrunch AI_67febf77c8f4a522",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "content": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "source": "TechCrunch AI",
+    "author": "Zack Whittaker",
+    "published_date": "Wed, 23 Dec 2026 18:12:10 +0000",
+    "importance_score": 5.9,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:46.194366"
+    "created_at": "2026-12-24T04:06:05.785643"
   },
   {
     "id": "The Verge AI_4271099aba3f6b46",
@@ -507,7 +490,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:39.880123"
+    "created_at": "2026-12-24T04:06:06.844854"
   },
   {
     "id": "The Verge AI_d2c6d6dfecb2fb2d",
@@ -524,24 +507,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:39.880268"
-  },
-  {
-    "id": "The Verge AI_906b71cbf9f1ba0b",
-    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
-    "content": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-    "source": "The Verge AI",
-    "author": "Stevie Bonifield",
-    "published_date": "2026-12-22T17:54:35-05:00",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:39.880330"
+    "created_at": "2026-12-24T04:06:06.844977"
   },
   {
     "id": "Wired AI_788770a304390060",
@@ -559,7 +525,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:40.873080"
+    "created_at": "2026-12-24T04:06:07.787841"
   },
   {
     "id": "Wired AI_4b1b47fd7d26266f",
@@ -577,7 +543,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:40.873217"
+    "created_at": "2026-12-24T04:06:07.787950"
   },
   {
     "id": "Google AI Blog_82fbf12594c0a7a0",
@@ -595,7 +561,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:43.024168"
+    "created_at": "2026-12-24T04:06:09.939159"
+  },
+  {
+    "id": "MIT Technology Review_18f0097610132f94",
+    "title": "The problem with crop-based jet fuel",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.",
+    "content": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.",
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "source": "MIT Technology Review",
+    "author": "Casey Crownhart",
+    "published_date": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "negative",
+    "created_at": "2026-12-24T04:06:10.799684"
   },
   {
     "id": "MIT Technology Review_26d407c058616574",
@@ -612,7 +595,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:43.910174"
+    "created_at": "2026-12-24T04:06:10.799764"
   },
   {
     "id": "arXiv AI_8fcf3cb29e734604",
@@ -630,7 +613,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.097890"
+    "created_at": "2026-12-24T04:06:19.032389"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -647,7 +630,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:48.874982"
+    "created_at": "2026-12-24T04:06:15.817764"
   },
   {
     "id": "Wired AI_b19febab8ac5c28d",
@@ -665,7 +648,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:40.873380"
+    "created_at": "2026-12-24T04:06:07.788073"
   },
   {
     "id": "Google AI Blog_bc5fc3da2f869742",
@@ -682,7 +665,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:43.024210"
+    "created_at": "2026-12-24T04:06:09.939191"
   },
   {
     "id": "arXiv AI_f16d08f5b73f453f",
@@ -700,7 +683,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098001"
+    "created_at": "2026-12-24T04:06:19.032475"
   },
   {
     "id": "arXiv AI_1f93616e918114b3",
@@ -717,7 +700,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098104"
+    "created_at": "2026-12-24T04:06:19.032535"
   },
   {
     "id": "arXiv AI_e7df491da0daf5d5",
@@ -734,7 +717,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098295"
+    "created_at": "2026-12-24T04:06:19.032675"
   },
   {
     "id": "arXiv AI_48553b90f1a39423",
@@ -751,7 +734,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098356"
+    "created_at": "2026-12-24T04:06:19.032721"
   },
   {
     "id": "arXiv AI_dd91b30244fa8ba6",
@@ -768,7 +751,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098531"
+    "created_at": "2026-12-24T04:06:19.032851"
   },
   {
     "id": "arXiv AI_a582091fa65ec91e",
@@ -785,7 +768,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098708"
+    "created_at": "2026-12-24T04:06:19.032979"
   },
   {
     "id": "arXiv ML_f4c19dfea919230b",
@@ -802,7 +785,7 @@
       "neural network"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962297"
+    "created_at": "2026-12-24T04:06:19.881884"
   },
   {
     "id": "arXiv ML_38dc806ac07c7e73",
@@ -819,7 +802,7 @@
       "machine learning"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962799"
+    "created_at": "2026-12-24T04:06:19.882274"
   },
   {
     "id": "arXiv ML_da2d57fa41c40d17",
@@ -836,24 +819,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962885"
-  },
-  {
-    "id": "TechCrunch AI_be71b326106c8888",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "source": "TechCrunch AI",
-    "author": "Julie Bort",
-    "published_date": "Mon, 21 Dec 2026 21:55:48 +0000",
-    "importance_score": 5.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872700"
+    "created_at": "2026-12-24T04:06:19.882339"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -870,7 +836,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:43.024026"
+    "created_at": "2026-12-24T04:06:09.939046"
+  },
+  {
+    "id": "OpenAI News_bcd06e8cd851fd1c",
+    "title": "Animating worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI News",
+    "author": "",
+    "published_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "importance_score": 5.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-24T04:06:13.076050"
   },
   {
     "id": "OpenAI News_cc045cb74b81c506",
@@ -887,7 +870,7 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:46.194762"
+    "created_at": "2026-12-24T04:06:13.076364"
   },
   {
     "id": "arXiv AI_dd0daf1792d3ec36",
@@ -904,7 +887,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098448"
+    "created_at": "2026-12-24T04:06:19.032790"
   },
   {
     "id": "arXiv AI_b4fc78148201e8cf",
@@ -919,7 +902,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.098610"
+    "created_at": "2026-12-24T04:06:19.032910"
   },
   {
     "id": "arXiv ML_ce07aa113bf0e5b2",
@@ -936,7 +919,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962394"
+    "created_at": "2026-12-24T04:06:19.881959"
   },
   {
     "id": "arXiv ML_41f87e12a57bfcec",
@@ -953,7 +936,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962634"
+    "created_at": "2026-12-24T04:06:19.882150"
   },
   {
     "id": "arXiv ML_045b39034b93a9f3",
@@ -968,7 +951,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962723"
+    "created_at": "2026-12-24T04:06:19.882217"
   },
   {
     "id": "arXiv ML_3fc560ea6e6350e7",
@@ -983,7 +966,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "negative",
-    "created_at": "2026-12-23T22:24:52.962956"
+    "created_at": "2026-12-24T04:06:19.882394"
   },
   {
     "id": "TechCrunch AI_d3ed14b092715b2c",
@@ -1000,7 +983,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872362"
+    "created_at": "2026-12-24T04:06:05.785732"
   },
   {
     "id": "TechCrunch AI_8b3743050b582c3f",
@@ -1017,7 +1000,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872418"
+    "created_at": "2026-12-24T04:06:05.785776"
   },
   {
     "id": "TechCrunch AI_d743440ea247a0e1",
@@ -1034,7 +1017,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872464"
+    "created_at": "2026-12-24T04:06:05.785811"
   },
   {
     "id": "TechCrunch AI_7f8fbd8e1dbe4589",
@@ -1051,7 +1034,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:38.872586"
+    "created_at": "2026-12-24T04:06:05.785914"
+  },
+  {
+    "id": "The Verge AI_906b71cbf9f1ba0b",
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+    "content": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "source": "The Verge AI",
+    "author": "Stevie Bonifield",
+    "published_date": "2026-12-22T17:54:35-05:00",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-24T04:06:06.845028"
   },
   {
     "id": "Wired AI_bd969831fc54ea92",
@@ -1068,7 +1068,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:40.873162"
+    "created_at": "2026-12-24T04:06:07.787907"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -1085,7 +1085,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:41.905354"
+    "created_at": "2026-12-24T04:06:08.820749"
   },
   {
     "id": "MIT Technology Review_4c6c2309bc2ae83a",
@@ -1102,7 +1102,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:43.910254"
+    "created_at": "2026-12-24T04:06:10.799829"
   },
   {
     "id": "MIT Technology Review_a94b0b1728e7bd38",
@@ -1119,7 +1119,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:43.910307"
+    "created_at": "2026-12-24T04:06:10.799873"
   },
   {
     "id": "arXiv ML_95753d4f390eddfb",
@@ -1134,7 +1134,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:52.962215"
+    "created_at": "2026-12-24T04:06:19.881821"
   },
   {
     "id": "OpenAI News_dc9123d41e26a0cc",
@@ -1151,7 +1151,7 @@
       "GPT"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-23T22:24:46.194624"
+    "created_at": "2026-12-24T04:06:13.076300"
   },
   {
     "id": "Lobsters AI_f8e72312904c8987",
@@ -1168,7 +1168,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:58.266747"
+    "created_at": "2026-12-24T04:06:24.956662"
   },
   {
     "id": "Lobsters AI_638941b728dca32a",
@@ -1185,7 +1185,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:58.266794"
+    "created_at": "2026-12-24T04:06:24.956700"
   },
   {
     "id": "Wired AI_70bca97fbe92666c",
@@ -1202,7 +1202,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:40.873329"
+    "created_at": "2026-12-24T04:06:07.788034"
   },
   {
     "id": "MIT Technology Review_4cadf122e055672f",
@@ -1219,7 +1219,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-23T22:24:43.910445"
+    "created_at": "2026-12-24T04:06:10.799984"
   },
   {
     "id": "Lobsters AI_4903e7e3b4bc2eee",
@@ -1234,6 +1234,6 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-23T22:24:58.266885"
+    "created_at": "2026-12-24T04:06:24.956771"
   }
 ]
