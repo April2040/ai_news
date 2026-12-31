@@ -14,7 +14,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.552363"
+    "created_at": "2026-12-31T04:20:00.425911"
   },
   {
     "id": "The Verge AI_5d65f27494edffd8",
@@ -31,7 +31,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:45.523499"
+    "created_at": "2026-12-31T04:20:01.417549"
   },
   {
     "id": "The Verge AI_5970208df86aa470",
@@ -48,7 +48,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:45.523745"
+    "created_at": "2026-12-31T04:20:01.417736"
   },
   {
     "id": "Google AI Blog_f42928016eda9144",
@@ -65,7 +65,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:48.623368"
+    "created_at": "2026-12-31T04:20:04.548752"
   },
   {
     "id": "OpenAI News_c2892ed48c19b099",
@@ -83,25 +83,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:52.048473"
-  },
-  {
-    "id": "Lobsters AI_ddfafe08a78314f9",
-    "title": "The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC",
-    "summary": "The following cryptographic algorithms are affected: DSA (Digital Signature Algorithm) Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) Elliptic Curve Pairing-based cryptography Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC...",
-    "content": "The following cryptographic algorithms are affected: DSA (Digital Signature Algorithm) Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) Elliptic Curve Pairing-based cryptography Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC...",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-    "source": "Lobsters AI",
-    "author": "nsa.gov by zkpotato",
-    "published_date": "Wed, 30 Dec 2026 16:46:17 -0600",
-    "importance_score": 7.2,
-    "category": "tech",
-    "keywords": [
-      "AI",
-      "LLM"
-    ],
-    "sentiment": "positive",
-    "created_at": "2026-12-30T23:05:04.139231"
+    "created_at": "2026-12-31T04:20:07.805697"
   },
   {
     "id": "DeepMind Blog_3510aa70d684e79c",
@@ -119,7 +101,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:50.586574"
+    "created_at": "2026-12-31T04:20:06.582647"
   },
   {
     "id": "Google AI Blog_9dab7fd58cf454ec",
@@ -136,7 +118,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:48.623297"
+    "created_at": "2026-12-31T04:20:04.548704"
   },
   {
     "id": "The Verge AI_cb4b0d15693080fb",
@@ -154,7 +136,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:45.523598"
+    "created_at": "2026-12-31T04:20:01.417631"
   },
   {
     "id": "Wired AI_d59e9a19eba7cee4",
@@ -171,7 +153,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495799"
+    "created_at": "2026-12-31T04:20:02.416863"
   },
   {
     "id": "arXiv ML_b54cc04475585f0c",
@@ -188,7 +170,7 @@
       "machine learning"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.656243"
+    "created_at": "2026-12-31T04:20:14.540847"
   },
   {
     "id": "OpenAI News_5af2a6d059d6d19f",
@@ -207,7 +189,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:52.048726"
+    "created_at": "2026-12-31T04:20:07.805860"
   },
   {
     "id": "OpenAI News_303dc556e7c4c401",
@@ -226,7 +208,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:52.048891"
+    "created_at": "2026-12-31T04:20:07.805956"
   },
   {
     "id": "TechCrunch AI_8a881b1d4823d9d0",
@@ -245,7 +227,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.553009"
+    "created_at": "2026-12-31T04:20:00.426346"
   },
   {
     "id": "OpenAI News_c055e350d36b08ce",
@@ -263,7 +245,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:52.048320"
+    "created_at": "2026-12-31T04:20:07.805594"
   },
   {
     "id": "OpenAI News_daddcdbacd75cf11",
@@ -281,7 +263,7 @@
       "ChatGPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:52.048395"
+    "created_at": "2026-12-31T04:20:07.805643"
   },
   {
     "id": "OpenAI News_7989cff2c7dd1274",
@@ -299,7 +281,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:52.048537"
+    "created_at": "2026-12-31T04:20:07.805735"
   },
   {
     "id": "OpenAI News_1bf91728f257b941",
@@ -317,7 +299,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-30T23:04:52.048601"
+    "created_at": "2026-12-31T04:20:07.805774"
   },
   {
     "id": "arXiv AI_f675e8348a9371fc",
@@ -334,7 +316,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:57.698157"
+    "created_at": "2026-12-31T04:20:13.590905"
   },
   {
     "id": "The Verge AI_8fe723e7d955e505",
@@ -351,7 +333,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:45.524022"
+    "created_at": "2026-12-31T04:20:01.417915"
   },
   {
     "id": "MIT Technology Review_b1fe0b2b85d3002e",
@@ -370,24 +352,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:49.540958"
-  },
-  {
-    "id": "TechCrunch AI_2ef0d45f419324de",
-    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-    "content": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "source": "TechCrunch AI",
-    "author": "Connie Loizos",
-    "published_date": "Wed, 30 Dec 2026 00:02:26 +0000",
-    "importance_score": 6.5,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.552449"
+    "created_at": "2026-12-31T04:20:05.464568"
   },
   {
     "id": "arXiv ML_a2cdbf6838a8af75",
@@ -404,7 +369,7 @@
       "artificial intelligence"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.656034"
+    "created_at": "2026-12-31T04:20:14.540705"
   },
   {
     "id": "TechCrunch AI_6f0427401e74131f",
@@ -422,7 +387,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.552625"
+    "created_at": "2026-12-31T04:20:00.426115"
   },
   {
     "id": "arXiv ML_e86cc67083650885",
@@ -439,7 +404,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.656846"
+    "created_at": "2026-12-31T04:20:14.541266"
   },
   {
     "id": "Lobsters AI_b9e07c73aeeff639",
@@ -456,7 +421,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:05:04.139308"
+    "created_at": "2026-12-31T04:20:19.863760"
+  },
+  {
+    "id": "TechCrunch AI_2ef0d45f419324de",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "content": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "source": "TechCrunch AI",
+    "author": "Connie Loizos",
+    "published_date": "Wed, 30 Dec 2026 00:02:26 +0000",
+    "importance_score": 6.0,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-31T04:20:00.425976"
   },
   {
     "id": "The Verge AI_eab27bc425a0683e",
@@ -473,24 +455,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:45.523855"
-  },
-  {
-    "id": "TechCrunch AI_be8fc5658cb8c56b",
-    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-    "content": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-    "source": "TechCrunch AI",
-    "author": "Zack Whittaker",
-    "published_date": "Tue, 29 Dec 2026 23:23:56 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.552526"
+    "created_at": "2026-12-31T04:20:01.417801"
   },
   {
     "id": "The Verge AI_679a2d973f0eac20",
@@ -507,7 +472,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:45.523671"
+    "created_at": "2026-12-31T04:20:01.417683"
   },
   {
     "id": "Wired AI_82eb1742cd6a01f0",
@@ -524,7 +489,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495393"
+    "created_at": "2026-12-31T04:20:02.416620"
   },
   {
     "id": "MIT Technology Review_370344107edaffc6",
@@ -541,7 +506,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:49.540378"
+    "created_at": "2026-12-31T04:20:05.464244"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -558,7 +523,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:54.528987"
+    "created_at": "2026-12-31T04:20:10.511372"
   },
   {
     "id": "Wired AI_087bac7326ac34fd",
@@ -575,7 +540,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495878"
+    "created_at": "2026-12-31T04:20:02.416910"
   },
   {
     "id": "arXiv AI_ffdf225c84283346",
@@ -592,7 +557,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:57.697521"
+    "created_at": "2026-12-31T04:20:13.590524"
   },
   {
     "id": "arXiv AI_dbffe613d3d4e742",
@@ -610,7 +575,7 @@
       "LLM"
     ],
     "sentiment": "positive",
-    "created_at": "2026-12-30T23:04:57.697791"
+    "created_at": "2026-12-31T04:20:13.590685"
   },
   {
     "id": "arXiv AI_d43de24b8a42deb7",
@@ -628,7 +593,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:57.697928"
+    "created_at": "2026-12-31T04:20:13.590763"
   },
   {
     "id": "arXiv ML_06b6ed166d6dc969",
@@ -646,7 +611,7 @@
       "transformer"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.655740"
+    "created_at": "2026-12-31T04:20:14.540530"
   },
   {
     "id": "arXiv ML_9cca8bff1212ef25",
@@ -663,7 +628,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.656609"
+    "created_at": "2026-12-31T04:20:14.541116"
   },
   {
     "id": "Wired AI_2d38d48b99c43ebf",
@@ -681,7 +646,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495465"
+    "created_at": "2026-12-31T04:20:02.416670"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -698,7 +663,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:48.623463"
+    "created_at": "2026-12-31T04:20:04.548817"
   },
   {
     "id": "OpenAI News_cc045cb74b81c506",
@@ -715,7 +680,7 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:52.048808"
+    "created_at": "2026-12-31T04:20:07.805904"
   },
   {
     "id": "arXiv AI_76a7f2ffc805751a",
@@ -732,7 +697,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:57.697004"
+    "created_at": "2026-12-31T04:20:13.590175"
   },
   {
     "id": "arXiv AI_93ead41220b22a73",
@@ -749,7 +714,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:57.697141"
+    "created_at": "2026-12-31T04:20:13.590267"
   },
   {
     "id": "arXiv AI_c15013fabcdbd683",
@@ -766,7 +731,7 @@
       "LLM"
     ],
     "sentiment": "positive",
-    "created_at": "2026-12-30T23:04:57.697274"
+    "created_at": "2026-12-31T04:20:13.590359"
   },
   {
     "id": "arXiv AI_91677e02617244ed",
@@ -783,7 +748,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:57.697647"
+    "created_at": "2026-12-31T04:20:13.590610"
   },
   {
     "id": "arXiv AI_4e98e47c47cb2b05",
@@ -800,7 +765,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:57.698051"
+    "created_at": "2026-12-31T04:20:13.590836"
   },
   {
     "id": "arXiv ML_3cbb6ae0b1dd7c3d",
@@ -817,7 +782,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.656143"
+    "created_at": "2026-12-31T04:20:14.540780"
   },
   {
     "id": "arXiv ML_0a2bddede9537bc9",
@@ -832,7 +797,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.656368"
+    "created_at": "2026-12-31T04:20:14.540933"
   },
   {
     "id": "arXiv ML_9c9e3ef6611774b5",
@@ -849,7 +814,7 @@
       "neural network"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.656495"
+    "created_at": "2026-12-31T04:20:14.541036"
   },
   {
     "id": "arXiv ML_b032bebab8c15814",
@@ -866,7 +831,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.656707"
+    "created_at": "2026-12-31T04:20:14.541181"
+  },
+  {
+    "id": "TechCrunch AI_be8fc5658cb8c56b",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "content": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "source": "TechCrunch AI",
+    "author": "Zack Whittaker",
+    "published_date": "Tue, 29 Dec 2026 23:23:56 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-31T04:20:00.426044"
   },
   {
     "id": "TechCrunch AI_75f7025a5ebc52ea",
@@ -883,7 +865,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.552716"
+    "created_at": "2026-12-31T04:20:00.426175"
   },
   {
     "id": "The Verge AI_c4336c43c35f7dbe",
@@ -900,7 +882,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:45.523927"
+    "created_at": "2026-12-31T04:20:01.417849"
   },
   {
     "id": "Wired AI_2624fa19e6668e97",
@@ -917,7 +899,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495528"
+    "created_at": "2026-12-31T04:20:02.416709"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -934,7 +916,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:47.563802"
+    "created_at": "2026-12-31T04:20:03.443505"
   },
   {
     "id": "MIT Technology Review_d0daca3f3983c397",
@@ -951,7 +933,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:49.540503"
+    "created_at": "2026-12-31T04:20:05.464328"
   },
   {
     "id": "arXiv AI_cf0b10a748c89707",
@@ -966,7 +948,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:57.697400"
+    "created_at": "2026-12-31T04:20:13.590444"
   },
   {
     "id": "arXiv ML_d740a9904e14b6b4",
@@ -981,7 +963,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:58.655906"
+    "created_at": "2026-12-31T04:20:14.540619"
   },
   {
     "id": "MIT Technology Review_6c8c94a9a692ff00",
@@ -996,7 +978,7 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:49.540597"
+    "created_at": "2026-12-31T04:20:05.464390"
   },
   {
     "id": "OpenAI News_bcd06e8cd851fd1c",
@@ -1013,7 +995,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:52.048241"
+    "created_at": "2026-12-31T04:20:07.805540"
   },
   {
     "id": "OpenAI News_dc9123d41e26a0cc",
@@ -1030,7 +1012,7 @@
       "GPT"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-30T23:04:52.048665"
+    "created_at": "2026-12-31T04:20:07.805814"
   },
   {
     "id": "TechCrunch AI_293226819bc94da6",
@@ -1047,7 +1029,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.552822"
+    "created_at": "2026-12-31T04:20:00.426231"
   },
   {
     "id": "TechCrunch AI_2d3dd10d3b397bcb",
@@ -1064,7 +1046,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.552911"
+    "created_at": "2026-12-31T04:20:00.426281"
   },
   {
     "id": "Wired AI_ae45a5d413056e25",
@@ -1081,7 +1063,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495584"
+    "created_at": "2026-12-31T04:20:02.416743"
   },
   {
     "id": "Wired AI_c082956eec79d6cd",
@@ -1098,7 +1080,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495643"
+    "created_at": "2026-12-31T04:20:02.416778"
   },
   {
     "id": "Wired AI_4883e26d5dd2dcd8",
@@ -1115,7 +1097,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495702"
+    "created_at": "2026-12-31T04:20:02.416813"
   },
   {
     "id": "Wired AI_4fe1953207ff8013",
@@ -1132,7 +1114,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:46.495944"
+    "created_at": "2026-12-31T04:20:02.416946"
   },
   {
     "id": "MIT Technology Review_1a8bba3f948af9ad",
@@ -1149,7 +1131,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:49.540693"
+    "created_at": "2026-12-31T04:20:05.464453"
   },
   {
     "id": "MIT Technology Review_5977c2870970860e",
@@ -1166,7 +1148,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:49.540844"
+    "created_at": "2026-12-31T04:20:05.464510"
   },
   {
     "id": "MIT Technology Review_18f0097610132f94",
@@ -1183,7 +1165,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2026-12-30T23:04:49.541046"
+    "created_at": "2026-12-31T04:20:05.464623"
   },
   {
     "id": "Ars Technica_a38970299c8aaa60",
@@ -1200,7 +1182,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:47.563678"
+    "created_at": "2026-12-31T04:20:03.443428"
   },
   {
     "id": "TechCrunch AI_1e78b139f3ff1868",
@@ -1217,7 +1199,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:44.553098"
+    "created_at": "2026-12-31T04:20:00.426404"
   },
   {
     "id": "The Verge AI_db46c7bd67466cd5",
@@ -1234,7 +1216,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:04:45.524116"
+    "created_at": "2026-12-31T04:20:01.417979"
   },
   {
     "id": "Lobsters AI_7b6c514990cc59f3",
@@ -1252,7 +1234,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:05:04.139486"
+    "created_at": "2026-12-31T04:20:19.863891"
   },
   {
     "id": "Lobsters AI_d862e91d4d274748",
@@ -1269,7 +1251,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:05:04.139426"
+    "created_at": "2026-12-31T04:20:19.863851"
   },
   {
     "id": "Lobsters AI_f8e72312904c8987",
@@ -1286,6 +1268,23 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2026-12-30T23:05:04.139546"
+    "created_at": "2026-12-31T04:20:19.863929"
+  },
+  {
+    "id": "Lobsters AI_638941b728dca32a",
+    "title": "Investigating Pangram's false positives and building my own AI detector",
+    "summary": "Comments",
+    "content": "Comments",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "source": "Lobsters AI",
+    "author": "xda-developers.com via pl",
+    "published_date": "Tue, 22 Dec 2026 04:13:44 -0600",
+    "importance_score": 4.5,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2026-12-31T04:20:19.863960"
   }
 ]
