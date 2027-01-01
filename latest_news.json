@@ -8,48 +8,33 @@
     "source": "TechCrunch AI",
     "author": "TechCrunch Staff",
     "published_date": "Thu, 31 Dec 2026 18:30:00 +0000",
-    "importance_score": 8.4,
+    "importance_score": 7.9,
     "category": "tech",
     "keywords": [
       "OpenAI",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.663601"
+    "created_at": "2027-01-01T22:59:51.403378"
   },
   {
-    "id": "TechCrunch AI_516f484129349255",
-    "title": "How to get the AI pop-ups in your Google Docs to go away",
-    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-    "content": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-    "source": "TechCrunch AI",
-    "author": "Amanda Silberling",
-    "published_date": "Wed, 30 Dec 2026 15:27:00 +0000",
-    "importance_score": 7.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.663649"
-  },
-  {
-    "id": "The Verge AI_5d65f27494edffd8",
-    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the...",
-    "content": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the...",
-    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "id": "The Verge AI_290a8afebae4762c",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and...",
+    "content": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and...",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
     "source": "The Verge AI",
-    "author": "Jess Weatherbed",
-    "published_date": "2026-12-30T09:28:47-05:00",
-    "importance_score": 7.4,
+    "author": "Emma Roth",
+    "published_date": "2027-01-01T11:56:47-05:00",
+    "importance_score": 7.6000000000000005,
     "category": "tech",
     "keywords": [
+      "Anthropic",
+      "Claude",
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.657038"
+    "created_at": "2027-01-01T22:59:52.401189"
   },
   {
     "id": "OpenAI News_c2892ed48c19b099",
@@ -67,7 +52,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:09.990809"
+    "created_at": "2027-01-01T22:59:58.806765"
   },
   {
     "id": "DeepMind Blog_3510aa70d684e79c",
@@ -85,7 +70,41 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:08.688435"
+    "created_at": "2027-01-01T22:59:57.546867"
+  },
+  {
+    "id": "TechCrunch AI_516f484129349255",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "content": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source": "TechCrunch AI",
+    "author": "Amanda Silberling",
+    "published_date": "Wed, 30 Dec 2026 15:27:00 +0000",
+    "importance_score": 6.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2027-01-01T22:59:51.403420"
+  },
+  {
+    "id": "The Verge AI_5d65f27494edffd8",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the...",
+    "content": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the...",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "source": "The Verge AI",
+    "author": "Jess Weatherbed",
+    "published_date": "2026-12-30T09:28:47-05:00",
+    "importance_score": 6.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2027-01-01T22:59:52.401354"
   },
   {
     "id": "Wired AI_d59e9a19eba7cee4",
@@ -102,7 +121,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:04.593062"
+    "created_at": "2027-01-01T22:59:53.408997"
   },
   {
     "id": "Google AI Blog_f42928016eda9144",
@@ -119,7 +138,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:06.730484"
+    "created_at": "2027-01-01T22:59:55.529779"
   },
   {
     "id": "OpenAI News_5af2a6d059d6d19f",
@@ -138,7 +157,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:09.990978"
+    "created_at": "2027-01-01T22:59:58.806927"
   },
   {
     "id": "OpenAI News_303dc556e7c4c401",
@@ -157,7 +176,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:09.991072"
+    "created_at": "2027-01-01T22:59:58.807014"
   },
   {
     "id": "The Verge AI_5970208df86aa470",
@@ -174,7 +193,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.657199"
+    "created_at": "2027-01-01T22:59:52.401500"
   },
   {
     "id": "OpenAI News_c055e350d36b08ce",
@@ -192,7 +211,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:09.990674"
+    "created_at": "2027-01-01T22:59:58.806663"
   },
   {
     "id": "OpenAI News_daddcdbacd75cf11",
@@ -210,7 +229,7 @@
       "ChatGPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:09.990745"
+    "created_at": "2027-01-01T22:59:58.806714"
   },
   {
     "id": "OpenAI News_7989cff2c7dd1274",
@@ -228,7 +247,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:09.990854"
+    "created_at": "2027-01-01T22:59:58.806805"
   },
   {
     "id": "OpenAI News_1bf91728f257b941",
@@ -246,7 +265,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2027-01-01T14:10:09.990897"
+    "created_at": "2027-01-01T22:59:58.806850"
   },
   {
     "id": "Google AI Blog_9dab7fd58cf454ec",
@@ -263,7 +282,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:06.730431"
+    "created_at": "2027-01-01T22:59:55.529724"
   },
   {
     "id": "arXiv AI_e659d396d05c32c3",
@@ -280,41 +299,41 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:15.890636"
+    "created_at": "2027-01-01T23:00:04.598604"
   },
   {
-    "id": "The Verge AI_a1861aa5329f0da2",
-    "title": "Meet the new tech laws of 2027",
-    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
-    "content": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
-    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "id": "TechCrunch AI_94b30ac963f1136b",
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "content": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source": "TechCrunch AI",
+    "author": "Aisha Malik",
+    "published_date": "Fri, 01 Jan 2027 18:00:00 +0000",
+    "importance_score": 6.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2027-01-01T22:59:51.403261"
+  },
+  {
+    "id": "The Verge AI_3e35d9bef62665ac",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.",
+    "content": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
     "source": "The Verge AI",
-    "author": "Hayden Field",
-    "published_date": "2027-01-01T08:00:00-05:00",
+    "author": "Sean Hollister",
+    "published_date": "2027-01-01T16:08:31-05:00",
     "importance_score": 6.4,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.656888"
-  },
-  {
-    "id": "MIT Technology Review_dee896bda6bcd275",
-    "title": "Until breathing feels good",
-    "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track",
-    "content": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track",
-    "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
-    "source": "MIT Technology Review",
-    "author": "Rich Larson",
-    "published_date": "Fri, 01 Jan 2027 10:00:00 +0000",
-    "importance_score": 6.4,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:07.689663"
+    "created_at": "2027-01-01T22:59:52.401095"
   },
   {
     "id": "arXiv AI_1fe90249f96795f3",
@@ -331,7 +350,7 @@
       "LLM"
     ],
     "sentiment": "negative",
-    "created_at": "2027-01-01T14:10:15.890492"
+    "created_at": "2027-01-01T23:00:04.598470"
   },
   {
     "id": "arXiv AI_ea33ed2e24529808",
@@ -346,7 +365,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:15.890721"
+    "created_at": "2027-01-01T23:00:04.598684"
   },
   {
     "id": "arXiv ML_582c44b726766683",
@@ -363,7 +382,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:16.681903"
+    "created_at": "2027-01-01T23:00:05.530347"
   },
   {
     "id": "The Verge AI_7455e92410ed12b5",
@@ -380,41 +399,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.656961"
+    "created_at": "2027-01-01T22:59:52.401294"
   },
   {
-    "id": "The Verge AI_8fe723e7d955e505",
-    "title": "A guide to Congress’ big plans for Big Tech",
-    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data...",
-    "content": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data...",
-    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-    "source": "The Verge AI",
-    "author": "Lauren Feiner",
-    "published_date": "2026-12-29T08:00:00-05:00",
-    "importance_score": 6.1000000000000005,
+    "id": "Lobsters AI_578006e61737ea57",
+    "title": "Doing more with less in the age of AI",
+    "summary": "Comments",
+    "content": "Comments",
+    "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+    "source": "Lobsters AI",
+    "author": "paulox.net by pauloxnet",
+    "published_date": "Fri, 01 Jan 2027 12:20:05 -0600",
+    "importance_score": 6.0,
     "category": "tech",
     "keywords": [
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.657373"
-  },
-  {
-    "id": "TechCrunch AI_a1be92a45a8e1823",
-    "title": "AI is coming up with math that even experts find strange",
-    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-    "content": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-    "source": "TechCrunch AI",
-    "author": "Connie Loizos",
-    "published_date": "Thu, 31 Dec 2026 19:27:58 +0000",
-    "importance_score": 5.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.663523"
+    "created_at": "2027-01-01T23:00:10.718198"
   },
   {
     "id": "TechCrunch AI_6f0427401e74131f",
@@ -432,7 +434,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.663832"
+    "created_at": "2027-01-01T22:59:51.403563"
+  },
+  {
+    "id": "The Verge AI_a1861aa5329f0da2",
+    "title": "Meet the new tech laws of 2027",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+    "content": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "source": "The Verge AI",
+    "author": "Hayden Field",
+    "published_date": "2027-01-01T08:00:00-05:00",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2027-01-01T22:59:52.401237"
   },
   {
     "id": "The Verge AI_cb4b0d15693080fb",
@@ -450,7 +469,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.657100"
+    "created_at": "2027-01-01T22:59:52.401412"
+  },
+  {
+    "id": "MIT Technology Review_dee896bda6bcd275",
+    "title": "Until breathing feels good",
+    "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track",
+    "content": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track",
+    "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+    "source": "MIT Technology Review",
+    "author": "Rich Larson",
+    "published_date": "Fri, 01 Jan 2027 10:00:00 +0000",
+    "importance_score": 5.9,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2027-01-01T22:59:56.486435"
   },
   {
     "id": "arXiv AI_225105c62ea822a8",
@@ -468,7 +504,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:15.890809"
+    "created_at": "2027-01-01T23:00:04.598752"
   },
   {
     "id": "arXiv ML_a15d6b36ac0eedcb",
@@ -486,7 +522,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:16.681644"
+    "created_at": "2027-01-01T23:00:05.530100"
   },
   {
     "id": "arXiv ML_db86533904642e2d",
@@ -504,7 +540,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:16.681827"
+    "created_at": "2027-01-01T23:00:05.530276"
   },
   {
     "id": "Hugging Face Blog_d6dd9b39afb38817",
@@ -521,7 +557,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:12.655458"
+    "created_at": "2027-01-01T23:00:01.497700"
   },
   {
     "id": "arXiv ML_f27695fd287bc8e8",
@@ -538,7 +574,7 @@
       "AI"
     ],
     "sentiment": "positive",
-    "created_at": "2027-01-01T14:10:16.681468"
+    "created_at": "2027-01-01T23:00:05.529930"
   },
   {
     "id": "arXiv ML_8513e94fa51a5b5c",
@@ -556,7 +592,7 @@
       "AI"
     ],
     "sentiment": "negative",
-    "created_at": "2027-01-01T14:10:16.681724"
+    "created_at": "2027-01-01T23:00:05.530193"
   },
   {
     "id": "arXiv ML_7913854196541fbc",
@@ -573,7 +609,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:16.681996"
+    "created_at": "2027-01-01T23:00:05.530437"
   },
   {
     "id": "arXiv ML_d8fa34419334262f",
@@ -590,7 +626,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:16.682166"
+    "created_at": "2027-01-01T23:00:05.530602"
   },
   {
     "id": "Lobsters AI_b9e07c73aeeff639",
@@ -607,7 +643,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:21.890977"
+    "created_at": "2027-01-01T23:00:10.718272"
   },
   {
     "id": "TechCrunch AI_2ef0d45f419324de",
@@ -624,7 +660,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.663699"
+    "created_at": "2027-01-01T22:59:51.403462"
   },
   {
     "id": "The Verge AI_eab27bc425a0683e",
@@ -641,7 +677,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.657259"
+    "created_at": "2027-01-01T22:59:52.401555"
   },
   {
     "id": "Google AI Blog_bd75245912401089",
@@ -658,7 +694,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:06.730555"
+    "created_at": "2027-01-01T22:59:55.529847"
   },
   {
     "id": "OpenAI News_cc045cb74b81c506",
@@ -675,7 +711,7 @@
       "GPT"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:09.991017"
+    "created_at": "2027-01-01T22:59:58.806965"
   },
   {
     "id": "arXiv AI_60d9ddba0053ecf4",
@@ -692,7 +728,7 @@
       "artificial intelligence"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:15.890114"
+    "created_at": "2027-01-01T23:00:04.598096"
   },
   {
     "id": "arXiv AI_6f49e94d17e8670e",
@@ -709,7 +745,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:15.890224"
+    "created_at": "2027-01-01T23:00:04.598218"
   },
   {
     "id": "arXiv AI_b68a40ecb5bb5f24",
@@ -724,7 +760,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:15.890301"
+    "created_at": "2027-01-01T23:00:04.598290"
   },
   {
     "id": "arXiv AI_68c2902bf9ff897b",
@@ -741,7 +777,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:15.890552"
+    "created_at": "2027-01-01T23:00:04.598526"
   },
   {
     "id": "arXiv ML_ccc348bb7712460f",
@@ -758,7 +794,24 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:16.681563"
+    "created_at": "2027-01-01T23:00:05.530023"
+  },
+  {
+    "id": "TechCrunch AI_a1be92a45a8e1823",
+    "title": "AI is coming up with math that even experts find strange",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "content": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source": "TechCrunch AI",
+    "author": "Connie Loizos",
+    "published_date": "Thu, 31 Dec 2026 19:27:58 +0000",
+    "importance_score": 5.4,
+    "category": "tech",
+    "keywords": [
+      "AI"
+    ],
+    "sentiment": "neutral",
+    "created_at": "2027-01-01T22:59:51.403317"
   },
   {
     "id": "Wired AI_af4e280e2de6e440",
@@ -775,7 +828,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:04.592754"
+    "created_at": "2027-01-01T22:59:53.408705"
   },
   {
     "id": "Ars Technica_627c764f70f2dc93",
@@ -792,7 +845,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:05.682230"
+    "created_at": "2027-01-01T22:59:54.432265"
   },
   {
     "id": "arXiv AI_9b76d64d82e5aaa2",
@@ -807,7 +860,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:15.890390"
+    "created_at": "2027-01-01T23:00:04.598374"
   },
   {
     "id": "arXiv ML_19fa37ef91e88520",
@@ -822,7 +875,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:16.681385"
+    "created_at": "2027-01-01T23:00:05.529834"
   },
   {
     "id": "arXiv ML_7c25310d5c4778d6",
@@ -837,7 +890,7 @@
     "category": "research",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:16.682088"
+    "created_at": "2027-01-01T23:00:05.530526"
   },
   {
     "id": "Wired AI_2d38d48b99c43ebf",
@@ -855,7 +908,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:04.592861"
+    "created_at": "2027-01-01T22:59:53.408803"
   },
   {
     "id": "OpenAI News_bcd06e8cd851fd1c",
@@ -872,7 +925,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:09.990617"
+    "created_at": "2027-01-01T22:59:58.806608"
   },
   {
     "id": "OpenAI News_dc9123d41e26a0cc",
@@ -889,7 +942,7 @@
       "GPT"
     ],
     "sentiment": "negative",
-    "created_at": "2027-01-01T14:10:09.990939"
+    "created_at": "2027-01-01T22:59:58.806891"
   },
   {
     "id": "TechCrunch AI_be8fc5658cb8c56b",
@@ -906,7 +959,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.663763"
+    "created_at": "2027-01-01T22:59:51.403503"
   },
   {
     "id": "TechCrunch AI_75f7025a5ebc52ea",
@@ -923,7 +976,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.663900"
+    "created_at": "2027-01-01T22:59:51.403640"
   },
   {
     "id": "TechCrunch AI_293226819bc94da6",
@@ -940,24 +993,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.663975"
-  },
-  {
-    "id": "TechCrunch AI_2d3dd10d3b397bcb",
-    "title": "Can a word-guessing game keep AI under control?",
-    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "content": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "source": "TechCrunch AI",
-    "author": "Aditya Mehta",
-    "published_date": "Mon, 28 Dec 2026 21:27:00 +0000",
-    "importance_score": 4.9,
-    "category": "tech",
-    "keywords": [
-      "AI"
-    ],
-    "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:02.664027"
+    "created_at": "2027-01-01T22:59:51.403695"
   },
   {
     "id": "The Verge AI_679a2d973f0eac20",
@@ -974,7 +1010,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.657147"
+    "created_at": "2027-01-01T22:59:52.401454"
   },
   {
     "id": "The Verge AI_c4336c43c35f7dbe",
@@ -991,7 +1027,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:03.657305"
+    "created_at": "2027-01-01T22:59:52.401599"
   },
   {
     "id": "Wired AI_82eb1742cd6a01f0",
@@ -1008,7 +1044,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:04.592817"
+    "created_at": "2027-01-01T22:59:53.408760"
   },
   {
     "id": "Wired AI_2624fa19e6668e97",
@@ -1025,7 +1061,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:04.592899"
+    "created_at": "2027-01-01T22:59:53.408841"
   },
   {
     "id": "Wired AI_ae45a5d413056e25",
@@ -1042,7 +1078,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:04.592934"
+    "created_at": "2027-01-01T22:59:53.408877"
   },
   {
     "id": "Wired AI_c082956eec79d6cd",
@@ -1059,7 +1095,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:04.592971"
+    "created_at": "2027-01-01T22:59:53.408913"
   },
   {
     "id": "Wired AI_4883e26d5dd2dcd8",
@@ -1076,7 +1112,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:04.593008"
+    "created_at": "2027-01-01T22:59:53.408948"
   },
   {
     "id": "MIT Technology Review_370344107edaffc6",
@@ -1093,7 +1129,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:07.689758"
+    "created_at": "2027-01-01T22:59:56.486510"
   },
   {
     "id": "MIT Technology Review_d0daca3f3983c397",
@@ -1110,7 +1146,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:07.689839"
+    "created_at": "2027-01-01T22:59:56.486585"
   },
   {
     "id": "MIT Technology Review_1a8bba3f948af9ad",
@@ -1127,7 +1163,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:07.689969"
+    "created_at": "2027-01-01T22:59:56.486706"
   },
   {
     "id": "MIT Technology Review_5977c2870970860e",
@@ -1144,7 +1180,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:07.690028"
+    "created_at": "2027-01-01T22:59:56.486764"
   },
   {
     "id": "Ars Technica_a38970299c8aaa60",
@@ -1161,7 +1197,7 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:05.682149"
+    "created_at": "2027-01-01T22:59:54.432186"
   },
   {
     "id": "MIT Technology Review_6c8c94a9a692ff00",
@@ -1176,7 +1212,7 @@
     "category": "tech",
     "keywords": [],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:07.689902"
+    "created_at": "2027-01-01T22:59:56.486644"
   },
   {
     "id": "Lobsters AI_7b6c514990cc59f3",
@@ -1194,7 +1230,7 @@
       "LLM"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:21.891113"
+    "created_at": "2027-01-01T23:00:10.718398"
   },
   {
     "id": "Lobsters AI_d862e91d4d274748",
@@ -1211,6 +1247,6 @@
       "AI"
     ],
     "sentiment": "neutral",
-    "created_at": "2027-01-01T14:10:21.891072"
+    "created_at": "2027-01-01T23:00:10.718362"
   }
 ]
